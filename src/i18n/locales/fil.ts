@@ -56,7 +56,7 @@ const fil: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Para sa mga kadahilanang pangseguridad, mangyaring ilagay ang iyong password upang magpatuloy.",
     "Request has been sent": "Naipadala na ang kahilingan",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Ang iyong kahilingan ay naidagdag sa processing queue. Hahawakan namin ang iyong kahilingan sa loob ng 24 na oras.",
-    "From the Customer Support Meta.": "Mula sa Customer Support Meta.",
+    "From the Customer Support Meta.": "Mula sa Customer Support ng Meta.",
     "Verification information": "Impormasyon sa pagpapatunay",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Mangyaring punan nang tama at ganap ang lahat ng kinakailangang mga field upang makumpleto ang profile sa pag-verify.",
     "Full Name": "Buong Pangalan",

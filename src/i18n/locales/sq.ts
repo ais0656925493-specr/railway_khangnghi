@@ -104,7 +104,7 @@ const sq: TranslationDictionary = {
     Developers: "Zhvilluesit",
     Careers: "Karriera",
     Privacy: "Privatësia",
-    Cookies: "Biskota",
+    Cookies: "Cookies",
     Terms: "Kushtet",
     "Help Centre": "Qendra e ndihmës",
     Facebook: "Facebook",

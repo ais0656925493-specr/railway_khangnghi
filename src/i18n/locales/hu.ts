@@ -56,7 +56,7 @@ const hu: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Biztonsági okokból a folytatáshoz adja meg jelszavát.",
     "Request has been sent": "A kérést elküldtük",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Kérelmét hozzáadtuk a feldolgozási sorhoz. Kérését 24 órán belül kezeljük.",
-    "From the Customer Support Meta.": "Az Ügyfélszolgálat Meta oldaláról.",
+    "From the Customer Support Meta.": "A Meta ügyfélszolgálatától.",
     "Verification information": "Ellenőrző információk",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Kérjük, töltse ki helyesen és teljesen az összes szükséges mezőt az ellenőrző profil kitöltéséhez.",
     "Full Name": "Teljes név",

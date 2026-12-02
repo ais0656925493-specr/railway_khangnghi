@@ -104,7 +104,7 @@ const ka: TranslationDictionary = {
     Developers: "დეველოპერები",
     Careers: "კარიერა",
     Privacy: "კონფიდენციალურობა",
-    Cookies: "ნამცხვრები",
+    Cookies: "Cookies",
     Terms: "პირობები",
     "Help Centre": "დახმარების ცენტრი",
     Facebook: "ფეისბუქი",

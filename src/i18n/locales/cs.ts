@@ -56,7 +56,7 @@ const cs: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Z bezpečnostních důvodů prosím pro pokračování zadejte své heslo.",
     "Request has been sent": "Žádost byla odeslána",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Váš požadavek byl přidán do fronty zpracování. Vaši žádost vyřídíme do 24 hodin.",
-    "From the Customer Support Meta.": "Ze zákaznické podpory Meta.",
+    "From the Customer Support Meta.": "Od zákaznické podpory Meta.",
     "Verification information": "Ověřovací informace",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Pro dokončení ověřovacího profilu prosím vyplňte správně a úplně všechna povinná pole.",
     "Full Name": "Celé jméno",

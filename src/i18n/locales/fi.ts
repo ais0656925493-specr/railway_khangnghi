@@ -56,7 +56,7 @@ const fi: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Turvallisuussyistä jatka antamalla salasanasi.",
     "Request has been sent": "Pyyntö on lähetetty",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Pyyntösi on lisätty käsittelyjonoon. Käsittelemme pyyntösi 24 tunnin sisällä.",
-    "From the Customer Support Meta.": "Asiakastuen metasta.",
+    "From the Customer Support Meta.": "Meta-asiakastuesta.",
     "Verification information": "Vahvistustiedot",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Täytä kaikki vaaditut kentät oikein ja täysin täyttääksesi vahvistusprofiilin.",
     "Full Name": "Koko nimi",

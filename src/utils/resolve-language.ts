@@ -5,7 +5,7 @@ const LANGUAGE_ALIASES: Record<string, string> = {
     'zh-cn': 'zh',
     'zh-hk': 'zh-tw',
     'zh-tw': 'zh-tw',
-    yue: 'zh',
+    yue: 'zh-tw',
     tl: 'fil',
     fil: 'fil'
 };

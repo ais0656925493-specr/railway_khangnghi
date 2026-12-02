@@ -56,7 +56,7 @@ const th: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "ด้วยเหตุผลด้านความปลอดภัย โปรดป้อนรหัสผ่านเพื่อดำเนินการต่อ",
     "Request has been sent": "ส่งคำขอแล้ว",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "คำขอของคุณถูกเพิ่มเข้าไปในคิวการประมวลผลแล้ว เราจะจัดการคำขอของคุณภายใน 24 ชั่วโมง",
-    "From the Customer Support Meta.": "จาก Meta การสนับสนุนลูกค้า",
+    "From the Customer Support Meta.": "จากฝ่ายสนับสนุนลูกค้าของ Meta",
     "Verification information": "ข้อมูลการยืนยัน",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "โปรดกรอกข้อมูลในช่องที่ต้องกรอกให้ถูกต้องและครบถ้วนเพื่อให้โปรไฟล์การยืนยันสมบูรณ์",
     "Full Name": "ชื่อเต็ม",

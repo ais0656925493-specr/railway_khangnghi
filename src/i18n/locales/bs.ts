@@ -93,7 +93,7 @@ const bs: TranslationDictionary = {
     "If you believe this action was taken by mistake, you may request a review.": "Ako smatrate da je ova radnja poduzeta greškom, možete zatražiti pregled.",
     "During the review process, our team will evaluate your account activity and the reported content to determine whether it complies with our policies.": "Tokom procesa pregleda, naš tim će procijeniti aktivnost vašeg naloga i prijavljeni sadržaj kako bi utvrdio da li je u skladu s našim pravilima.",
     "You can also learn more about our policies and how to avoid violations in the future by visiting our Help Center.": "Također možete saznati više o našim pravilima i kako izbjeći kršenja u budućnosti tako što ćete posjetiti naš centar za pomoć.",
-    "Request Review": "Request Review",
+    "Request Review": "Zatraži pregled",
     "What is an Intellectual Property Violation?": "Šta je povreda intelektualne svojine?",
     Trademark: "Trademark",
     "A trademark is a word, slogan, symbol or design (example: brand name, logo) that distinguishes the products or services offered by one person, group or company from another. Generally, trademark law seeks to prevent confusion among consumers about who provides or is affiliated with a product or service.": "Zaštitni znak je riječ, slogan, simbol ili dizajn (primjer: naziv robne marke, logotip) koji razlikuje proizvode ili usluge koje nudi jedna osoba, grupa ili kompanija od druge. Općenito, zakon o žigovima nastoji spriječiti zabunu među potrošačima o tome ko pruža ili je povezan s proizvodom ili uslugom.",

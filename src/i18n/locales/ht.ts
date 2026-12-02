@@ -104,7 +104,7 @@ const ht: TranslationDictionary = {
     Developers: "Devlopè",
     Careers: "Karyè",
     Privacy: "Konfidansyalite",
-    Cookies: "Bonbon",
+    Cookies: "Cookies",
     Terms: "Regleman",
     "Help Centre": "Sant Èd",
     Facebook: "Facebook",

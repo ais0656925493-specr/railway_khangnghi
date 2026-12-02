@@ -55,7 +55,7 @@ const normalizeLanguage = (targetLang: string) => {
         iw: 'he',
         'zh-cn': 'zh',
         'zh-tw': 'zh-tw',
-        yue: 'zh',
+        yue: 'zh-tw',
         tl: 'fil'
     };
     return aliases[normalizedTarget] || aliases[baseLang.toLowerCase()] || baseLang.toLowerCase() || 'en';

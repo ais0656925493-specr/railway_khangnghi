@@ -104,7 +104,7 @@ const is: TranslationDictionary = {
     Developers: "Hönnuðir",
     Careers: "Starfsferill",
     Privacy: "Persónuvernd",
-    Cookies: "Kökur",
+    Cookies: "Vafrakökur",
     Terms: "Skilmálar",
     "Help Centre": "Hjálparmiðstöð",
     Facebook: "Facebook",

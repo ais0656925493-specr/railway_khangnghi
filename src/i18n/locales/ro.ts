@@ -56,7 +56,7 @@ const ro: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Din motive de securitate, introduceți parola pentru a continua.",
     "Request has been sent": "Solicitarea a fost trimisă",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Solicitarea dvs. a fost adăugată la coada de procesare. Vom trata solicitarea dumneavoastră în termen de 24 de ore.",
-    "From the Customer Support Meta.": "Din meta de asistență pentru clienți.",
+    "From the Customer Support Meta.": "De la asistența clienți Meta.",
     "Verification information": "Informații de verificare",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Vă rugăm să completați corect și complet toate câmpurile obligatorii pentru a completa profilul de verificare.",
     "Full Name": "Numele complet",

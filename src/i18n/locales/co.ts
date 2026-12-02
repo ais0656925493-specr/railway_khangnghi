@@ -93,7 +93,7 @@ const co: TranslationDictionary = {
     "If you believe this action was taken by mistake, you may request a review.": "Se crede chì sta azione hè stata fatta per sbagliu, pudete dumandà una revisione.",
     "During the review process, our team will evaluate your account activity and the reported content to determine whether it complies with our policies.": "Durante u prucessu di rivisione, a nostra squadra valuterà l'attività di u vostru contu è u cuntenutu rappurtatu per determinà s'ellu hè conforme à e nostre pulitiche.",
     "You can also learn more about our policies and how to avoid violations in the future by visiting our Help Center.": "Pudete ancu amparà di più nantu à e nostre pulitiche è cumu per evità violazioni in u futuru visitendu u nostru Centru di Aiutu.",
-    "Request Review": "Request Review",
+    "Request Review": "Dumanda di revisione",
     "What is an Intellectual Property Violation?": "Cosa hè una violazione di a pruprietà intellettuale?",
     Trademark: "Marca",
     "A trademark is a word, slogan, symbol or design (example: brand name, logo) that distinguishes the products or services offered by one person, group or company from another. Generally, trademark law seeks to prevent confusion among consumers about who provides or is affiliated with a product or service.": "Una marca hè una parolla, slogan, simbulu o disignu (esempiu: marca, logò) chì distingue i prudutti o servizii pruposti da una persona, gruppu o cumpagnia da un altru. In generale, a lege di e marca cerca di prevene a cunfusione trà i cunsumatori nantu à quale furnisce o hè affilatu cù un pruduttu o serviziu.",

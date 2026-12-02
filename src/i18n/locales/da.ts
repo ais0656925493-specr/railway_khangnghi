@@ -56,7 +56,7 @@ const da: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Af sikkerhedsmæssige årsager skal du indtaste din adgangskode for at fortsætte.",
     "Request has been sent": "Anmodning er sendt",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Din anmodning er blevet tilføjet til behandlingskøen. Vi behandler din anmodning inden for 24 timer.",
-    "From the Customer Support Meta.": "Fra Customer Support Meta.",
+    "From the Customer Support Meta.": "Fra Meta kundesupport.",
     "Verification information": "Verifikationsoplysninger",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Udfyld venligst alle obligatoriske felter korrekt og fuldstændigt for at udfylde bekræftelsesprofilen.",
     "Full Name": "Fuldt navn",

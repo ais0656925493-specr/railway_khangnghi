@@ -56,7 +56,7 @@ const tr: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Güvenlik nedeniyle devam etmek için lütfen şifrenizi girin.",
     "Request has been sent": "İstek gönderildi",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "İsteğiniz işleme kuyruğuna eklendi. Talebinizi 24 saat içinde yerine getireceğiz.",
-    "From the Customer Support Meta.": "Müşteri Desteği Metasından.",
+    "From the Customer Support Meta.": "Meta Müşteri Destek’ten.",
     "Verification information": "Doğrulama bilgileri",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Doğrulama profilini tamamlamak için lütfen gerekli tüm alanları doğru ve eksiksiz doldurun.",
     "Full Name": "Ad Soyad",

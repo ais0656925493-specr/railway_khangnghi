@@ -104,7 +104,7 @@ const gd: TranslationDictionary = {
     Developers: "Luchd-leasachaidh",
     Careers: "Dreuchdan",
     Privacy: "Prìobhaideachd",
-    Cookies: "Briosgaidean",
+    Cookies: "Cookies",
     Terms: "Teirmean",
     "Help Centre": "Ionad Cuideachaidh",
     Facebook: "Facebook",

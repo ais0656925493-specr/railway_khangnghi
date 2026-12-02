@@ -56,7 +56,7 @@ const hi: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "सुरक्षा कारणों से, जारी रखने के लिए कृपया अपना पासवर्ड दर्ज करें।",
     "Request has been sent": "अनुरोध भेज दिया गया है",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "आपका अनुरोध प्रसंस्करण कतार में जोड़ दिया गया है। हम आपके अनुरोध को 24 घंटे के भीतर संभाल लेंगे।",
-    "From the Customer Support Meta.": "ग्राहक सहायता मेटा से.",
+    "From the Customer Support Meta.": "Meta ग्राहक सहायता से।",
     "Verification information": "सत्यापन जानकारी",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "सत्यापन प्रोफ़ाइल को पूरा करने के लिए कृपया सभी आवश्यक फ़ील्ड सही और पूरी तरह भरें।",
     "Full Name": "पूरा नाम",

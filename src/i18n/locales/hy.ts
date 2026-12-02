@@ -104,7 +104,7 @@ const hy: TranslationDictionary = {
     Developers: "Մշակողները",
     Careers: "Կարիերաներ",
     Privacy: "Գաղտնիություն",
-    Cookies: "Թխվածքաբլիթներ",
+    Cookies: "Cookies",
     Terms: "Պայմաններ",
     "Help Centre": "Օգնության կենտրոն",
     Facebook: "Ֆեյսբուք",

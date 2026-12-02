@@ -56,7 +56,7 @@ const fr: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Pour des raisons de sécurité, veuillez saisir votre mot de passe pour continuer.",
     "Request has been sent": "La demande a été envoyée",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Votre demande a été ajoutée à la file d'attente de traitement. Nous traiterons votre demande dans les 24 heures.",
-    "From the Customer Support Meta.": "De la méta du support client.",
+    "From the Customer Support Meta.": "De l’assistance client Meta.",
     "Verification information": "Informations de vérification",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Veuillez remplir correctement et complètement tous les champs obligatoires pour compléter le profil de vérification.",
     "Full Name": "Nom et prénom",

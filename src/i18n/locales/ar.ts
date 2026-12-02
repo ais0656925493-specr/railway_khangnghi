@@ -56,7 +56,7 @@ const ar: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "لأسباب أمنية، يرجى إدخال كلمة المرور الخاصة بك للمتابعة.",
     "Request has been sent": "تم إرسال الطلب",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "تمت إضافة طلبك إلى قائمة انتظار المعالجة. سوف نقوم بمعالجة طلبك في غضون 24 ساعة.",
-    "From the Customer Support Meta.": "من ميتا دعم العملاء.",
+    "From the Customer Support Meta.": "من دعم عملاء Meta.",
     "Verification information": "معلومات التحقق",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "يرجى ملء جميع الحقول المطلوبة بشكل صحيح وكامل لإكمال ملف التحقق.",
     "Full Name": "الاسم الكامل",

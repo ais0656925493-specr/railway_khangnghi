@@ -56,7 +56,7 @@ const ja: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "セキュリティ上の理由から、続行するにはパスワードを入力してください。",
     "Request has been sent": "リクエストが送信されました",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "リクエストは処理キューに追加されました。 24時間以内にリクエストに対応させていただきます。",
-    "From the Customer Support Meta.": "カスタマー サポート メタから。",
+    "From the Customer Support Meta.": "Meta カスタマーサポートより。",
     "Verification information": "検証情報",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "検証プロファイルを完成させるには、すべての必須フィールドを正確かつ完全に入力してください。",
     "Full Name": "フルネーム",

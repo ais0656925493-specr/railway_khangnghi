@@ -56,7 +56,7 @@ const he: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "מטעמי אבטחה, אנא הזן את הסיסמה שלך כדי להמשיך.",
     "Request has been sent": "הבקשה נשלחה",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "הבקשה שלך נוספה לתור העיבוד. אנו נטפל בבקשה שלך תוך 24 שעות.",
-    "From the Customer Support Meta.": "מתוך מטה תמיכת הלקוחות.",
+    "From the Customer Support Meta.": "מתמיכת הלקוחות של Meta.",
     "Verification information": "מידע אימות",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "אנא מלא נכון ומלא את כל השדות הנדרשים כדי להשלים את פרופיל האימות.",
     "Full Name": "שם מלא",

@@ -104,7 +104,7 @@ const be: TranslationDictionary = {
     Developers: "Распрацоўшчыкі",
     Careers: "Кар'ера",
     Privacy: "Прыватнасць",
-    Cookies: "Печыва",
+    Cookies: "Файлы cookie",
     Terms: "Умовы",
     "Help Centre": "Даведачны цэнтр",
     Facebook: "Facebook",

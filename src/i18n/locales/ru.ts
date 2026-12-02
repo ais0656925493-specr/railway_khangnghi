@@ -56,7 +56,7 @@ const ru: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "В целях безопасности введите свой пароль, чтобы продолжить.",
     "Request has been sent": "Запрос отправлен",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Ваш запрос добавлен в очередь обработки. Мы обработаем ваш запрос в течение 24 часов.",
-    "From the Customer Support Meta.": "Из мета-поддержки клиентов.",
+    "From the Customer Support Meta.": "Служба поддержки клиентов Meta.",
     "Verification information": "Информация о проверке",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Пожалуйста, заполните правильно и полностью все обязательные поля для завершения проверочного профиля.",
     "Full Name": "Полное имя",

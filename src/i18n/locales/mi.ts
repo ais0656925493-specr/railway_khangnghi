@@ -104,7 +104,7 @@ const mi: TranslationDictionary = {
     Developers: "Kaihanga",
     Careers: "Nga mahi",
     Privacy: "Tūmataitinga",
-    Cookies: "Pihikete",
+    Cookies: "Cookies",
     Terms: "Nga tikanga",
     "Help Centre": "Pokapū Awhina",
     Facebook: "Pukamata",

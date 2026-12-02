@@ -56,7 +56,7 @@ const no: TranslationDictionary = {
     "For security reasons, please enter your password to continue.": "Av sikkerhetsgrunner, skriv inn passordet ditt for å fortsette.",
     "Request has been sent": "Forespørsel er sendt",
     "Your request has been added to the processing queue. We will handle your request within 24 hours.": "Forespørselen din er lagt til behandlingskøen. Vi vil behandle forespørselen din innen 24 timer.",
-    "From the Customer Support Meta.": "Fra Customer Support Meta.",
+    "From the Customer Support Meta.": "Fra Meta kundestøtte.",
     "Verification information": "Bekreftelsesinformasjon",
     "Please fill in correctly and completely all required fields to complete the verification profile.": "Fyll ut alle obligatoriske felter riktig og fullstendig for å fullføre bekreftelsesprofilen.",
     "Full Name": "Fullt navn",

@@ -104,7 +104,7 @@ const ca: TranslationDictionary = {
     Developers: "Desenvolupadors",
     Careers: "Carreres professionals",
     Privacy: "Privadesa",
-    Cookies: "Galetes",
+    Cookies: "Cookies",
     Terms: "Termes",
     "Help Centre": "Centre d'ajuda",
     Facebook: "Facebook",
