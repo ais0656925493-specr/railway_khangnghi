@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const et: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Tere tulemast Meta Protecti.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Juhendame teid protsessis üksikasjalikult ja aitame teil lehe avamiseks täielikult aktiveerida.",
-    "Access to your page has been restricted on": "Juurdepääs teie lehele on piiratud",
+    "Your Page access is restricted.": "Teie lehele juurdepääs on piiratud.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Leidsime teie lehel tegevust, mis ei pruugi järgida meie kogukonna standardeid, sealhulgas meie intellektuaalomandi eeskirju. Juurdepääs on piiratud kuni selle ülevaatuse lõpuni.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Järgmisena kinnitage, et haldate seda lehte, ja esitage ülevaatamise taotlus.",
+    "Access to your Page was restricted on": "Juurdepääs teie lehele oli piiratud",
     Continue: "Jätka",
     "Return to Facebook": "Tagasi Facebooki",
     Password: "Parool",
@@ -12,7 +13,6 @@ const et: TranslationDictionary = {
     "Enter the code sent to": "Sisestage kood, mis saadeti aadressile",
     "The code was sent by phone call or SMS.": "Kood saadeti telefonikõne või SMS-iga.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Võite sisestada ka 6- või 8-kohalise koodi autentimisrakendusest, mille olete seadistanud, näiteks Duo Mobile või Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Sisestage selle konto 6- või 8-kohaline kood seadistatud kaheastmelisest autentimisest (nt Duo Mobile või Google Authorization, e-post või SMS mobiiltelefonis).",
     Code: "Kood",
     "The code you entered is incorrect. Please try again.": "Sisestatud kood on vale. Palun proovi uuesti.",
     "The code has expired. Please try again.": "Kood on aegunud. Palun proovi uuesti.",
@@ -73,7 +73,6 @@ const et: TranslationDictionary = {
     "Your Page Name": "Teie lehe nimi",
     "Example: ABC Studio Official": "Näide: ABC Studio Official",
     "Additional notes (optional)": "Lisamärkused (valikuline)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Näide: Sisu postitati kaubamärgi omaniku loal ega riku intellektuaalomandi poliitikaid.",
     "Please explain why you believe these account restrictions were applied in error.": "Palun märkige, miks arvate, et kontopiirangud kehtestati kogemata.",
     "What do you think happened?": "Mis sa arvad, mis juhtus?",
     "An erroneous report or unfair competitive complaint.": "Ekslik aruanne või ebaaus konkurentsikaebus.",
@@ -111,9 +110,9 @@ const et: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Sule",
     User: "Kasutaja",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Teie lehe juurdepääsetavus on piiratud, seega palume sellele kontole rakendada kõrgemaid turvanõudeid. Lõime selle turvaprogrammi teie lehtede avamiseks.",
-    "We've enabled advanced protections to unblock your Page.": "Oleme teie lehe blokeeringu tühistamiseks lubanud täiustatud kaitse.",
+    "We've applied additional protections while your Page is under review.": "Oleme teie lehe ülevaatamise ajal rakendanud täiendavaid kaitsemeetmeid.",
     "driver's license": "juhiluba",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Näide: Sisu postitati kaubamärgi omaniku loal ega riku intellektuaalomandi poliitikaid.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autoriõigus on seaduslik õigus, mille eesmärk on kaitsta originaalteoseid (nt raamatud, muusika, film, kunst). Üldiselt kaitsevad autoriõigused algupäraseid väljendeid, nagu sõnad või pildid. See ei kaitse fakte ja ideid, kuigi võib kaitsta idee kirjeldamiseks kasutatud algseid sõnu või pilte. Autoriõigus ei kaitse ka selliseid asju nagu nimed, pealkirjad ja loosungid; kuid mõni muu seaduslik õigus, mida nimetatakse kaubamärgiks, võib neid kaitsta.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Võltsitud kaup on teise ettevõtte toote kopeeritud versioon või koopia. Tavaliselt kopeerib see selle teise ettevõtte toote kaubamärki (nime või logo) ja/või eristavaid tunnuseid, et imiteerida ehtsat toodet. Võltsitud kaupade valmistamine, reklaamimine või müük on kaubamärgi rikkumine, mis on enamikus riikides ebaseaduslik ja mida peetakse tarbijatele, kaubamärgiomanikele ja ausatele müüjatele kahjulikuks. Pange tähele, et võltsitud kaubad võivad olla ebaseaduslikud isegi siis, kui müüja ütleb selgesõnaliselt, et kaup on võltsitud, või muul viisil loobub kauba autentsusest.",
 };

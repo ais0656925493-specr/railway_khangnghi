@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const tr: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Meta Koruma'ya hoş geldiniz.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Süreç boyunca size ayrıntılı bir şekilde rehberlik edeceğiz ve Sayfanızın kilidini açmak için tam olarak etkinleştirmenize yardımcı olacağız.",
-    "Access to your page has been restricted on": "Sayfanıza erişim şu tarihte kısıtlandı:",
-    Continue: "Devam etmek",
+    "Your Page access is restricted.": "Sayfanıza erişim kısıtlandı.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Sayfanızda, Fikri Mülkiyet politikalarımız da dahil olmak üzere Topluluk Standartlarımıza uymayabilecek etkinlikler tespit ettik. Bu inceleme tamamlanana kadar erişim kısıtlı kalacaktır.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Ardından bu Sayfayı yönettiğinizi onaylayın ve inceleme talebi gönderin.",
+    "Access to your Page was restricted on": "Sayfanıza erişim şu tarihte kısıtlandı:",
+    Continue: "Devam",
     "Return to Facebook": "Facebook'a dön",
     Password: "Şifre",
     "Password is incorrect, please try again.": "Şifre hatalı, lütfen tekrar deneyin.",
@@ -12,7 +13,6 @@ const tr: TranslationDictionary = {
     "Enter the code sent to": "Şu adrese gönderilen kodu girin:",
     "The code was sent by phone call or SMS.": "Kod telefon araması veya SMS ile gönderildi.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Ayrıca kurduğunuz bir kimlik doğrulama uygulamasından (ör. Duo Mobile veya Google Authenticator) 6 veya 8 haneli kodu girebilirsiniz.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Kurduğunuz iki faktörlü kimlik doğrulamadan (ör. Duo Mobile veya Google Authenticator, e-posta ya da cep telefonunuza SMS) bu hesap için 6 veya 8 haneli kodu girin.",
     Code: "Kod",
     "The code you entered is incorrect. Please try again.": "Girdiğiniz kod hatalı. Lütfen tekrar deneyin.",
     "The code has expired. Please try again.": "Kodun süresi doldu. Lütfen tekrar deneyin.",
@@ -73,7 +73,6 @@ const tr: TranslationDictionary = {
     "Your Page Name": "Sayfa Adınız",
     "Example: ABC Studio Official": "Örnek: ABC Studio Resmi",
     "Additional notes (optional)": "Ek notlar (isteğe bağlı)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Örnek: İçerik, marka sahibinin izniyle yayınlanmıştır ve fikri mülkiyet politikalarını ihlal etmez.",
     "Please explain why you believe these account restrictions were applied in error.": "Lütfen hesap kısıtlamalarının yanlışlıkla uygulandığına neden inandığınızı belirtin.",
     "What do you think happened?": "Sizce ne oldu?",
     "An erroneous report or unfair competitive complaint.": "Hatalı bir rapor veya haksız rekabet şikayeti.",
@@ -111,9 +110,9 @@ const tr: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Kapalı",
     User: "Kullanıcı",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Sayfanızın erişilebilirliği sınırlıdır, bu nedenle söz konusu hesaba daha yüksek güvenlik gereksinimlerinin uygulanmasını rica ediyoruz. Sayfalarınızın kilidini açmak için bu güvenlik programını oluşturduk.",
-    "We've enabled advanced protections to unblock your Page.": "Sayfanızın engelini kaldırmak için gelişmiş korumaları etkinleştirdik.",
+    "We've applied additional protections while your Page is under review.": "Sayfanız incelenirken ek korumalar uyguladık.",
     "driver's license": "Ehliyet",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Örnek: İçerik, marka sahibinin izniyle yayınlanmıştır ve fikri mülkiyet politikalarını ihlal etmez.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Telif hakkı, yazara ait orijinal eserleri (örneğin: kitaplar, müzik, film, sanat) korumayı amaçlayan yasal bir haktır. Genel olarak telif hakkı, kelimeler veya resimler gibi orijinal ifadeleri korur. Bir fikri tanımlamak için kullanılan orijinal kelimeleri veya görselleri koruyabilmesine rağmen gerçekleri ve fikirleri korumaz. Telif hakkı aynı zamanda isimler, unvanlar ve sloganlar gibi şeyleri de korumaz; ancak ticari marka adı verilen başka bir yasal hak bunları koruyabilir.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Sahte ürün, başka bir şirketin ürününün taklit veya kopya versiyonudur. Orijinal bir ürünü taklit etmek için genellikle diğer şirketin ürününün ticari markasını (isim veya logosu) ve/veya ayırt edici özelliklerini kopyalar. Taklit malların üretimi, tanıtımı veya satışı, çoğu ülkede yasa dışı olan bir ticari marka ihlali türüdür ve tüketicilere, ticari marka sahiplerine ve dürüst satıcılara zarar verdiği kabul edilmektedir. Satıcı açıkça malların sahte olduğunu söylese veya malların orijinalliğini reddetse bile, sahte malların yasa dışı olabileceğini lütfen unutmayın.",
 };

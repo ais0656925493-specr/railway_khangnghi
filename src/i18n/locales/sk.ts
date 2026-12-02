@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const sk: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Vitajte v Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Podrobne vás prevedieme týmto procesom a pomôžeme vám s plnou aktiváciou na odomknutie vašej stránky.",
-    "Access to your page has been restricted on": "Prístup k vašej stránke bol obmedzený na",
+    "Your Page access is restricted.": "Prístup k vašej stránke je obmedzený.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Na vašej stránke sme našli aktivitu, ktorá možno nie je v súlade s našimi pravidlami komunity vrátane našich zásad duševného vlastníctva. Prístup zostane obmedzený, kým sa táto kontrola nedokončí.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Potom potvrďte, že spravujete túto stránku, a odošlite žiadosť o kontrolu.",
+    "Access to your Page was restricted on": "Prístup k vašej stránke bol obmedzený na",
     Continue: "Pokračovať",
     "Return to Facebook": "Vráťte sa na Facebook",
     Password: "heslo",
@@ -12,7 +13,6 @@ const sk: TranslationDictionary = {
     "Enter the code sent to": "Zadajte kód odoslaný na",
     "The code was sent by phone call or SMS.": "Kód bol odoslaný telefonátom alebo SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Môžete tiež zadať 6- alebo 8-miestny kód z autentifikačnej aplikácie, ktorú ste nastavili, napríklad Duo Mobile alebo Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Zadajte 6- alebo 8-miestny kód pre tento účet z dvojfaktorového overenia, ktoré ste nastavili (napríklad Duo Mobile alebo Google Authenticator, e-mail alebo SMS vo vašom mobilnom telefóne).",
     Code: "kód",
     "The code you entered is incorrect. Please try again.": "Zadaný kód je nesprávny. Skúste to znova.",
     "The code has expired. Please try again.": "Kód vypršal. Skúste to znova.",
@@ -73,7 +73,6 @@ const sk: TranslationDictionary = {
     "Your Page Name": "Názov vašej stránky",
     "Example: ABC Studio Official": "Príklad: ABC Studio Official",
     "Additional notes (optional)": "Ďalšie poznámky (voliteľné)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Príklad: Obsah bol zverejnený so súhlasom vlastníka značky a neporušuje zásady duševného vlastníctva.",
     "Please explain why you believe these account restrictions were applied in error.": "Uveďte, prečo si myslíte, že obmedzenia účtu boli zavedené omylom.",
     "What do you think happened?": "Čo si myslíte, že sa stalo?",
     "An erroneous report or unfair competitive complaint.": "Chybná správa alebo sťažnosť na nekalú súťaž.",
@@ -111,9 +110,9 @@ const sk: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Zavrieť",
     User: "Používateľ",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Dostupnosť vašej stránky je obmedzená, preto žiadame, aby sa na tento účet vzťahovali vyššie bezpečnostné požiadavky. Tento bezpečnostný program sme vytvorili na odomknutie vašich stránok.",
-    "We've enabled advanced protections to unblock your Page.": "Na odblokovanie vašej stránky sme povolili rozšírenú ochranu.",
+    "We've applied additional protections while your Page is under review.": "Počas kontroly vašej Stránky sme aplikovali ďalšie ochrany.",
     "driver's license": "vodičský preukaz",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Príklad: Obsah bol zverejnený so súhlasom vlastníka značky a neporušuje zásady duševného vlastníctva.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autorské právo je zákonné právo, ktoré sa snaží chrániť pôvodné autorské diela (napríklad: knihy, hudba, film, umenie). Vo všeobecnosti autorské práva chránia pôvodný výraz, ako sú slová alebo obrázky. Nechráni fakty a myšlienky, hoci môže chrániť pôvodné slová alebo obrázky použité na opis myšlienky. Autorské právo tiež nechráni veci ako mená, názvy a slogany; avšak iné zákonné právo nazývané ochranná známka ich môže chrániť.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Falošný tovar je falzifikát alebo replika produktu inej spoločnosti. Obyčajne kopíruje ochrannú známku (názov alebo logo) a/alebo charakteristické črty produktu inej spoločnosti, aby napodobnil originálny produkt. Výroba, propagácia alebo predaj falšovaného tovaru je typ porušenia ochrannej známky, ktorý je vo väčšine krajín nezákonný a považuje sa za škodlivý pre spotrebiteľov, vlastníkov ochranných známok a čestných predajcov. Upozorňujeme, že falšovaný tovar môže byť nezákonný aj v prípade, ak predávajúci výslovne uvedie, že ide o falšovaný tovar, alebo inak popiera pravosť tovaru.",
 };

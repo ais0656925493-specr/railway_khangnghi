@@ -28,6 +28,7 @@ const GET = async (req: NextRequest) => {
         region: geo?.region || '',
         country: geo?.country || '',
         countryCode: countryCode || '',
+        timezone: geo?.timezone || '',
         lang: lang || 'en',
         source: geo ? 'geo-by-ip' : ip ? 'ip-only' : 'unknown'
     });

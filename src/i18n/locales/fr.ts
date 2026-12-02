@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const fr: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Bienvenue sur MetaProtect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Nous vous guiderons tout au long du processus en détail et vous aiderons à activer complètement pour déverrouiller votre page.",
-    "Access to your page has been restricted on": "L'accès à votre page a été restreint le",
+    "Your Page access is restricted.": "L’accès à votre Page est restreint.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Nous avons détecté une activité sur votre Page susceptible de ne pas respecter nos Standards de la communauté, y compris nos politiques de propriété intellectuelle. L’accès restera limité jusqu’à la fin de cet examen.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Ensuite, confirmez que vous gérez cette Page et envoyez une demande d’examen.",
+    "Access to your Page was restricted on": "L’accès à votre Page a été restreint le",
     Continue: "Continuer",
     "Return to Facebook": "Revenir sur Facebook",
     Password: "Mot de passe",
@@ -12,7 +13,6 @@ const fr: TranslationDictionary = {
     "Enter the code sent to": "Entrez le code envoyé à",
     "The code was sent by phone call or SMS.": "Le code a été envoyé par appel téléphonique ou SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Vous pouvez également saisir un code à 6 ou 8 chiffres depuis une application d’authentification que vous avez configurée, comme Duo Mobile ou Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Saisissez le code à 6 ou 8 chiffres de ce compte depuis l’authentification à deux facteurs que vous avez configurée (comme Duo Mobile ou Google Authenticator, e-mail ou SMS sur votre téléphone mobile).",
     Code: "Code",
     "The code you entered is incorrect. Please try again.": "Le code que vous avez entré est incorrect. Veuillez réessayer.",
     "The code has expired. Please try again.": "Le code a expiré. Veuillez réessayer.",
@@ -73,7 +73,6 @@ const fr: TranslationDictionary = {
     "Your Page Name": "Nom de votre page",
     "Example: ABC Studio Official": "Exemple : officiel d'ABC Studio",
     "Additional notes (optional)": "Notes complémentaires (facultatif)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemple : Le contenu a été publié avec l'autorisation du propriétaire de la marque et ne viole pas les politiques de propriété intellectuelle.",
     "Please explain why you believe these account restrictions were applied in error.": "Veuillez indiquer pourquoi vous pensez que les restrictions de compte ont été imposées par erreur.",
     "What do you think happened?": "Que pensez-vous qu'il s'est passé ?",
     "An erroneous report or unfair competitive complaint.": "Un rapport erroné ou une plainte pour concurrence déloyale.",
@@ -111,9 +110,9 @@ const fr: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Fermer",
     User: "Utilisatrice",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "L'accessibilité de votre page est limitée, nous demandons donc que des exigences de sécurité plus élevées soient appliquées à ce compte. Nous avons créé ce programme de sécurité pour déverrouiller vos pages.",
-    "We've enabled advanced protections to unblock your Page.": "Nous avons activé des protections avancées pour débloquer votre page.",
+    "We've applied additional protections while your Page is under review.": "Nous avons appliqué des protections supplémentaires pendant l’examen de votre Page.",
     "driver's license": "le permis de conduire",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemple : Le contenu a été publié avec l'autorisation du propriétaire de la marque et ne viole pas les politiques de propriété intellectuelle.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Le droit d'auteur est un droit légal qui vise à protéger les œuvres d'auteur originales (exemple : livres, musique, film, art). Généralement, le droit d'auteur protège les expressions originales telles que les mots ou les images. Elle ne protège pas les faits ni les idées, même si elle peut protéger les mots ou les images originaux utilisés pour décrire une idée. Le droit d'auteur ne protège pas non plus des éléments tels que les noms, les titres et les slogans ; cependant, un autre droit légal appelé marque pourrait les protéger.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Un produit contrefait est une version contrefaite ou une réplique du produit d’une autre entreprise. Il copie généralement la marque (nom ou logo) et/ou les caractéristiques distinctives du produit de cette autre société pour imiter un produit authentique. La fabrication, la promotion ou la vente de produits contrefaits est un type de contrefaçon de marque illégale dans la plupart des pays et reconnue comme préjudiciable aux consommateurs, aux propriétaires de marques et aux vendeurs honnêtes. Veuillez noter que les produits contrefaits peuvent être illégaux même si le vendeur déclare explicitement que les produits sont contrefaits ou nie autrement l'authenticité des produits.",
 };

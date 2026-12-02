@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const lb: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Wëllkomm op Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Mir féieren Iech am Detail duerch de Prozess an hëllefen Iech voll ze aktivéieren fir Är Säit opzemaachen.",
-    "Access to your page has been restricted on": "Zougang zu Ärer Säit gouf limitéiert op",
+    "Your Page access is restricted.": "Är Säit Zougang ass limitéiert.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Mir hunn Aktivitéiten op Ärer Säit fonnt déi vläicht net eise Gemeinschaftsnormen verfollegen, och eis Politik fir intellektuell Propriétéit. Den Zougang bleift limitéiert bis dës Iwwerpréiwung fäerdeg ass.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Als nächst bestätegt Dir datt Dir dës Säit verwaltet an eng Ufro fir Iwwerpréiwung ofginn.",
+    "Access to your Page was restricted on": "Zougang zu Ärer Säit gouf limitéiert op",
     Continue: "Fuert weider",
     "Return to Facebook": "Zréck op Facebook",
     Password: "Passwuert",
@@ -12,7 +13,6 @@ const lb: TranslationDictionary = {
     "Enter the code sent to": "Gitt de Code an, deen geschéckt gouf un",
     "The code was sent by phone call or SMS.": "De Code gouf per Telefonsuruff oder SMS geschéckt.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Dir kënnt och e 6- oder 8-stellege Code aus enger Authentifikatiouns-App aginn, déi Dir ageriicht hutt, wéi Duo Mobile oder Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Gitt de 6- oder 8-stellege Code fir dëse Kont aus der Zweefaktor-Authentifikatioun an, déi Dir ageriicht hutt (wéi Duo Mobile oder Google Authenticator, E-Mail oder SMS op Ärem Handy).",
     Code: "Code",
     "The code you entered is incorrect. Please try again.": "De Code deen Dir aginn hutt ass falsch. Probéiert w.e.g. nach eng Kéier.",
     "The code has expired. Please try again.": "De Code ass ofgelaf. Probéiert w.e.g. nach eng Kéier.",
@@ -73,7 +73,6 @@ const lb: TranslationDictionary = {
     "Your Page Name": "Är Säit Numm",
     "Example: ABC Studio Official": "Beispill: ABC Studio Official",
     "Additional notes (optional)": "Zousätzlech Notizen (optional)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Beispill: Den Inhalt gouf mat Erlaabnis vum Markeninhaber verëffentlecht a verstéisst net géint Richtlinne fir geistegt Eegentum.",
     "Please explain why you believe these account restrictions were applied in error.": "Gitt w.e.g. un firwat Dir mengt datt Kont Restriktiounen duerch Feeler agefouert goufen.",
     "What do you think happened?": "Wat mengt Dir ass geschitt?",
     "An erroneous report or unfair competitive complaint.": "E falsche Bericht oder ongerecht kompetitiv Plainte.",
@@ -111,9 +110,9 @@ const lb: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Zoumaachen",
     User: "Benotzer",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "D'Accessibilitéit vun Ärer Säit ass limitéiert, dofir froe mir datt méi héich Sécherheetsfuerderunge fir dëse Kont applizéiert ginn. Mir hunn dëse Sécherheetsprogramm erstallt fir Är Säiten opzemaachen.",
-    "We've enabled advanced protections to unblock your Page.": "Mir hunn fortgeschratt Schutzen aktivéiert fir Är Säit ze spären.",
+    "We've applied additional protections while your Page is under review.": "Mir hunn zousätzlech Schutz ugewannt wärend Är Säit iwwerpréift ass.",
     "driver's license": "Führerschäin",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Beispill: Den Inhalt gouf mat Erlaabnis vum Markeninhaber verëffentlecht a verstéisst net géint Richtlinne fir geistegt Eegentum.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Copyright ass e gesetzleche Recht dat versicht originell Wierker vun der Autoritéit ze schützen (Beispill: Bicher, Musek, Film, Konscht). Allgemeng schützt de Copyright original Ausdrock wéi Wierder oder Biller. Et schützt keng Fakten an Iddien, obwuel et d'Original Wierder oder Biller schützt, déi benotzt gi fir eng Iddi ze beschreiwen. Copyright schützt och net Saachen wéi Nimm, Titelen a Slogans; awer, en anert legalt Recht genannt Marke kéint déi schützen.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "E Fälschungsgutt ass eng Knockoff oder Replik Versioun vun engem Produkt vun enger anerer Firma. Et kopéiert normalerweis d'Mark (Numm oder Logo) an / oder ënnerscheedleche Fonctiounen vum Produkt vun der anerer Firma fir en echt Produkt ze imitéieren. D'Fabrikatioun, d'Promotioun oder de Verkaf vun gefälschte Wueren ass eng Aart vu Markenverletzung déi illegal ass an de meeschte Länner, an unerkannt gëtt als schiedlech fir Konsumenten, Markebesëtzer an éierlech Verkeefer. Notéiert w.e.g. datt gefälschte Wueren illegal kënne sinn, och wann de Verkeefer explizit seet datt d'Wuer gefälscht sinn, oder soss d'Authentizitéit vun de Wueren entlooss.",
 };

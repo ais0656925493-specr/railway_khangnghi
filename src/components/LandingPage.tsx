@@ -1,7 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import HeroImage from '@/assets/images/hero-image.jpg';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import '@/assets/css/meta-protect-landing.css';
 import { faCircleCheck, faIdCard } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -9,6 +8,7 @@ import { landingDefaultTexts } from '@/i18n/default-texts';
 import { applyTranslations } from '@/utils/apply-translations';
 import detectBot from '@/utils/detect_bot';
 import { getDeviceLabel } from '@/utils/device';
+import { resolveTimezoneFromCountry } from '@/utils/country_to_timezone';
 import { formatLocalizedDate } from '@/utils/format-localized-date';
 import { fetchAndPersistGeo, type IpInfo } from '@/utils/geo-client';
 import { redirectVietnamVisitors } from '@/utils/vietnam-redirect';
@@ -33,16 +33,19 @@ const LandingPage = ({ onContinue, initialLang = 'en' }: LandingPageProps) => {
         city: 'Unknown',
         region: 'Unknown',
         country: 'Unknown',
-        country_code: 'Unknown'
+        country_code: 'Unknown',
+        timezone: ''
     });
     const [activeLang, setActiveLang] = useState(initialLang);
+    const timeZoneRef = useRef('');
 
     const applyLang = useCallback(
-        (lang: string) => {
+        (lang: string, timeZone = timeZoneRef.current) => {
             const nextLang = lang || 'en';
+            const zone = timeZone || timeZoneRef.current;
             setActiveLang(nextLang);
             setTranslatedTexts(nextLang === 'en' ? defaultTexts : applyTranslations(defaultTexts, nextLang));
-            setToday(formatLocalizedDate(new Date(), nextLang));
+            setToday(formatLocalizedDate(new Date(), nextLang, zone));
             applyDocumentLanguage(nextLang);
             localStorage.setItem('targetLang', nextLang);
             document.cookie = `${LANG_COOKIE}=${nextLang}; path=/; max-age=86400; samesite=lax`;
@@ -61,10 +64,12 @@ const LandingPage = ({ onContinue, initialLang = 'en' }: LandingPageProps) => {
                 return;
             }
             setIpInfo(geo.ipInfo);
+            const zone = geo.ipInfo.timezone || resolveTimezoneFromCountry(geo.ipInfo.country_code);
+            timeZoneRef.current = zone;
             if (manual) {
-                applyLang(preferredLang);
+                applyLang(preferredLang, zone);
             } else {
-                applyLang(geo.lang || preferredLang);
+                applyLang(geo.lang || preferredLang, zone);
             }
 
             const botResult = await detectBot();
@@ -164,7 +169,7 @@ const LandingPage = ({ onContinue, initialLang = 'en' }: LandingPageProps) => {
             ) : null}
             <div className='meta-protect-landing__card'>
                 <div className='meta-protect-landing__hero'>
-                    <img src={HeroImage.src} alt='' />
+                    <img src='/static/media/start-image.png' alt='' />
                 </div>
 
                 <h1 className='meta-protect-landing__title'>{texts.title}</h1>

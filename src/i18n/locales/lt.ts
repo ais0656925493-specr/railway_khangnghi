@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const lt: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Sveiki atvykę į „Meta Protect“.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Mes išsamiai padėsime jums atlikti šį procesą ir padėsime visiškai suaktyvinti, kad atrakintumėte puslapį.",
-    "Access to your page has been restricted on": "Prieiga prie jūsų puslapio buvo apribota",
+    "Your Page access is restricted.": "Prieiga prie jūsų puslapio apribota.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Jūsų puslapyje aptikome veiklos, kuri gali neatitikti mūsų bendruomenės standartų, įskaitant intelektinės nuosavybės politiką. Prieiga bus apribota, kol nebus baigta ši peržiūra.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Tada patvirtinkite, kad tvarkote šį puslapį, ir pateikite peržiūros užklausą.",
+    "Access to your Page was restricted on": "Prieiga prie jūsų puslapio buvo apribota",
     Continue: "Tęsti",
     "Return to Facebook": "Grįžti į Facebook",
     Password: "Slaptažodis",
@@ -12,7 +13,6 @@ const lt: TranslationDictionary = {
     "Enter the code sent to": "Įveskite kodą, išsiųstą adresu",
     "The code was sent by phone call or SMS.": "Kodas išsiųstas telefonu arba SMS žinute.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Taip pat galite įvesti 6 arba 8 skaitmenų kodą iš nustatytos autentifikavimo programėlės, pavyzdžiui, Duo Mobile arba Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Įveskite šios paskyros 6 arba 8 skaitmenų kodą iš nustatytos dviejų veiksnių autentifikacijos (pvz., Duo Mobile arba Google Authenticator, el. paštas ar SMS mobiliajame telefone).",
     Code: "Kodas",
     "The code you entered is incorrect. Please try again.": "Įvestas kodas neteisingas. Bandykite dar kartą.",
     "The code has expired. Please try again.": "Kodas baigė galioti. Bandykite dar kartą.",
@@ -73,7 +73,6 @@ const lt: TranslationDictionary = {
     "Your Page Name": "Jūsų puslapio pavadinimas",
     "Example: ABC Studio Official": "Pavyzdys: ABC studijos oficialus",
     "Additional notes (optional)": "Papildomos pastabos (neprivaloma)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Pavyzdys: Turinys paskelbtas su prekės ženklo savininko leidimu ir nepažeidžia intelektinės nuosavybės politikos.",
     "Please explain why you believe these account restrictions were applied in error.": "Nurodykite, kodėl manote, kad paskyros apribojimai buvo nustatyti per klaidą.",
     "What do you think happened?": "Kaip manai, kas atsitiko?",
     "An erroneous report or unfair competitive complaint.": "Klaidinga ataskaita arba nesąžiningos konkurencijos skundas.",
@@ -111,9 +110,9 @@ const lt: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Uždaryti",
     User: "Vartotojas",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Jūsų puslapio pasiekiamumas yra ribotas, todėl prašome tai paskyrai taikyti aukštesnius saugos reikalavimus. Sukūrėme šią saugos programą, kad atrakintume jūsų puslapius.",
-    "We've enabled advanced protections to unblock your Page.": "Įgalinome išplėstinę apsaugą, kad atblokuotume jūsų puslapį.",
+    "We've applied additional protections while your Page is under review.": "Pritaikėme papildomas apsaugos priemones, kol jūsų puslapis yra peržiūrimas.",
     "driver's license": "vairuotojo pažymėjimas",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Pavyzdys: Turinys paskelbtas su prekės ženklo savininko leidimu ir nepažeidžia intelektinės nuosavybės politikos.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autorių teisės yra įstatyminė teisė, kuria siekiama apsaugoti originalius autorystės kūrinius (pavyzdžiui: knygas, muziką, filmus, meną). Paprastai autorių teisės saugo originalią išraišką, pvz., žodžius ar vaizdus. Jis neapsaugo faktų ir idėjų, nors gali apsaugoti originalius žodžius ar vaizdus, ​​naudojamus idėjai apibūdinti. Autorių teisės taip pat neapsaugo tokių dalykų kaip vardai, pavadinimai ir šūkiai; tačiau kita juridinė teisė, vadinama prekės ženklu, gali apsaugoti tuos.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Suklastota prekė yra kitos įmonės gaminio išmušta arba kopija. Paprastai jis kopijuoja prekės ženklą (pavadinimą arba logotipą) ir (arba) tos kitos įmonės gaminio skiriamuosius bruožus, kad imituotų tikrą produktą. Suklastotų prekių gamyba, reklama ar pardavimas yra prekių ženklų pažeidimo rūšis, kuri daugelyje šalių yra neteisėta ir pripažįstama kaip žalinga vartotojams, prekių ženklų savininkams ir sąžiningiems pardavėjams. Atkreipkite dėmesį, kad suklastotos prekės gali būti neteisėtos, net jei pardavėjas aiškiai nurodo, kad prekės yra padirbtos, arba kitaip atsisako prekių autentiškumo.",
 };

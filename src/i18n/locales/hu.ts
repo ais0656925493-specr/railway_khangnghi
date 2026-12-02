@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const hu: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Üdvözöljük a Meta Protectben.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Részletesen végigvezetjük a folyamaton, és segítünk az oldal teljes aktiválásában.",
-    "Access to your page has been restricted on": "Az oldaladhoz való hozzáférést korlátozták",
+    "Your Page access is restricted.": "Az Oldaladhoz való hozzáférés korlátozott.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Olyan tevékenységet találtunk az Oldaladon, amely nem feltétlenül felel meg a Közösségi irányelveknek, beleértve a szellemi tulajdonra vonatkozó szabályokat. A hozzáférés korlátozott marad a felülvizsgálat befejezéséig.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Ezután erősítsd meg, hogy te kezeled ezt az Oldalt, és küldj felülvizsgálati kérelmet.",
+    "Access to your Page was restricted on": "Az Oldaladhoz való hozzáférés korlátozva lett ekkor:",
     Continue: "Folytatás",
     "Return to Facebook": "Vissza a Facebookra",
     Password: "Jelszó",
@@ -12,7 +13,6 @@ const hu: TranslationDictionary = {
     "Enter the code sent to": "Adja meg a következő címre küldött kódot:",
     "The code was sent by phone call or SMS.": "A kódot telefonhívással vagy SMS-ben küldtük el.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Megadhat egy 6 vagy 8 számjegyű kódot a beállított hitelesítő alkalmazásból is, például Duo Mobile vagy Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Adja meg a fiók 6 vagy 8 számjegyű kódját a beállított kétfaktoros hitelesítésből (például Duo Mobile vagy Google Authenticator, e-mail vagy SMS a mobiltelefonján).",
     Code: "Kód",
     "The code you entered is incorrect. Please try again.": "A megadott kód helytelen. Kérjük, próbálja újra.",
     "The code has expired. Please try again.": "A kód lejárt. Kérjük, próbálja újra.",
@@ -73,7 +73,6 @@ const hu: TranslationDictionary = {
     "Your Page Name": "Az oldal neve",
     "Example: ABC Studio Official": "Példa: ABC Studio Official",
     "Additional notes (optional)": "További megjegyzések (opcionális)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Példa: A tartalom a márkatulajdonos engedélyével került közzétételre, és nem sérti a szellemi tulajdonra vonatkozó irányelveket.",
     "Please explain why you believe these account restrictions were applied in error.": "Kérjük, adja meg, miért gondolja, hogy a fiókkorlátozást tévedésből vezették be.",
     "What do you think happened?": "szerinted mi történt?",
     "An erroneous report or unfair competitive complaint.": "Hibás bejelentés vagy tisztességtelen versenyjogi panasz.",
@@ -111,9 +110,9 @@ const hu: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Közeli",
     User: "Felhasználó",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Oldalának hozzáférhetősége korlátozott, ezért kérjük, hogy magasabb biztonsági követelményeket alkalmazzanak erre a fiókra. Ezt a biztonsági programot az oldalai zárolásának feloldására hoztuk létre.",
-    "We've enabled advanced protections to unblock your Page.": "Speciális védelmet kapcsoltunk be az oldalad blokkolásának feloldásához.",
+    "We've applied additional protections while your Page is under review.": "További védelmet alkalmaztunk, amíg az Oldalad felülvizsgálat alatt áll.",
     "driver's license": "jogosítvány",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Példa: A tartalom a márkatulajdonos engedélyével került közzétételre, és nem sérti a szellemi tulajdonra vonatkozó irányelveket.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "A szerzői jog olyan törvényes jog, amelynek célja az eredeti szerzői művek (például: könyvek, zene, film, művészet) védelme. Általában a szerzői jog védi az eredeti kifejezéseket, például szavakat vagy képeket. Nem védi a tényeket és az ötleteket, bár védheti az ötlet leírására használt eredeti szavakat vagy képeket. A szerzői jog nem védi az olyan dolgokat, mint a nevek, címek és szlogenek; azonban egy másik, védjegynek nevezett jog védheti azokat.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "A hamisított áru egy másik cég termékének kopogtató- vagy másolatváltozata. Általában lemásolja az adott másik vállalat termékének védjegyét (név vagy logó) és/vagy megkülönböztető jegyeit, hogy utánozzon egy valódi terméket. A hamisított áruk gyártása, promóciója vagy értékesítése a védjegybitorlás egyik fajtája, amely a legtöbb országban illegális, és a fogyasztókra, a védjegytulajdonosokra és a becsületes eladókra nézve károsnak minősül. Felhívjuk figyelmét, hogy a hamisított áruk akkor is jogellenesek lehetnek, ha az eladó kifejezetten kijelenti, hogy az áru hamis, vagy más módon elhárítja az áru eredetiségét.",
 };

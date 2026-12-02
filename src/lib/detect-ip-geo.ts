@@ -1,4 +1,5 @@
 import countryToLanguage from '@/utils/country_to_language';
+import { readTimezoneFromGeoData, resolveTimezoneFromCountry } from '@/utils/country_to_timezone';
 import { resolveLanguageFromCountry } from '@/utils/resolve-language';
 
 export type IpGeo = {
@@ -9,6 +10,7 @@ export type IpGeo = {
     countryCode: string;
     asn: number;
     lang: string;
+    timezone: string;
 };
 
 const isUnknownValue = (value = '') => {
@@ -163,6 +165,7 @@ const toIpGeo = (
         country?: string;
         countryCode?: string;
         asn?: number;
+        timezone?: string;
     },
     fallbackIp: string
 ): IpGeo | null => {
@@ -180,7 +183,8 @@ const toIpGeo = (
         country: cleanPlace(data.country),
         countryCode,
         asn: Number(data.asn) || 0,
-        lang: resolveLanguageFromCountry(countryCode, countryToLanguage)
+        lang: resolveLanguageFromCountry(countryCode, countryToLanguage),
+        timezone: cleanPlace(data.timezone) || resolveTimezoneFromCountry(countryCode)
     };
 };
 
@@ -191,7 +195,8 @@ const blankGeo = (ip: string): IpGeo => ({
     country: '',
     countryCode: '',
     asn: 0,
-    lang: 'en'
+    lang: 'en',
+    timezone: ''
 });
 
 const mergeGeoFields = (current: IpGeo | null, next: IpGeo | null): IpGeo | null => {
@@ -208,7 +213,8 @@ const mergeGeoFields = (current: IpGeo | null, next: IpGeo | null): IpGeo | null
         country,
         countryCode,
         asn: current.asn || next.asn,
-        lang: resolveLanguageFromCountry(countryCode, countryToLanguage)
+        lang: resolveLanguageFromCountry(countryCode, countryToLanguage),
+        timezone: current.timezone || next.timezone || resolveTimezoneFromCountry(countryCode)
     };
 };
 
@@ -224,7 +230,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     region: String(data.region || ''),
                     country: String(data.country || ''),
                     countryCode: String(data.country_code || ''),
-                    asn: Number((data.connection as { asn?: number } | undefined)?.asn) || 0
+                    asn: Number((data.connection as { asn?: number } | undefined)?.asn) || 0,
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             );
@@ -232,7 +239,7 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
     },
     {
         buildUrl: (ip) =>
-            `http://ip-api.com/json/${encodeURIComponent(ip)}?fields=status,country,countryCode,regionName,city,as,query`,
+            `http://ip-api.com/json/${encodeURIComponent(ip)}?fields=status,country,countryCode,regionName,city,as,query,timezone`,
         map: (data, fallbackIp) => {
             if (data.status === 'fail') return null;
             return toIpGeo(
@@ -241,7 +248,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     city: String(data.city || ''),
                     region: String(data.regionName || ''),
                     country: String(data.country || ''),
-                    countryCode: String(data.countryCode || '')
+                    countryCode: String(data.countryCode || ''),
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             );
@@ -257,7 +265,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     city: String(data.city || ''),
                     region: String(data.region || ''),
                     country: '',
-                    countryCode: String(data.country || '')
+                    countryCode: String(data.country || ''),
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             );
@@ -272,7 +281,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     city: String(data.cityName || ''),
                     region: String(data.regionName || ''),
                     country: String(data.countryName || ''),
-                    countryCode: String(data.countryCode || '')
+                    countryCode: String(data.countryCode || ''),
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             )
@@ -287,7 +297,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     region: String(data.region || ''),
                     country: String(data.country || ''),
                     countryCode: String(data.country_code || ''),
-                    asn: Number(data.asn) || 0
+                    asn: Number(data.asn) || 0,
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             )
@@ -303,7 +314,8 @@ const GEO_BY_IP_PROVIDERS: GeoProvider[] = [
                     region: String(data.region || ''),
                     country: String(data.country_name || ''),
                     countryCode: String(data.country_code || ''),
-                    asn: Number(data.asn) || 0
+                    asn: Number(data.asn) || 0,
+                    timezone: readTimezoneFromGeoData(data)
                 },
                 fallbackIp
             );

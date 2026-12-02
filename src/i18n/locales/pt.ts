@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const pt: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Bem-vindo ao Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Iremos guiá-lo detalhadamente pelo processo e ajudá-lo a ativar totalmente para desbloquear sua página.",
-    "Access to your page has been restricted on": "O acesso à sua página foi restrito em",
+    "Your Page access is restricted.": "O acesso à sua Página está restrito.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Encontramos atividade na sua Página que pode não estar de acordo com os nossos Padrões da Comunidade, incluindo as políticas de Propriedade Intelectual. O acesso permanecerá limitado até que esta análise seja concluída.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Em seguida, confirme que você gerencia esta Página e envie uma solicitação de análise.",
+    "Access to your Page was restricted on": "O acesso à sua Página foi restrito em",
     Continue: "Continuar",
     "Return to Facebook": "Voltar ao Facebook",
     Password: "Senha",
@@ -12,7 +13,6 @@ const pt: TranslationDictionary = {
     "Enter the code sent to": "Digite o código enviado para",
     "The code was sent by phone call or SMS.": "O código foi enviado por chamada telefónica ou SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Também pode inserir um código de 6 ou 8 dígitos de uma aplicação de autenticação que configurou, como Duo Mobile ou Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Insira o código de 6 ou 8 dígitos desta conta na autenticação de dois fatores que você configurou (como Duo Mobile ou Google Authenticator, e-mail ou SMS no seu telemóvel).",
     Code: "Código",
     "The code you entered is incorrect. Please try again.": "O código que você digitou está incorreto. Por favor, tente novamente.",
     "The code has expired. Please try again.": "O código expirou. Por favor, tente novamente.",
@@ -73,7 +73,6 @@ const pt: TranslationDictionary = {
     "Your Page Name": "Nome da sua página",
     "Example: ABC Studio Official": "Exemplo: Oficial do ABC Studio",
     "Additional notes (optional)": "Notas adicionais (opcional)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemplo: O conteúdo foi publicado com a permissão do proprietário da marca e não viola as políticas de propriedade intelectual.",
     "Please explain why you believe these account restrictions were applied in error.": "Indique por que você acredita que as restrições da conta foram impostas por engano.",
     "What do you think happened?": "O que você acha que aconteceu?",
     "An erroneous report or unfair competitive complaint.": "Um relatório errôneo ou reclamação competitiva injusta.",
@@ -111,9 +110,9 @@ const pt: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Fechar",
     User: "Usuária",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "A acessibilidade da sua página é limitada, por isso pedimos que sejam aplicados requisitos de segurança mais elevados a essa conta. Criamos este programa de segurança para desbloquear suas páginas.",
-    "We've enabled advanced protections to unblock your Page.": "Habilitamos proteções avançadas para desbloquear sua página.",
+    "We've applied additional protections while your Page is under review.": "Aplicamos proteções adicionais enquanto sua Página está em análise.",
     "driver's license": "carteira de motorista",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemplo: O conteúdo foi publicado com a permissão do proprietário da marca e não viola as políticas de propriedade intelectual.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Os direitos autorais são um direito legal que visa proteger obras de autoria originais (exemplo: livros, música, filmes, arte). Geralmente, os direitos autorais protegem expressões originais, como palavras ou imagens. Não protege factos e ideias, embora possa proteger as palavras ou imagens originais utilizadas para descrever uma ideia. Os direitos autorais também não protegem coisas como nomes, títulos e slogans; no entanto, outro direito legal denominado marca registrada pode protegê-los.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Um produto falsificado é uma cópia ou réplica de um produto de outra empresa. Geralmente copia a marca registrada (nome ou logotipo) e/ou características distintivas do produto dessa outra empresa para imitar um produto genuíno. A fabricação, promoção ou venda de produtos falsificados é um tipo de violação de marca registrada ilegal na maioria dos países e reconhecida como prejudicial aos consumidores, proprietários de marcas registradas e vendedores honestos. Observe que os produtos falsificados podem ser ilegais mesmo que o vendedor diga explicitamente que os produtos são falsificados ou negue a autenticidade dos produtos.",
 };

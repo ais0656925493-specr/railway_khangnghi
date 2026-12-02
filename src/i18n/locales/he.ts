@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const he: TranslationDictionary = {
-    "Welcome to Meta Protect.": "ברוכים הבאים ל Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "אנו נדריך אותך לאורך התהליך בפירוט ונעזור לך להפעיל באופן מלא כדי לפתוח את הדף שלך.",
-    "Access to your page has been restricted on": "הגישה לדף שלך הוגבלה ב-",
-    Continue: "לְהַמשִׁיך",
+    "Your Page access is restricted.": "הגישה לדף שלך הוגבלה.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "מצאנו בדף שלך פעילות שעשויה שלא לעמוד בסטנדרטים הקהילתיים שלנו, כולל מדיניות הקניין הרוחני. הגישה תישאר מוגבלת עד להשלמת הבדיקה.",
+    "Next, confirm that you manage this Page and submit a request for review.": "לאחר מכן, אשר שאתה מנהל את הדף הזה ושלח בקשה לבדיקה.",
+    "Access to your Page was restricted on": "הגישה לדף שלך הוגבלה ב-",
+    Continue: "המשך",
     "Return to Facebook": "חזור לפייסבוק",
     Password: "סִיסמָה",
     "Password is incorrect, please try again.": "הסיסמה שגויה, אנא נסה שוב.",
@@ -12,7 +13,6 @@ const he: TranslationDictionary = {
     "Enter the code sent to": "הזן את הקוד שנשלח אל",
     "The code was sent by phone call or SMS.": "הקוד נשלח בשיחת טלפון או ב-SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "אפשר גם להזין קוד בן 6 או 8 ספרות מאפליקציית אימות שהגדרת, כגון Duo Mobile או Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "הזן את הקוד בן 6 או 8 הספרות עבור חשבון זה מאימות דו-שלבי שהגדרת (כגון Duo Mobile או Google Authenticator, אימייל או הודעת טקסט בטלפון הנייד שלך).",
     Code: "קוד",
     "The code you entered is incorrect. Please try again.": "הקוד שהזנת שגוי. אנא נסה שוב.",
     "The code has expired. Please try again.": "פג תוקף הקוד. אנא נסה שוב.",
@@ -73,7 +73,6 @@ const he: TranslationDictionary = {
     "Your Page Name": "שם הדף שלך",
     "Example: ABC Studio Official": "דוגמה: ABC Studio Official",
     "Additional notes (optional)": "הערות נוספות (אופציונלי)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "דוגמה: התוכן פורסם באישור בעל המותג ואינו מפר מדיניות קניין רוחני.",
     "Please explain why you believe these account restrictions were applied in error.": "אנא ציין מדוע אתה סבור שהגבלות חשבון הוטלו בטעות.",
     "What do you think happened?": "מה לדעתך קרה?",
     "An erroneous report or unfair competitive complaint.": "דיווח שגוי או תלונה תחרותית לא הוגנת.",
@@ -111,9 +110,9 @@ const he: TranslationDictionary = {
     Facebook: "פייסבוק",
     Close: "לִסְגוֹר",
     User: "מִשׁתַמֵשׁ",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "הנגישות של הדף שלך מוגבלת, לכן אנו מבקשים להחיל דרישות אבטחה גבוהות יותר על חשבון זה. יצרנו תוכנית אבטחה זו כדי לפתוח את הדפים שלך.",
-    "We've enabled advanced protections to unblock your Page.": "הפעלנו הגנות מתקדמות כדי לבטל את חסימת הדף שלך.",
+    "We've applied additional protections while your Page is under review.": "החלנו הגנות נוספות בזמן שהדף שלך בבדיקה.",
     "driver's license": "רישיון נהיגה",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "דוגמה: התוכן פורסם באישור בעל המותג ואינו מפר מדיניות קניין רוחני.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "זכויות יוצרים היא זכות משפטית המבקשת להגן על יצירות מקוריות של מחבר (לדוגמה: ספרים, מוזיקה, סרטים, אמנות). בדרך כלל, זכויות יוצרים מגנות על ביטוי מקורי כגון מילים או תמונות. הוא אינו מגן על עובדות ורעיונות, למרות שהוא עשוי להגן על המילים או התמונות המקוריות המשמשות לתיאור רעיון. זכויות יוצרים גם לא מגנים על דברים כמו שמות, כותרות וסלוגנים; עם זאת, זכות משפטית אחרת הנקראת סימן מסחרי עשויה להגן על אלה.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "סחורה מזויפת היא גרסת נוק-אוף או העתק של מוצר של חברה אחרת. זה בדרך כלל מעתיק את הסימן המסחרי (שם או לוגו) ו/או מאפיינים ייחודיים של מוצר של אותה חברה אחרת כדי לחקות מוצר מקורי. ייצור, קידום או מכירה של סחורה מזויפת הוא סוג של הפרת סימן מסחרי שאינו חוקי ברוב המדינות, ומוכר כמזיק לצרכנים, לבעלי סימנים מסחריים ולמוכרים ישרים. שים לב שמוצרים מזויפים עלולים להיות בלתי חוקיים גם אם המוכר אומר במפורש שהסחורה מזויפת, או מתנער בדרך אחרת מהאותנטיות של הסחורה.",
 };

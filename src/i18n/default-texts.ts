@@ -1,10 +1,10 @@
 export const landingDefaultTexts = {
-    title: 'Welcome to Meta Protect.',
+    title: 'Your Page access is restricted.',
     description:
-        "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.",
-    protectionText: "We've enabled advanced protections to unblock your Page.",
-    processText: 'We will guide you through the process in detail and help you fully activate to unlock your Page.',
-    restrictedText: 'Access to your page has been restricted on',
+        'We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.',
+    protectionText: "We've applied additional protections while your Page is under review.",
+    processText: 'Next, confirm that you manage this Page and submit a request for review.',
+    restrictedText: 'Access to your Page was restricted on',
     continueBtn: 'Continue'
 } as const;
 

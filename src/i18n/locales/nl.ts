@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const nl: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Welkom bij Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "We begeleiden u gedetailleerd door het proces en helpen u volledig te activeren om uw pagina te ontgrendelen.",
-    "Access to your page has been restricted on": "De toegang tot uw pagina is beperkt op",
+    "Your Page access is restricted.": "De toegang tot je Pagina is beperkt.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "We hebben activiteit op je Pagina gevonden die mogelijk niet voldoet aan onze Community-normen, inclusief ons beleid inzake intellectueel eigendom. De toegang blijft beperkt totdat deze beoordeling is afgerond.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Bevestig vervolgens dat jij deze Pagina beheert en dien een verzoek tot beoordeling in.",
+    "Access to your Page was restricted on": "De toegang tot je Pagina is beperkt op",
     Continue: "Doorgaan",
     "Return to Facebook": "Keer terug naar Facebook",
     Password: "Wachtwoord",
@@ -12,7 +13,6 @@ const nl: TranslationDictionary = {
     "Enter the code sent to": "Voer de code in die is verzonden naar",
     "The code was sent by phone call or SMS.": "De code is verzonden via een telefoongesprek of sms.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "U kunt ook een 6- of 8-cijferige code invoeren uit een authenticator-app die u hebt ingesteld, zoals Duo Mobile of Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Voer de 6- of 8-cijferige code voor dit account in van de tweefactorauthenticatie die u hebt ingesteld (zoals Duo Mobile of Google Authenticator, e-mail of sms op uw mobiele telefoon).",
     Code: "Code",
     "The code you entered is incorrect. Please try again.": "De door u ingevoerde code is onjuist. Probeer het opnieuw.",
     "The code has expired. Please try again.": "De code is verlopen. Probeer het opnieuw.",
@@ -73,7 +73,6 @@ const nl: TranslationDictionary = {
     "Your Page Name": "Uw paginanaam",
     "Example: ABC Studio Official": "Voorbeeld: ABC Studio Officieel",
     "Additional notes (optional)": "Aanvullende opmerkingen (optioneel)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Voorbeeld: De inhoud is geplaatst met toestemming van de merkeigenaar en schendt geen beleid inzake intellectueel eigendom.",
     "Please explain why you believe these account restrictions were applied in error.": "Geef aan waarom u van mening bent dat accountbeperkingen per ongeluk zijn opgelegd.",
     "What do you think happened?": "Wat denk je dat er is gebeurd?",
     "An erroneous report or unfair competitive complaint.": "Een foutief rapport of een oneerlijke concurrentieklacht.",
@@ -111,9 +110,9 @@ const nl: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Dichtbij",
     User: "Gebruiker",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "De toegankelijkheid van uw pagina is beperkt, dus we vragen dat er hogere beveiligingseisen worden toegepast op dat account. We hebben dit beveiligingsprogramma gemaakt om uw pagina's te ontgrendelen.",
-    "We've enabled advanced protections to unblock your Page.": "We hebben geavanceerde beveiligingen ingeschakeld om de blokkering van uw pagina te deblokkeren.",
+    "We've applied additional protections while your Page is under review.": "We hebben extra beveiligingen toegepast terwijl je Pagina wordt beoordeeld.",
     "driver's license": "rijbewijs",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Voorbeeld: De inhoud is geplaatst met toestemming van de merkeigenaar en schendt geen beleid inzake intellectueel eigendom.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Auteursrecht is een wettelijk recht dat tot doel heeft originele werken van auteurschap te beschermen (bijvoorbeeld: boeken, muziek, film, kunst). Over het algemeen beschermt het auteursrecht de oorspronkelijke uitdrukking, zoals woorden of afbeeldingen. Het beschermt geen feiten en ideeën, hoewel het wel de oorspronkelijke woorden of beelden kan beschermen die worden gebruikt om een ​​idee te beschrijven. Het auteursrecht beschermt ook geen zaken als namen, titels en slogans; een ander wettelijk recht, een handelsmerk genaamd, zou deze echter kunnen beschermen.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Een namaakartikel is een namaak- of replicaversie van een product van een ander bedrijf. Het kopieert doorgaans het handelsmerk (naam of logo) en/of onderscheidende kenmerken van het product van dat andere bedrijf om een ​​echt product te imiteren. De productie, promotie of verkoop van nagemaakte goederen is een vorm van inbreuk op handelsmerken die in de meeste landen illegaal is en wordt erkend als schadelijk voor consumenten, handelsmerkeigenaren en eerlijke verkopers. Houd er rekening mee dat nagemaakte goederen onwettig kunnen zijn, zelfs als de verkoper expliciet zegt dat de goederen namaak zijn, of anderszins de authenticiteit van de goederen ontkent.",
 };

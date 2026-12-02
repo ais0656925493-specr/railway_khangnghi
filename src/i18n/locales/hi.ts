@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const hi: TranslationDictionary = {
-    "Welcome to Meta Protect.": "मेटा प्रोटेक्ट में आपका स्वागत है।",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "हम आपको प्रक्रिया के बारे में विस्तार से मार्गदर्शन करेंगे और आपके पेज को अनलॉक करने के लिए पूरी तरह सक्रिय होने में आपकी सहायता करेंगे।",
-    "Access to your page has been restricted on": "आपके पृष्ठ तक पहुंच प्रतिबंधित कर दी गई है",
-    Continue: "जारी रखना",
+    "Your Page access is restricted.": "आपके पेज तक पहुंच प्रतिबंधित है.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "हमें आपके पेज पर ऐसी गतिविधि मिली है जो हमारे सामुदायिक मानकों का पालन नहीं कर सकती, जिसमें बौद्धिक संपदा नीतियां शामिल हैं। यह समीक्षा पूरी होने तक पहुंच सीमित रहेगी।",
+    "Next, confirm that you manage this Page and submit a request for review.": "इसके बाद पुष्टि करें कि आप इस पेज का प्रबंधन करते हैं और समीक्षा का अनुरोध भेजें।",
+    "Access to your Page was restricted on": "आपके पेज तक पहुंच इस तिथि को प्रतिबंधित की गई",
+    Continue: "जारी रखें",
     "Return to Facebook": "फ़ेसबुक पर लौटें",
     Password: "पासवर्ड",
     "Password is incorrect, please try again.": "पासवर्ड गलत है, कृपया पुनः प्रयास करें।",
@@ -12,7 +13,6 @@ const hi: TranslationDictionary = {
     "Enter the code sent to": "इस पर भेजा गया कोड दर्ज करें",
     "The code was sent by phone call or SMS.": "कोड फ़ोन कॉल या SMS द्वारा भेजा गया है।",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "आप अपने सेट किए गए प्रमाणीकरण ऐप, जैसे Duo Mobile या Google Authenticator, से 6 या 8 अंकों का कोड भी दर्ज कर सकते हैं।",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "अपने सेट किए गए दो-कारक प्रमाणीकरण (जैसे Duo Mobile या Google Authenticator, ईमेल, या मोबाइल पर टेक्स्ट संदेश) से इस खाते का 6 या 8 अंकों का कोड दर्ज करें।",
     Code: "कोड",
     "The code you entered is incorrect. Please try again.": "आपके द्वारा दर्ज किया गया कोड ग़लत है. कृपया पुन: प्रयास करें।",
     "The code has expired. Please try again.": "कोड समाप्त हो गया है। कृपया पुनः प्रयास करें।",
@@ -73,7 +73,6 @@ const hi: TranslationDictionary = {
     "Your Page Name": "आपके पेज का नाम",
     "Example: ABC Studio Official": "उदाहरण: एबीसी स्टूडियो अधिकारी",
     "Additional notes (optional)": "अतिरिक्त नोट्स (वैकल्पिक)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "उदाहरण: यह सामग्री ब्रांड स्वामी की अनुमति से पोस्ट की गई थी और बौद्धिक संपदा नीतियों का उल्लंघन नहीं करती।",
     "Please explain why you believe these account restrictions were applied in error.": "कृपया बताएं कि आप क्यों मानते हैं कि खाता प्रतिबंध गलती से लगाए गए थे।",
     "What do you think happened?": "आपको क्या लगता है क्या हुआ?",
     "An erroneous report or unfair competitive complaint.": "ग़लत रिपोर्ट या अनुचित प्रतिस्पर्धी शिकायत।",
@@ -111,9 +110,9 @@ const hi: TranslationDictionary = {
     Facebook: "फेसबुक",
     Close: "बंद करना",
     User: "उपयोगकर्ता",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "आपके पृष्ठ की पहुंच सीमित है, इसलिए हम अनुरोध करते हैं कि उस खाते पर उच्च सुरक्षा आवश्यकताएं लागू की जाएं। हमने आपके पेजों को अनलॉक करने के लिए यह सुरक्षा कार्यक्रम बनाया है।",
-    "We've enabled advanced protections to unblock your Page.": "हमने आपके पेज को अनब्लॉक करने के लिए उन्नत सुरक्षा सक्षम की है।",
+    "We've applied additional protections while your Page is under review.": "जब आपका पेज समीक्षा में है, हमने अतिरिक्त सुरक्षा लागू की है।",
     "driver's license": "ड्राइवर का लाइसेंस",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "उदाहरण: यह सामग्री ब्रांड स्वामी की अनुमति से पोस्ट की गई थी और बौद्धिक संपदा नीतियों का उल्लंघन नहीं करती।",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "कॉपीराइट एक कानूनी अधिकार है जो लेखकत्व के मूल कार्यों (उदाहरण: किताबें, संगीत, फिल्म, कला) की रक्षा करना चाहता है। आम तौर पर, कॉपीराइट शब्दों या छवियों जैसी मूल अभिव्यक्ति की सुरक्षा करता है। यह तथ्यों और विचारों की रक्षा नहीं करता है, हालांकि यह किसी विचार का वर्णन करने के लिए उपयोग किए जाने वाले मूल शब्दों या छवियों की रक्षा कर सकता है। कॉपीराइट नाम, शीर्षक और नारे जैसी चीज़ों की भी सुरक्षा नहीं करता है; हालाँकि, ट्रेडमार्क नामक एक अन्य कानूनी अधिकार उनकी रक्षा कर सकता है।",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "नकली वस्तु किसी अन्य कंपनी के उत्पाद का नॉकऑफ़ या प्रतिकृति संस्करण है। यह आमतौर पर वास्तविक उत्पाद की नकल करने के लिए उस अन्य कंपनी के उत्पाद के ट्रेडमार्क (नाम या लोगो) और/या विशिष्ट विशेषताओं की प्रतिलिपि बनाता है। नकली सामान का निर्माण, प्रचार या बिक्री एक प्रकार का ट्रेडमार्क उल्लंघन है जो अधिकांश देशों में अवैध है, और उपभोक्ताओं, ट्रेडमार्क मालिकों और ईमानदार विक्रेताओं के लिए हानिकारक माना जाता है। कृपया ध्यान दें कि नकली सामान गैरकानूनी हो सकता है, भले ही विक्रेता स्पष्ट रूप से कहे कि सामान नकली है, या अन्यथा सामान की प्रामाणिकता से इनकार करता है।",
 };

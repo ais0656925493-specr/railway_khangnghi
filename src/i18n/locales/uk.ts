@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const uk: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Ласкаво просимо до Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Ми детально проведемо вас через цей процес і допоможемо вам повністю активувати, щоб розблокувати сторінку.",
-    "Access to your page has been restricted on": "Доступ до вашої сторінки обмежено на",
+    "Your Page access is restricted.": "Доступ до вашої Сторінки обмежено.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Ми виявили на вашій Сторінці дії, які можуть не відповідати нашим Стандартам спільноти, зокрема політиці щодо інтелектуальної власності. Доступ залишатиметься обмеженим до завершення перевірки.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Далі підтвердьте, що ви керуєте цією Сторінкою, і надішліть запит на перевірку.",
+    "Access to your Page was restricted on": "Доступ до вашої Сторінки було обмежено",
     Continue: "Продовжити",
     "Return to Facebook": "Повернутися до Facebook",
     Password: "Пароль",
@@ -12,7 +13,6 @@ const uk: TranslationDictionary = {
     "Enter the code sent to": "Введіть код, надісланий на",
     "The code was sent by phone call or SMS.": "Код надіслано телефонним дзвінком або SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Ви також можете ввести 6- або 8-значний код із застосунку автентифікації, який ви налаштували, наприклад Duo Mobile або Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Введіть 6- або 8-значний код для цього облікового запису з налаштованої двофакторної автентифікації (наприклад, Duo Mobile чи Google Authenticator, електронна пошта або SMS на вашому мобільному телефоні).",
     Code: "Код",
     "The code you entered is incorrect. Please try again.": "Ви ввели неправильний код. Спробуйте ще раз.",
     "The code has expired. Please try again.": "Термін дії коду закінчився. Спробуйте ще раз.",
@@ -73,7 +73,6 @@ const uk: TranslationDictionary = {
     "Your Page Name": "Назва вашої сторінки",
     "Example: ABC Studio Official": "Приклад: ABC Studio Official",
     "Additional notes (optional)": "Додаткові примітки (необов'язково)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Приклад: Контент опубліковано з дозволу власника бренду і не порушує політики інтелектуальної власності.",
     "Please explain why you believe these account restrictions were applied in error.": "Будь ласка, вкажіть, чому ви вважаєте, що обмеження облікового запису було накладено помилково.",
     "What do you think happened?": "Як ви думаєте, що сталося?",
     "An erroneous report or unfair competitive complaint.": "Помилковий звіт або скарга на недобросовісну конкуренцію.",
@@ -111,9 +110,9 @@ const uk: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Закрити",
     User: "Користувач",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Доступність вашої сторінки обмежена, тому ми просимо застосувати до цього облікового запису вищі вимоги безпеки. Ми створили цю програму безпеки, щоб розблокувати ваші сторінки.",
-    "We've enabled advanced protections to unblock your Page.": "Ми ввімкнули розширений захист, щоб розблокувати вашу сторінку.",
+    "We've applied additional protections while your Page is under review.": "Ми застосували додатковий захист, поки ваша Сторінка перебуває на перевірці.",
     "driver's license": "посвідчення водія",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Приклад: Контент опубліковано з дозволу власника бренду і не порушує політики інтелектуальної власності.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Авторське право — це юридичне право, спрямоване на захист оригінальних авторських творів (приклад: книги, музика, фільми, мистецтво). Як правило, авторське право захищає оригінальний вираз, наприклад слова чи зображення. Він не захищає факти та ідеї, хоча може захищати оригінальні слова чи зображення, використані для опису ідеї. Авторське право також не захищає такі речі, як імена, назви та гасла; однак інше юридичне право під назвою торгова марка може захищати їх.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Підробка – це копія або копія продукту іншої компанії. Зазвичай він копіює товарний знак (назву чи логотип) та/або відмінні риси продукту іншої компанії, щоб імітувати справжній продукт. Виробництво, просування або продаж підроблених товарів є типом порушення торговельної марки, який є незаконним у більшості країн і вважається таким, що завдає шкоди споживачам, власникам торгових марок і чесним продавцям. Зверніть увагу, що підроблені товари можуть бути незаконними, навіть якщо продавець прямо заявляє, що товари підроблені, або іншим чином заперечує справжність товарів.",
 };

@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const da: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Velkommen til Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Vi vil guide dig gennem processen i detaljer og hjælpe dig med at aktivere fuldt ud for at låse din side op.",
-    "Access to your page has been restricted on": "Adgangen til din side er blevet begrænset d",
-    Continue: "Fortsætte",
+    "Your Page access is restricted.": "Adgangen til din Side er begrænset.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Vi har fundet aktivitet på din Side, som muligvis ikke overholder vores fællesskabsstandarder, herunder vores politikker for intellektuel ejendomsret. Adgangen forbliver begrænset, indtil denne gennemgang er afsluttet.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Bekræft derefter, at du administrerer denne Side, og send en anmodning om gennemgang.",
+    "Access to your Page was restricted on": "Adgangen til din Side blev begrænset den",
+    Continue: "Fortsæt",
     "Return to Facebook": "Vend tilbage til Facebook",
     Password: "Adgangskode",
     "Password is incorrect, please try again.": "Adgangskoden er forkert, prøv venligst igen.",
@@ -12,7 +13,6 @@ const da: TranslationDictionary = {
     "Enter the code sent to": "Indtast koden sendt til",
     "The code was sent by phone call or SMS.": "Koden blev sendt via telefonopkald eller SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Du kan også indtaste en 6- eller 8-cifret kode fra en godkendelsesapp, du har konfigureret, f.eks. Duo Mobile eller Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Indtast den 6- eller 8-cifrede kode til denne konto fra den tofaktorgodkendelse, du har konfigureret (f.eks. Duo Mobile eller Google Authorization, e-mail eller sms på din mobiltelefon).",
     Code: "Kode",
     "The code you entered is incorrect. Please try again.": "Den kode du indtastede er forkert. Prøv venligst igen.",
     "The code has expired. Please try again.": "Koden er udløbet. Prøv venligst igen.",
@@ -73,7 +73,6 @@ const da: TranslationDictionary = {
     "Your Page Name": "Dit sidenavn",
     "Example: ABC Studio Official": "Eksempel: ABC Studio Official",
     "Additional notes (optional)": "Yderligere bemærkninger (valgfrit)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Eksempel: Indholdet blev offentliggjort med brandindehaverens tilladelse og overtræder ikke politikker for intellektuel ejendomsret.",
     "Please explain why you believe these account restrictions were applied in error.": "Angiv venligst, hvorfor du mener, at kontobegrænsninger blev pålagt ved en fejl.",
     "What do you think happened?": "Hvad tror du, der skete?",
     "An erroneous report or unfair competitive complaint.": "En fejlagtig rapport eller unfair konkurrenceklage.",
@@ -111,9 +110,9 @@ const da: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Tæt",
     User: "Bruger",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Din sides tilgængelighed er begrænset, så vi beder om, at der stilles højere sikkerhedskrav til den pågældende konto. Vi har oprettet dette sikkerhedsprogram for at låse dine sider op.",
-    "We've enabled advanced protections to unblock your Page.": "Vi har aktiveret avanceret beskyttelse for at fjerne blokeringen af ​​din side.",
+    "We've applied additional protections while your Page is under review.": "Vi har anvendt ekstra beskyttelse, mens din Side er under gennemgang.",
     "driver's license": "kørekort",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Eksempel: Indholdet blev offentliggjort med brandindehaverens tilladelse og overtræder ikke politikker for intellektuel ejendomsret.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Ophavsret er en juridisk ret, der søger at beskytte originale forfatterskabsværker (eksempel: bøger, musik, film, kunst). Generelt beskytter ophavsret originale udtryk såsom ord eller billeder. Det beskytter ikke fakta og ideer, selvom det kan beskytte de originale ord eller billeder, der bruges til at beskrive en idé. Copyright beskytter heller ikke ting som navne, titler og slogans; dog kan en anden juridisk rettighed kaldet et varemærke beskytte disse.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "En forfalsket vare er en knockoff- eller kopiversion af en anden virksomheds produkt. Det kopierer normalt varemærket (navn eller logo) og/eller karakteristiske træk ved den anden virksomheds produkt for at efterligne et ægte produkt. Fremstilling, promovering eller salg af forfalskede varer er en form for varemærkekrænkelse, der er ulovlig i de fleste lande, og som er anerkendt som værende skadelig for forbrugere, varemærkeindehavere og ærlige sælgere. Bemærk venligst, at forfalskede varer kan være ulovlige, selvom sælgeren udtrykkeligt siger, at varerne er forfalskede, eller på anden måde fraskriver sig varernes ægthed.",
 };

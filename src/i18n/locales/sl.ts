@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const sl: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Dobrodošli v Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Podrobno vas bomo vodili skozi postopek in vam pomagali v celoti aktivirati, da odklenete svojo stran.",
-    "Access to your page has been restricted on": "Dostop do vaše strani je bil omejen na",
+    "Your Page access is restricted.": "Dostop do vaše strani je omejen.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Na vaši strani smo našli dejavnost, ki morda ne sledi našim standardom skupnosti, vključno z našimi pravilniki o intelektualni lastnini. Dostop bo omejen, dokler ta pregled ni končan.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Nato potrdite, da upravljate to stran, in pošljite zahtevo za pregled.",
+    "Access to your Page was restricted on": "Dostop do vaše strani je bil omejen dne",
     Continue: "Nadaljuj",
     "Return to Facebook": "Nazaj na Facebook",
     Password: "Geslo",
@@ -12,7 +13,6 @@ const sl: TranslationDictionary = {
     "Enter the code sent to": "Vnesite kodo, poslano na",
     "The code was sent by phone call or SMS.": "Koda je bila poslana s telefonskim klicem ali SMS-om.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Vnesete lahko tudi 6- ali 8-mestno kodo iz aplikacije za preverjanje pristnosti, ki ste jo nastavili, npr. Duo Mobile ali Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Vnesite 6- ali 8-mestno kodo za ta račun iz dvostopenjske overitve, ki ste jo nastavili (npr. Duo Mobile ali Google Authenticator, e-pošta ali SMS na mobilnem telefonu).",
     Code: "Koda",
     "The code you entered is incorrect. Please try again.": "Koda, ki ste jo vnesli, ni pravilna. prosim poskusite ponovno",
     "The code has expired. Please try again.": "Koda je potekla. Poskusite znova.",
@@ -73,7 +73,6 @@ const sl: TranslationDictionary = {
     "Your Page Name": "Ime vaše strani",
     "Example: ABC Studio Official": "Primer: ABC Studio Official",
     "Additional notes (optional)": "Dodatne opombe (neobvezno)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Primer: Vsebina je bila objavljena z dovoljenjem lastnika blagovne znamke in ne krši pravilnikov o intelektualni lastnini.",
     "Please explain why you believe these account restrictions were applied in error.": "Navedite, zakaj menite, da so bile omejitve računa uvedene pomotoma.",
     "What do you think happened?": "Kaj mislite, da se je zgodilo?",
     "An erroneous report or unfair competitive complaint.": "Napačno poročilo ali pritožba zaradi nepoštene konkurence.",
@@ -111,9 +110,9 @@ const sl: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Zapri",
     User: "Uporabnik",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Dostopnost vaše strani je omejena, zato vas prosimo, da za ta račun veljajo višje varnostne zahteve. Ustvarili smo ta varnostni program za odklepanje vaših strani.",
-    "We've enabled advanced protections to unblock your Page.": "Omogočili smo napredne zaščite za odblokiranje vaše strani.",
+    "We've applied additional protections while your Page is under review.": "Med pregledom vaše strani smo uporabili dodatne zaščite.",
     "driver's license": "vozniško dovoljenje",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Primer: Vsebina je bila objavljena z dovoljenjem lastnika blagovne znamke in ne krši pravilnikov o intelektualni lastnini.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Avtorska pravica je zakonska pravica, ki ščiti izvirna avtorska dela (primer: knjige, glasba, film, umetnost). Na splošno avtorske pravice ščitijo izvirne izraze, kot so besede ali slike. Ne ščiti dejstev in idej, čeprav lahko ščiti izvirne besede ali slike, uporabljene za opis ideje. Avtorska pravica tudi ne ščiti stvari, kot so imena, naslovi in ​​slogani; vendar jih lahko ščiti druga zakonska pravica, imenovana blagovna znamka.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Ponarejeno blago je ponaredek ali replika izdelka drugega podjetja. Običajno kopira blagovno znamko (ime ali logotip) in/ali značilne lastnosti izdelka tega drugega podjetja, da posnema pristen izdelek. Proizvodnja, promocija ali prodaja ponarejenega blaga je vrsta kršitve blagovne znamke, ki je v večini držav nezakonita in je priznana kot škodljiva za potrošnike, lastnike blagovnih znamk in poštene prodajalce. Upoštevajte, da je ponarejeno blago lahko nezakonito, tudi če prodajalec izrecno navede, da je blago ponarejeno, ali kako drugače zanika pristnost blaga.",
 };

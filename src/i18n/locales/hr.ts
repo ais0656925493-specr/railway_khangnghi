@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const hr: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Dobro došli u Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Detaljno ćemo vas voditi kroz postupak i pomoći vam da u potpunosti aktivirate kako biste otključali svoju stranicu.",
-    "Access to your page has been restricted on": "Pristup vašoj stranici je ograničen na",
+    "Your Page access is restricted.": "Pristup vašoj stranici je ograničen.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Pronašli smo aktivnost na vašoj stranici koja možda nije u skladu s našim standardima zajednice, uključujući naša pravila o intelektualnom vlasništvu. Pristup će ostati ograničen dok se ovaj pregled ne završi.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Zatim potvrdite da upravljate ovom stranicom i pošaljite zahtjev za pregled.",
+    "Access to your Page was restricted on": "Pristup vašoj stranici bio je ograničen na",
     Continue: "Nastaviti",
     "Return to Facebook": "Povratak na Facebook",
     Password: "Lozinka",
@@ -12,7 +13,6 @@ const hr: TranslationDictionary = {
     "Enter the code sent to": "Unesite kod poslan na",
     "The code was sent by phone call or SMS.": "Kod je poslan telefonskim pozivom ili SMS-om.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Također možete unijeti 6- ili 8-znamenkasti kod iz aplikacije za autentifikaciju koju ste postavili, npr. Duo Mobile ili Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Unesite 6- ili 8-znamenkasti kod za ovaj račun iz dvofaktorske autentifikacije koju ste postavili (npr. Duo Mobile ili Google Authenticator, e-pošta ili SMS na mobilnom telefonu).",
     Code: "Kodirati",
     "The code you entered is incorrect. Please try again.": "Kod koji ste unijeli nije točan. Molimo pokušajte ponovo.",
     "The code has expired. Please try again.": "Kod je istekao. Molimo pokušajte ponovo.",
@@ -73,7 +73,6 @@ const hr: TranslationDictionary = {
     "Your Page Name": "Ime vaše stranice",
     "Example: ABC Studio Official": "Primjer: ABC Studio Official",
     "Additional notes (optional)": "Dodatne napomene (nije obavezno)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Primjer: Sadržaj je objavljen uz dopuštenje vlasnika marke i ne krši pravila intelektualnog vlasništva.",
     "Please explain why you believe these account restrictions were applied in error.": "Navedite zašto smatrate da su ograničenja računa nametnuta greškom.",
     "What do you think happened?": "Što misliš da se dogodilo?",
     "An erroneous report or unfair competitive complaint.": "Pogrešno izvješće ili pritužba na nepoštenu konkurenciju.",
@@ -111,9 +110,9 @@ const hr: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Zatvoriti",
     User: "Korisnik",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Pristupačnost vaše stranice je ograničena, stoga tražimo da se na taj račun primijene viši sigurnosni zahtjevi. Napravili smo ovaj sigurnosni program za otključavanje vaših stranica.",
-    "We've enabled advanced protections to unblock your Page.": "Omogućili smo naprednu zaštitu za deblokiranje vaše stranice.",
+    "We've applied additional protections while your Page is under review.": "Primijenili smo dodatne zaštite dok je vaša stranica u pregledu.",
     "driver's license": "vozačka dozvola",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Primjer: Sadržaj je objavljen uz dopuštenje vlasnika marke i ne krši pravila intelektualnog vlasništva.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autorsko pravo je zakonsko pravo koje nastoji zaštititi originalna autorska djela (primjer: knjige, glazba, film, umjetnost). Općenito, autorska prava štite izvorni izraz kao što su riječi ili slike. Ne štiti činjenice i ideje, iako može zaštititi izvorne riječi ili slike korištene za opisivanje ideje. Autorsko pravo također ne štiti stvari poput imena, naslova i slogana; međutim, drugo zakonsko pravo koje se zove zaštitni znak moglo bi ih zaštititi.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Krivotvoreni proizvod je kopija ili replika proizvoda druge tvrtke. Obično kopira zaštitni znak (ime ili logotip) i/ili razlikovna obilježja proizvoda te druge tvrtke kako bi oponašala originalni proizvod. Proizvodnja, promicanje ili prodaja krivotvorene robe vrsta je kršenja zaštitnih znakova koja je nezakonita u većini zemalja i prepoznata je kao štetna za potrošače, vlasnike zaštitnih znakova i poštene prodavače. Imajte na umu da krivotvorena roba može biti nezakonita čak i ako prodavatelj izričito kaže da je roba krivotvorena ili na neki drugi način odriče autentičnost robe.",
 };

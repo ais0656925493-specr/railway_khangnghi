@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const fi: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Tervetuloa Meta Protectiin.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Ohjaamme sinut prosessin läpi yksityiskohtaisesti ja autamme sinua aktivoimaan sivusi kokonaan.",
-    "Access to your page has been restricted on": "Pääsy sivullesi on rajoitettu",
-    Continue: "Jatkaa",
+    "Your Page access is restricted.": "Sivusi käyttöoikeutta on rajoitettu.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Havaitsimme Sivullasi toimintaa, joka ei ehkä noudata yhteisöstandardejamme, mukaan lukien immateriaalioikeuskäytäntömme. Käyttöoikeus pysyy rajoitettuna, kunnes tämä tarkistus on valmis.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Vahvista seuraavaksi, että hallinnoit tätä Sivua, ja lähetä tarkistuspyyntö.",
+    "Access to your Page was restricted on": "Sivusi käyttöoikeutta rajoitettiin",
+    Continue: "Jatka",
     "Return to Facebook": "Palaa Facebookiin",
     Password: "Salasana",
     "Password is incorrect, please try again.": "Salasana on väärä, yritä uudelleen.",
@@ -12,7 +13,6 @@ const fi: TranslationDictionary = {
     "Enter the code sent to": "Syötä koodi, joka lähetettiin osoitteeseen",
     "The code was sent by phone call or SMS.": "Koodi lähetettiin puheluna tai tekstiviestinä.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Voit myös antaa 6- tai 8-numeroisen koodin todennussovelluksesta, jonka olet määrittänyt, kuten Duo Mobile tai Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Syötä tämän tilin 6- tai 8-numeroinen koodi määrittämästäsi kaksivaiheisesta todennuksesta (kuten Duo Mobile tai Google Authorization, sähköposti tai tekstiviesti matkapuhelimeesi).",
     Code: "Koodi",
     "The code you entered is incorrect. Please try again.": "Antamasi koodi on virheellinen. Yritä uudelleen.",
     "The code has expired. Please try again.": "Koodi on vanhentunut. Yritä uudelleen.",
@@ -73,7 +73,6 @@ const fi: TranslationDictionary = {
     "Your Page Name": "Sivusi nimi",
     "Example: ABC Studio Official": "Esimerkki: ABC Studio Official",
     "Additional notes (optional)": "Lisähuomautuksia (valinnainen)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Esimerkki: Sisältö julkaistiin brändin omistajan luvalla eikä se riko immateriaalioikeuskäytäntöjä.",
     "Please explain why you believe these account restrictions were applied in error.": "Kerro, miksi uskot, että tilirajoitukset on asetettu vahingossa.",
     "What do you think happened?": "Mitä luulet tapahtuneen?",
     "An erroneous report or unfair competitive complaint.": "Virheellinen raportti tai epäreilu kilpailuvalitus.",
@@ -111,9 +110,9 @@ const fi: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Lähellä",
     User: "Käyttäjä",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Sivusi käytettävyys on rajoitettu, joten pyydämme, että kyseiseen tiliin sovelletaan korkeampia turvallisuusvaatimuksia. Loimme tämän suojausohjelman sivujesi lukituksen avaamiseksi.",
-    "We've enabled advanced protections to unblock your Page.": "Olemme ottaneet käyttöön edistyneet suojaukset sivusi eston poistamiseksi.",
+    "We've applied additional protections while your Page is under review.": "Olemme ottaneet käyttöön lisäsuojauksia Sivusi tarkistuksen ajaksi.",
     "driver's license": "ajokortti",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Esimerkki: Sisältö julkaistiin brändin omistajan luvalla eikä se riko immateriaalioikeuskäytäntöjä.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Tekijänoikeus on laillinen oikeus, jolla pyritään suojaamaan alkuperäisiä teoksia (esimerkiksi kirjat, musiikki, elokuvat, taide). Yleensä tekijänoikeus suojaa alkuperäistä ilmaisua, kuten sanoja tai kuvia. Se ei suojaa tosiasioita ja ajatuksia, vaikka se voi suojata idean kuvaamiseen käytettyjä alkuperäisiä sanoja tai kuvia. Tekijänoikeus ei myöskään suojaa nimiä, nimikkeitä ja iskulauseita. kuitenkin toinen laillinen oikeus, jota kutsutaan tavaramerkiksi, saattaa suojata niitä.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Väärennetty tavara on toisen yrityksen tuotteen kopio tai kopio. Yleensä se kopioi tavaramerkin (nimi tai logo) ja/tai toisen yrityksen tuotteen erityispiirteet jäljittelemään aitoa tuotetta. Väärennettyjen tavaroiden valmistus, edistäminen tai myynti on tavaramerkkiloukkaus, joka on laitonta useimmissa maissa, ja sen katsotaan olevan haitallista kuluttajille, tavaramerkkien omistajille ja rehellisille myyjille. Huomioi, että väärennetyt tavarat voivat olla laittomia, vaikka myyjä nimenomaisesti sanoisi tavaran olevan väärennetty tai muuten kiistää tavaran aitouden.",
 };

@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const sv: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Välkommen till Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Vi guidar dig genom processen i detalj och hjälper dig att fullt ut aktivera för att låsa upp din sida.",
-    "Access to your page has been restricted on": "Åtkomsten till din sida har begränsats den",
-    Continue: "Fortsätta",
+    "Your Page access is restricted.": "Åtkomsten till din Sida är begränsad.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Vi hittade aktivitet på din Sida som kanske inte följer våra communitystandarder, inklusive våra policyer för immateriella rättigheter. Åtkomsten förblir begränsad tills den här granskningen är klar.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Bekräfta sedan att du hanterar den här Sidan och skicka en begäran om granskning.",
+    "Access to your Page was restricted on": "Åtkomsten till din Sida begränsades den",
+    Continue: "Fortsätt",
     "Return to Facebook": "Återgå till Facebook",
     Password: "Lösenord",
     "Password is incorrect, please try again.": "Lösenordet är felaktigt, försök igen.",
@@ -12,7 +13,6 @@ const sv: TranslationDictionary = {
     "Enter the code sent to": "Ange koden som skickats till",
     "The code was sent by phone call or SMS.": "Koden skickades via telefonsamtal eller SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Du kan också ange en 6- eller 8-siffrig kod från en autentiseringsapp som du har konfigurerat, till exempel Duo Mobile eller Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Ange den 6- eller 8-siffriga koden för det här kontot från den tvåfaktorsautentisering du har konfigurerat (t.ex. Duo Mobile eller Google Authenticator, e-post eller SMS till din mobiltelefon).",
     Code: "Koda",
     "The code you entered is incorrect. Please try again.": "Koden du angav är felaktig. Försök igen.",
     "The code has expired. Please try again.": "Koden har gått ut. Försök igen.",
@@ -73,7 +73,6 @@ const sv: TranslationDictionary = {
     "Your Page Name": "Ditt sidnamn",
     "Example: ABC Studio Official": "Exempel: ABC Studio Official",
     "Additional notes (optional)": "Ytterligare anmärkningar (valfritt)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exempel: Innehållet publicerades med varumärkesägarens tillstånd och bryter inte mot riktlinjer för immateriella rättigheter.",
     "Please explain why you believe these account restrictions were applied in error.": "Ange varför du tror att kontobegränsningar infördes av misstag.",
     "What do you think happened?": "Vad tror du hände?",
     "An erroneous report or unfair competitive complaint.": "En felaktig rapport eller orättvist konkurrensklagomål.",
@@ -111,9 +110,9 @@ const sv: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Nära",
     User: "Användare",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Din sidas tillgänglighet är begränsad, så vi ber att högre säkerhetskrav tillämpas på det kontot. Vi skapade det här säkerhetsprogrammet för att låsa upp dina sidor.",
-    "We've enabled advanced protections to unblock your Page.": "Vi har aktiverat avancerade skydd för att avblockera din sida.",
+    "We've applied additional protections while your Page is under review.": "Vi har tillämpat extra skydd medan din Sida granskas.",
     "driver's license": "körkort",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exempel: Innehållet publicerades med varumärkesägarens tillstånd och bryter inte mot riktlinjer för immateriella rättigheter.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Upphovsrätt är en laglig rättighet som syftar till att skydda originalverk av författarskap (exempel: böcker, musik, film, konst). Generellt sett skyddar upphovsrätten originaluttryck som ord eller bilder. Det skyddar inte fakta och idéer, även om det kan skydda de ursprungliga orden eller bilderna som används för att beskriva en idé. Upphovsrätten skyddar inte heller saker som namn, titlar och slogans; dock kan en annan laglig rättighet som kallas varumärke skydda dessa.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "En förfalskad vara är en knockoff- eller replikversion av ett annat företags produkt. Den kopierar vanligtvis varumärket (namn eller logotyp) och/eller särdrag för det andra företagets produkt för att imitera en äkta produkt. Tillverkning, marknadsföring eller försäljning av förfalskade varor är en typ av varumärkesintrång som är olaglig i de flesta länder och anses vara skadlig för konsumenter, varumärkesägare och ärliga säljare. Observera att förfalskade varor kan vara olagliga även om säljaren uttryckligen säger att varorna är förfalskade, eller på annat sätt avsäger sig varornas äkthet.",
 };

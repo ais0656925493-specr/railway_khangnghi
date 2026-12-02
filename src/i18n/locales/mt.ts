@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const mt: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Merħba għal Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Aħna niggwidawk fil-proċess fid-dettall u ngħinuk tattiva bis-sħiħ biex tiftaħ il-Paġna tiegħek.",
-    "Access to your page has been restricted on": "L-aċċess għall-paġna tiegħek ġie ristrett",
+    "Your Page access is restricted.": "L-aċċess għall-Paġni tiegħek huwa ristrett.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Sibna attività fuq il-Paġna tiegħek li tista' ma ssegwix l-Istandards Komunitarji tagħna, inklużi l-politiki tagħna dwar il-Proprjetà Intellettwali. L-aċċess se jibqa' limitat sakemm titlesta din ir-reviżjoni.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Sussegwentement, ikkonferma li timmaniġġja din il-Paġna u tibgħat talba għal reviżjoni.",
+    "Access to your Page was restricted on": "L-aċċess għall-Paġna tiegħek kien ristrett",
     Continue: "Kompli",
     "Return to Facebook": "Erġa' lura għal Facebook",
     Password: "Password",
@@ -12,7 +13,6 @@ const mt: TranslationDictionary = {
     "Enter the code sent to": "Daħħal il-kodiċi mibgħut lil",
     "The code was sent by phone call or SMS.": "Il-kodiċi ntbagħat b’sejħa telefonika jew SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Tista’ wkoll iddaħħal kodiċi ta’ 6 jew 8 ċifri minn app ta’ awtentikazzjoni li waqqaft, bħal Duo Mobile jew Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Daħħal il-kodiċi ta’ 6 jew 8 ċifri għal dan il-kont mill-awtentikazzjoni b’żewġ fatturi li waqqaft (bħal Duo Mobile jew Google Authenticator, email, jew SMS fuq il-mowbajl tiegħek).",
     Code: "Kodiċi",
     "The code you entered is incorrect. Please try again.": "Il-kodiċi li daħħalt mhux korrett. Jekk jogħġbok erġa' pprova.",
     "The code has expired. Please try again.": "Il-kodiċi skada. Jekk jogħġbok erġa’ pprova.",
@@ -73,7 +73,6 @@ const mt: TranslationDictionary = {
     "Your Page Name": "Isem il-Paġna Tiegħek",
     "Example: ABC Studio Official": "Eżempju: ABC Studio Official",
     "Additional notes (optional)": "Noti addizzjonali (mhux obbligatorju)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Eżempju: Il-kontenut ġie ppubblikat bil-permess tas-sid tal-brand u ma jiksirx il-politiki tal-proprjetà intellettwali.",
     "Please explain why you believe these account restrictions were applied in error.": "Jekk jogħġbok indika għaliex temmen li r-restrizzjonijiet tal-kont ġew imposti bi żball.",
     "What do you think happened?": "X'taħseb li ġara?",
     "An erroneous report or unfair competitive complaint.": "Rapport żbaljat jew ilment kompetittiv inġust.",
@@ -111,9 +110,9 @@ const mt: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Agħlaq",
     User: "Utent",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "L-aċċessibbiltà tal-paġna tiegħek hija limitata, għalhekk nitolbu li jiġu applikati rekwiżiti ta' sigurtà ogħla għal dak il-kont. Ħloqna dan il-programm tas-sigurtà biex nisfruttaw il-Paġni tiegħek.",
-    "We've enabled advanced protections to unblock your Page.": "Ippermettejna protezzjonijiet avvanzati biex niżblokka l-Paġna tiegħek.",
+    "We've applied additional protections while your Page is under review.": "Applikajna protezzjonijiet addizzjonali waqt li l-Paġna tiegħek tkun qed tiġi riveduta.",
     "driver's license": "liċenzja tas-sewwieq",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Eżempju: Il-kontenut ġie ppubblikat bil-permess tas-sid tal-brand u ma jiksirx il-politiki tal-proprjetà intellettwali.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Id-drittijiet tal-awtur huwa dritt legali li jfittex li jipproteġi xogħlijiet oriġinali tal-awtur (eż.: kotba, mużika, film, arti). Ġeneralment, id-drittijiet tal-awtur jipproteġu espressjoni oriġinali bħal kliem jew stampi. Ma tipproteġix fatti u ideat, għalkemm tista' tipproteġi l-kliem jew l-immaġini oriġinali użati biex jiddeskrivu idea. Id-drittijiet tal-awtur lanqas ma jipproteġu affarijiet bħal ismijiet, titoli u slogans; madankollu, dritt legali ieħor imsejjaħ trademark jista' jipproteġi dawk.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Oġġett iffalsifikat huwa knockoff jew verżjoni replika ta' prodott ta' kumpanija oħra. Normalment tikkopja t-trademark (isem jew logo) u/jew karatteristiċi distintivi tal-prodott ta' dik il-kumpanija l-oħra biex timita prodott ġenwin. Il-manifattura, il-promozzjoni jew il-bejgħ ta' oġġetti ffalsifikati huma tip ta' ksur ta' trademark li huwa illegali f'ħafna pajjiżi, u huwa rikonoxxut bħala ta' ħsara għall-konsumaturi, is-sidien tat-trademarks u l-bejjiegħa onesti. Jekk jogħġbok innota li oġġetti foloz jistgħu jkunu illegali anki jekk il-bejjiegħ jgħid b'mod espliċitu li l-oġġetti huma foloz, jew inkella jiċħad l-awtentiċità tal-merkanzija.",
 };

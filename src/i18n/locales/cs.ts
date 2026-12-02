@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const cs: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Vítejte v Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Provedeme vás podrobně procesem a pomůžeme vám plně aktivovat a odemknout vaši stránku.",
-    "Access to your page has been restricted on": "Přístup k vaší stránce byl omezen na",
+    "Your Page access is restricted.": "Přístup ke vaší Stránce je omezen.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Na vaší Stránce jsme našli aktivitu, která nemusí být v souladu s našimi Komunitními standardy, včetně zásad duševního vlastnictví. Přístup zůstane omezený, dokud nebude tato kontrola dokončena.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Dále potvrďte, že tuto Stránku spravujete, a odešlete žádost o kontrolu.",
+    "Access to your Page was restricted on": "Přístup k vaší Stránce byl omezen dne",
     Continue: "Pokračovat",
     "Return to Facebook": "Vraťte se na Facebook",
     Password: "Heslo",
@@ -12,7 +13,6 @@ const cs: TranslationDictionary = {
     "Enter the code sent to": "Zadejte kód odeslaný na",
     "The code was sent by phone call or SMS.": "Kód byl odeslán telefonátem nebo SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Můžete také zadat 6- nebo 8místný kód z ověřovací aplikace, kterou jste nastavili, například Duo Mobile nebo Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Zadejte 6- nebo 8místný kód pro tento účet z dvoufaktorového ověření, které jste nastavili (například Duo Mobile nebo Google Authorization, e-mail nebo SMS ve vašem mobilním telefonu).",
     Code: "Kód",
     "The code you entered is incorrect. Please try again.": "Zadaný kód je nesprávný. Zkuste to znovu.",
     "The code has expired. Please try again.": "Kód vypršel. Zkuste to znovu.",
@@ -73,7 +73,6 @@ const cs: TranslationDictionary = {
     "Your Page Name": "Název vaší stránky",
     "Example: ABC Studio Official": "Příklad: ABC Studio Official",
     "Additional notes (optional)": "Další poznámky (volitelné)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Příklad: Obsah byl zveřejněn se souhlasem vlastníka značky a neporušuje zásady duševního vlastnictví.",
     "Please explain why you believe these account restrictions were applied in error.": "Uveďte, proč se domníváte, že omezení účtu byla zavedena omylem.",
     "What do you think happened?": "co myslíš, že se stalo?",
     "An erroneous report or unfair competitive complaint.": "Chybná zpráva nebo stížnost na nekalou soutěž.",
@@ -111,9 +110,9 @@ const cs: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Blízko",
     User: "Uživatel",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Přístupnost vaší stránky je omezená, proto žádáme, aby byly na tento účet uplatněny vyšší požadavky na zabezpečení. Tento bezpečnostní program jsme vytvořili k odemknutí vašich stránek.",
-    "We've enabled advanced protections to unblock your Page.": "Pro odblokování vaší stránky jsme povolili pokročilé ochrany.",
+    "We've applied additional protections while your Page is under review.": "Během kontroly vaší Stránky jsme uplatnili dodatečnou ochranu.",
     "driver's license": "řidičský průkaz",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Příklad: Obsah byl zveřejněn se souhlasem vlastníka značky a neporušuje zásady duševního vlastnictví.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autorské právo je zákonné právo, které se snaží chránit původní autorská díla (příklad: knihy, hudba, film, umění). Obecně platí, že autorská práva chrání původní výrazy, jako jsou slova nebo obrázky. Nechrání fakta a myšlenky, i když může chránit původní slova nebo obrázky použité k popisu myšlenky. Autorská práva také nechrání věci jako jména, názvy a slogany; ty však může chránit jiné zákonné právo zvané ochranná známka.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Padělané zboží je sražená verze nebo replika produktu jiné společnosti. Obvykle kopíruje ochrannou známku (název nebo logo) a/nebo rozlišovací znaky produktu jiné společnosti, aby napodobil pravý produkt. Výroba, propagace nebo prodej padělaného zboží je druh porušení ochranné známky, který je ve většině zemí nezákonný a je považován za škodlivý pro spotřebitele, vlastníky ochranných známek a poctivé prodejce. Vezměte prosím na vědomí, že padělané zboží může být protiprávní i v případě, že prodejce výslovně uvádí, že jde o padělek, nebo jinak popírá pravost zboží.",
 };

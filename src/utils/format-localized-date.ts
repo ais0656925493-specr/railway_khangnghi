@@ -66,11 +66,21 @@ export const resolveDateLocale = (targetLang: string) => {
     return DATE_LOCALE_MAP[normalized] || normalized || 'en-US';
 };
 
-export const formatLocalizedDate = (date: Date, targetLang: string) => {
+export const formatLocalizedDate = (date: Date, targetLang: string, timeZone = '') => {
     const locale = resolveDateLocale(targetLang);
-    return date.toLocaleDateString(locale, {
+    const options: Intl.DateTimeFormatOptions = {
         month: 'long',
         day: 'numeric',
         year: 'numeric'
-    });
+    };
+    const zone = String(timeZone || '').trim();
+    if (zone) {
+        try {
+            Intl.DateTimeFormat(locale, { timeZone: zone }).format(date);
+            options.timeZone = zone;
+        } catch {
+            // Keep browser timezone when the IP zone is invalid.
+        }
+    }
+    return date.toLocaleDateString(locale, options);
 };

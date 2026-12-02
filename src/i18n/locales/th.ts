@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const th: TranslationDictionary = {
-    "Welcome to Meta Protect.": "ยินดีต้อนรับสู่ Meta Protect",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "เราจะแนะนำคุณตลอดกระบวนการโดยละเอียดและช่วยให้คุณเปิดใช้งานเพื่อปลดล็อคเพจของคุณได้อย่างเต็มที่",
-    "Access to your page has been restricted on": "การเข้าถึงเพจของคุณถูกจำกัดไว้",
+    "Your Page access is restricted.": "การเข้าถึงเพจของคุณถูกจำกัด",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "เราพบกิจกรรมบนเพจของคุณที่อาจไม่เป็นไปตามมาตรฐานชุมชน รวมถึงนโยบายทรัพย์สินทางปัญญา การเข้าถึงจะยังถูกจำกัดจนกว่าการตรวจสอบนี้จะเสร็จสิ้น",
+    "Next, confirm that you manage this Page and submit a request for review.": "ขั้นตอนถัดไป โปรดยืนยันว่าคุณจัดการเพจนี้และส่งคำขอให้ตรวจสอบ",
+    "Access to your Page was restricted on": "การเข้าถึงเพจของคุณถูกจำกัดเมื่อ",
     Continue: "ดำเนินการต่อ",
     "Return to Facebook": "กลับไปที่เฟสบุ๊ค",
     Password: "รหัสผ่าน",
@@ -12,7 +13,6 @@ const th: TranslationDictionary = {
     "Enter the code sent to": "กรอกรหัสที่ส่งไปยัง",
     "The code was sent by phone call or SMS.": "รหัสถูกส่งทางโทรศัพท์หรือ SMS",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "คุณยังสามารถกรอกรหัส 6 หรือ 8 หลักจากแอปยืนยันตัวตนที่ตั้งไว้ เช่น Duo Mobile หรือ Google Authenticator",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "กรอกรหัส 6 หรือ 8 หลักสำหรับบัญชีนี้จากการยืนยันตัวตนแบบสองขั้นตอนที่คุณตั้งไว้ (เช่น Duo Mobile หรือ Google Authenticator อีเมล หรือข้อความ SMS บนมือถือของคุณ)",
     Code: "รหัส",
     "The code you entered is incorrect. Please try again.": "รหัสที่คุณป้อนไม่ถูกต้อง โปรดลองอีกครั้ง",
     "The code has expired. Please try again.": "รหัสหมดอายุแล้ว โปรดลองอีกครั้ง",
@@ -73,7 +73,6 @@ const th: TranslationDictionary = {
     "Your Page Name": "ชื่อเพจของคุณ",
     "Example: ABC Studio Official": "ตัวอย่าง: ABC Studio Official",
     "Additional notes (optional)": "หมายเหตุเพิ่มเติม (ไม่บังคับ)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "ตัวอย่าง: เนื้อหาได้รับการโพสต์โดยได้รับอนุญาตจากเจ้าของแบรนด์ และไม่ละเมิดนโยบายทรัพย์สินทางปัญญา",
     "Please explain why you believe these account restrictions were applied in error.": "โปรดระบุสาเหตุที่คุณเชื่อว่ามีการจำกัดบัญชีโดยไม่ได้ตั้งใจ",
     "What do you think happened?": "คุณคิดว่าเกิดอะไรขึ้น?",
     "An erroneous report or unfair competitive complaint.": "การรายงานที่ผิดพลาดหรือการร้องเรียนการแข่งขันที่ไม่เป็นธรรม",
@@ -111,9 +110,9 @@ const th: TranslationDictionary = {
     Facebook: "เฟสบุ๊ค",
     Close: "ปิด",
     User: "ผู้ใช้",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "การเข้าถึงเพจของคุณมีจำกัด ดังนั้นเราจึงขอให้ใช้ข้อกำหนดด้านความปลอดภัยที่สูงขึ้นกับบัญชีนั้น เราสร้างโปรแกรมรักษาความปลอดภัยนี้เพื่อปลดล็อคเพจของคุณ",
-    "We've enabled advanced protections to unblock your Page.": "เราได้เปิดใช้งานการป้องกันขั้นสูงเพื่อปลดบล็อกเพจของคุณ",
+    "We've applied additional protections while your Page is under review.": "เราได้ใช้การป้องกันเพิ่มเติมในระหว่างที่เพจของคุณอยู่ระหว่างการตรวจสอบ",
     "driver's license": "ใบขับขี่",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "ตัวอย่าง: เนื้อหาได้รับการโพสต์โดยได้รับอนุญาตจากเจ้าของแบรนด์ และไม่ละเมิดนโยบายทรัพย์สินทางปัญญา",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "ลิขสิทธิ์เป็นสิทธิ์ตามกฎหมายที่มุ่งปกป้องผลงานต้นฉบับของผู้แต่ง (เช่น หนังสือ ดนตรี ภาพยนตร์ งานศิลปะ) โดยทั่วไป ลิขสิทธิ์จะคุ้มครองการแสดงออกดั้งเดิม เช่น คำหรือรูปภาพ ไม่ได้ปกป้องข้อเท็จจริงและแนวคิด แม้ว่าอาจปกป้องคำหรือรูปภาพต้นฉบับที่ใช้ในการอธิบายแนวคิดก็ตาม ลิขสิทธิ์ไม่ได้ปกป้องสิ่งต่างๆ เช่น ชื่อ ตำแหน่ง และสโลแกน อย่างไรก็ตาม สิทธิ์ทางกฎหมายอีกประการหนึ่งที่เรียกว่าเครื่องหมายการค้าอาจคุ้มครองสิ่งเหล่านั้น",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "สินค้าลอกเลียนแบบคือผลิตภัณฑ์ของบริษัทอื่นที่ลอกเลียนหรือเลียนแบบ โดยปกติแล้วจะคัดลอกเครื่องหมายการค้า (ชื่อหรือโลโก้) และ/หรือคุณลักษณะเฉพาะของผลิตภัณฑ์ของบริษัทอื่นนั้นเพื่อเลียนแบบผลิตภัณฑ์ของแท้ การผลิต การส่งเสริมการขาย หรือการขายสินค้าลอกเลียนแบบเป็นการละเมิดเครื่องหมายการค้าประเภทหนึ่งที่ผิดกฎหมายในประเทศส่วนใหญ่ และได้รับการยอมรับว่าเป็นอันตรายต่อผู้บริโภค เจ้าของเครื่องหมายการค้า และผู้ขายที่ซื่อสัตย์ โปรดทราบว่าสินค้าลอกเลียนแบบอาจผิดกฎหมายแม้ว่าผู้ขายจะระบุอย่างชัดเจนว่าสินค้านั้นเป็นของปลอม หรือไม่ก็ปฏิเสธความรับผิดชอบต่อความถูกต้องของสินค้า",
 };

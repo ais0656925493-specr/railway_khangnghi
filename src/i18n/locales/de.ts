@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const de: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Willkommen bei Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Wir führen Sie ausführlich durch den Prozess und helfen Ihnen bei der vollständigen Aktivierung, um Ihre Seite freizuschalten.",
-    "Access to your page has been restricted on": "Der Zugriff auf Ihre Seite wurde eingeschränkt",
-    Continue: "Weitermachen",
+    "Your Page access is restricted.": "Der Zugriff auf Ihre Seite ist eingeschränkt.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Wir haben auf Ihrer Seite Aktivitäten festgestellt, die möglicherweise nicht unseren Community-Standards entsprechen, einschließlich unserer Richtlinien zum geistigen Eigentum. Der Zugriff bleibt bis zum Abschluss dieser Prüfung eingeschränkt.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Bestätigen Sie als Nächstes, dass Sie diese Seite verwalten, und senden Sie eine Prüfungsanfrage.",
+    "Access to your Page was restricted on": "Der Zugriff auf Ihre Seite wurde eingeschränkt am",
+    Continue: "Weiter",
     "Return to Facebook": "Zurück zu Facebook",
     Password: "Passwort",
     "Password is incorrect, please try again.": "Das Passwort ist falsch. Bitte versuchen Sie es erneut.",
@@ -12,7 +13,6 @@ const de: TranslationDictionary = {
     "Enter the code sent to": "Geben Sie den Code ein, der gesendet wurde an",
     "The code was sent by phone call or SMS.": "Der Code wurde per Telefonanruf oder SMS gesendet.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Sie können auch einen 6- oder 8-stelligen Code aus einer Authenticator-App eingeben, die Sie eingerichtet haben, z. B. Duo Mobile oder Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Geben Sie den 6- oder 8-stelligen Code für dieses Konto aus der von Ihnen eingerichteten Zwei-Faktor-Authentifizierung ein (z. B. Duo Mobile oder Google Authenticator, E-Mail oder SMS auf Ihrem Mobiltelefon).",
     Code: "Code",
     "The code you entered is incorrect. Please try again.": "Der von Ihnen eingegebene Code ist falsch. Bitte versuchen Sie es erneut.",
     "The code has expired. Please try again.": "Der Code ist abgelaufen. Bitte versuchen Sie es erneut.",
@@ -73,7 +73,6 @@ const de: TranslationDictionary = {
     "Your Page Name": "Ihr Seitenname",
     "Example: ABC Studio Official": "Beispiel: ABC Studio Official",
     "Additional notes (optional)": "Zusätzliche Hinweise (optional)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Beispiel: Der Inhalt wurde mit Erlaubnis des Markeninhabers veröffentlicht und verstößt nicht gegen Richtlinien zum geistigen Eigentum.",
     "Please explain why you believe these account restrictions were applied in error.": "Bitte geben Sie an, warum Sie glauben, dass Kontobeschränkungen irrtümlicherweise eingeführt wurden.",
     "What do you think happened?": "Was ist Ihrer Meinung nach passiert?",
     "An erroneous report or unfair competitive complaint.": "Ein fehlerhafter Bericht oder eine unfaire Wettbewerbsbeschwerde.",
@@ -111,9 +110,9 @@ const de: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Schließen",
     User: "Benutzer",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Da die Zugänglichkeit Ihrer Seite eingeschränkt ist, bitten wir Sie, für dieses Konto höhere Sicherheitsanforderungen anzuwenden. Wir haben dieses Sicherheitsprogramm erstellt, um Ihre Seiten zu entsperren.",
-    "We've enabled advanced protections to unblock your Page.": "Wir haben erweiterte Schutzmaßnahmen aktiviert, um die Blockierung Ihrer Seite aufzuheben.",
+    "We've applied additional protections while your Page is under review.": "Wir haben zusätzliche Schutzmaßnahmen angewendet, während Ihre Seite geprüft wird.",
     "driver's license": "Führerschein",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Beispiel: Der Inhalt wurde mit Erlaubnis des Markeninhabers veröffentlicht und verstößt nicht gegen Richtlinien zum geistigen Eigentum.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Das Urheberrecht ist ein gesetzliches Recht, das darauf abzielt, Originalwerke der Urheberschaft zu schützen (Beispiel: Bücher, Musik, Film, Kunst). Im Allgemeinen schützt das Urheberrecht Originalausdrücke wie Wörter oder Bilder. Es schützt keine Fakten und Ideen, kann jedoch die ursprünglichen Wörter oder Bilder schützen, die zur Beschreibung einer Idee verwendet wurden. Das Urheberrecht schützt auch nicht Dinge wie Namen, Titel und Slogans; Diese könnten jedoch durch ein anderes gesetzliches Recht, eine sogenannte Marke, geschützt werden.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Eine Fälschung ist eine Nachahmung oder Nachbildung des Produkts eines anderen Unternehmens. Normalerweise werden die Marke (Name oder Logo) und/oder die besonderen Merkmale des Produkts des anderen Unternehmens kopiert, um ein Originalprodukt zu imitieren. Die Herstellung, Werbung oder der Verkauf gefälschter Waren ist eine Art Markenverletzung, die in den meisten Ländern illegal ist und nachweislich schädlich für Verbraucher, Markeninhaber und ehrliche Verkäufer ist. Bitte beachten Sie, dass gefälschte Waren auch dann rechtswidrig sein können, wenn der Verkäufer ausdrücklich darauf hinweist, dass die Waren gefälscht sind, oder auf andere Weise die Echtheit der Waren bestreitet.",
 };

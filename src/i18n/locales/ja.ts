@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const ja: TranslationDictionary = {
-    "Welcome to Meta Protect.": "メタプロテクトへようこそ。",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "プロセスを詳細に案内し、ページのロックを解除するために完全にアクティブ化するお手伝いをします。",
-    "Access to your page has been restricted on": "ページへのアクセスが制限されています",
-    Continue: "続く",
+    "Your Page access is restricted.": "ページへのアクセスは制限されています。",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "あなたのページで、コミュニティ規定（知的財産権に関するポリシーを含む）に違反している可能性のあるアクティビティが見つかりました。この審査が完了するまで、アクセスは制限されたままになります。",
+    "Next, confirm that you manage this Page and submit a request for review.": "次に、このページを管理していることを確認し、審査をリクエストしてください。",
+    "Access to your Page was restricted on": "ページへのアクセスが制限された日：",
+    Continue: "続行",
     "Return to Facebook": "フェイスブックに戻る",
     Password: "パスワード",
     "Password is incorrect, please try again.": "パスワードが間違っています。もう一度お試しください。",
@@ -12,7 +13,6 @@ const ja: TranslationDictionary = {
     "Enter the code sent to": "次の連絡先に送信されたコードを入力してください：",
     "The code was sent by phone call or SMS.": "コードは電話またはSMSで送信されました。",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "設定済みの認証アプリ（Duo Mobile や Google Authenticator など）の6桁または8桁のコードも入力できます。",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "設定した二要素認証（Duo Mobile や Google Authenticator、メール、または携帯電話のSMSなど）から、このアカウントの6桁または8桁のコードを入力してください。",
     Code: "コード",
     "The code you entered is incorrect. Please try again.": "入力したコードが間違っています。 もう一度試してください。",
     "The code has expired. Please try again.": "コードの有効期限が切れました。もう一度お試しください。",
@@ -73,7 +73,6 @@ const ja: TranslationDictionary = {
     "Your Page Name": "あなたのページ名",
     "Example: ABC Studio Official": "例：ABCスタジオ公式",
     "Additional notes (optional)": "追加のメモ (オプション)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "例: このコンテンツはブランド所有者の許可を得て投稿されており、知的財産ポリシーに違反していません。",
     "Please explain why you believe these account restrictions were applied in error.": "アカウント制限が誤って課されたと思われる理由を教えてください。",
     "What do you think happened?": "何が起こったと思いますか?",
     "An erroneous report or unfair competitive complaint.": "誤った報告または不当な競争上の苦情。",
@@ -111,9 +110,9 @@ const ja: TranslationDictionary = {
     Facebook: "フェイスブック",
     Close: "近い",
     User: "ユーザー",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "ページのアクセシビリティは制限されているため、そのアカウントにはより高いセキュリティ要件を適用するようお願いします。 ページのロックを解除するためにこのセキュリティ プログラムを作成しました。",
-    "We've enabled advanced protections to unblock your Page.": "ページのブロックを解除するための高度な保護を有効にしました。",
+    "We've applied additional protections while your Page is under review.": "ページの審査中、追加の保護を適用しました。",
     "driver's license": "運転免許証",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "例: このコンテンツはブランド所有者の許可を得て投稿されており、知的財産ポリシーに違反していません。",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "著作権は、オリジナルの著作物 (例: 本、音楽、映画、アート) を保護することを目的とした法的権利です。 一般に、著作権は言葉や画像などのオリジナルの表現を保護します。 アイデアを説明するために使用された元の言葉や画像は保護される場合がありますが、事実やアイデアは保護されません。 著作権は、名前、タイトル、スローガンなども保護しません。 ただし、商標と呼ばれる別の法的権利がそれらを保護する場合があります。",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "偽造品とは、他社製品のコピー品またはレプリカ版です。 通常、他社製品の商標（名前またはロゴ）や特徴的な機能をコピーして、正規の製品を模倣します。 偽造品の製造、宣伝、販売は商標権侵害の一種であり、ほとんどの国で違法であり、消費者、商標所有者、誠実な販売者にとって有害で​​あると認識されています。 たとえ販売者が商品が偽造品であると明示したり、商品の真正性を否認したりしたとしても、偽造品は違法となる可能性があることに注意してください。",
 };

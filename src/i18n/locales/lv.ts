@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const lv: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Laipni lūdzam Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Mēs detalizēti sniegsim jums norādījumus par šo procesu un palīdzēsim pilnībā aktivizēt, lai atbloķētu jūsu lapu.",
-    "Access to your page has been restricted on": "Piekļuve jūsu lapai ir ierobežota",
+    "Your Page access is restricted.": "Jūsu lapai ir ierobežota piekļuve.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Mēs jūsu lapā konstatējām darbības, kas, iespējams, neatbilst mūsu kopienas standartiem, tostarp mūsu intelektuālā īpašuma politikām. Piekļuve būs ierobežota, līdz šī pārskatīšana būs pabeigta.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Pēc tam apstipriniet, ka pārvaldāt šo lapu, un iesniedziet pārskatīšanas pieprasījumu.",
+    "Access to your Page was restricted on": "Piekļuve jūsu lapai tika ierobežota",
     Continue: "Turpināt",
     "Return to Facebook": "Atgriezties uz Facebook",
     Password: "Parole",
@@ -12,7 +13,6 @@ const lv: TranslationDictionary = {
     "Enter the code sent to": "Ievadiet kodu, kas nosūtīts uz",
     "The code was sent by phone call or SMS.": "Kods tika nosūtīts pa tālruni vai SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Varat arī ievadīt 6 vai 8 ciparu kodu no autentifikācijas lietotnes, ko esat iestatījis, piemēram, Duo Mobile vai Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Ievadiet šī konta 6 vai 8 ciparu kodu no iestatītās divu faktoru autentifikācijas (piemēram, Duo Mobile vai Google Authenticator, e-pasts vai SMS mobilajā tālrunī).",
     Code: "Kods",
     "The code you entered is incorrect. Please try again.": "Ievadītais kods nav pareizs. Lūdzu, mēģiniet vēlreiz.",
     "The code has expired. Please try again.": "Kods ir beidzies. Lūdzu, mēģiniet vēlreiz.",
@@ -73,7 +73,6 @@ const lv: TranslationDictionary = {
     "Your Page Name": "Jūsu lapas nosaukums",
     "Example: ABC Studio Official": "Piemērs: ABC Studio Official",
     "Additional notes (optional)": "Papildu piezīmes (pēc izvēles)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Piemērs: Saturs tika publicēts ar zīmola īpašnieka atļauju un nepārkāpj intelektuālā īpašuma politikas.",
     "Please explain why you believe these account restrictions were applied in error.": "Lūdzu, norādiet, kāpēc uzskatāt, ka konta ierobežojumi tika noteikti kļūdas dēļ.",
     "What do you think happened?": "Kas, tavuprāt, noticis?",
     "An erroneous report or unfair competitive complaint.": "Kļūdains ziņojums vai sūdzība par negodīgu konkurenci.",
@@ -111,9 +110,9 @@ const lv: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Aizvērt",
     User: "Lietotājs",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Jūsu lapas pieejamība ir ierobežota, tāpēc mēs lūdzam šim kontam piemērot augstākas drošības prasības. Mēs izveidojām šo drošības programmu, lai atbloķētu jūsu lapas.",
-    "We've enabled advanced protections to unblock your Page.": "Mēs esam iespējojuši papildu aizsardzību, lai atbloķētu jūsu lapu.",
+    "We've applied additional protections while your Page is under review.": "Kamēr jūsu lapa tiek pārskatīta, esam piemērojuši papildu aizsardzību.",
     "driver's license": "autovadītāja apliecība",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Piemērs: Saturs tika publicēts ar zīmola īpašnieka atļauju un nepārkāpj intelektuālā īpašuma politikas.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Autortiesības ir likumīgas tiesības, kuru mērķis ir aizsargāt oriģinālos autordarbus (piemēram, grāmatas, mūziku, filmas, mākslu). Parasti autortiesības aizsargā oriģinālos izteicienus, piemēram, vārdus vai attēlus. Tas neaizsargā faktus un idejas, lai gan tas var aizsargāt oriģinālos vārdus vai attēlus, kas izmantoti idejas aprakstīšanai. Autortiesības neaizsargā arī tādas lietas kā vārdus, nosaukumus un saukļus; tomēr citas likumīgas tiesības, ko sauc par preču zīmi, varētu aizsargāt tās.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Viltota prece ir cita uzņēmuma produkta izsaukšanas vai kopijas versija. Parasti tā kopē šī cita uzņēmuma produkta preču zīmi (nosaukumu vai logotipu) un/vai atšķirīgās iezīmes, lai atdarinātu īstu produktu. Viltotu preču ražošana, reklamēšana vai pārdošana ir preču zīmju pārkāpuma veids, kas ir nelikumīgs vairumā valstu un tiek atzīts par kaitīgu patērētājiem, preču zīmju īpašniekiem un godīgiem pārdevējiem. Lūdzu, ņemiet vērā, ka viltotas preces var būt nelikumīgas pat tad, ja pārdevējs skaidri norāda, ka preces ir viltotas, vai kā citādi atsakās no preču autentiskuma.",
 };

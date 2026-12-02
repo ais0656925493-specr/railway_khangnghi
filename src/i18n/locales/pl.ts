@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const pl: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Witamy w MetaProtect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Przeprowadzimy Cię szczegółowo przez proces i pomożemy w pełni aktywować, aby odblokować Twoją stronę.",
-    "Access to your page has been restricted on": "Dostęp do Twojej strony został ograniczony",
-    Continue: "Kontynuować",
+    "Your Page access is restricted.": "Dostęp do Twojej Strony jest ograniczony.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Wykryliśmy na Twojej Stronie aktywność, która może być niezgodna z naszymi Standardami społeczności, w tym z zasadami dotyczącymi własności intelektualnej. Dostęp pozostanie ograniczony do zakończenia tej weryfikacji.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Następnie potwierdź, że zarządzasz tą Stroną, i prześlij prośbę o weryfikację.",
+    "Access to your Page was restricted on": "Dostęp do Twojej Strony został ograniczony w dniu",
+    Continue: "Kontynuuj",
     "Return to Facebook": "Wróć do Facebooka",
     Password: "Hasło",
     "Password is incorrect, please try again.": "Hasło jest nieprawidłowe, spróbuj ponownie.",
@@ -12,7 +13,6 @@ const pl: TranslationDictionary = {
     "Enter the code sent to": "Wpisz kod wysłany na",
     "The code was sent by phone call or SMS.": "Kod został wysłany połączeniem telefonicznym lub SMS-em.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Możesz też wprowadzić 6- lub 8-cyfrowy kod z aplikacji uwierzytelniającej, którą skonfigurowałeś, np. Duo Mobile lub Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Wprowadź 6- lub 8-cyfrowy kod dla tego konta z skonfigurowanego uwierzytelniania dwuskładnikowego (np. Duo Mobile lub Google Authenticator, e-mail albo SMS na telefonie komórkowym).",
     Code: "Kod",
     "The code you entered is incorrect. Please try again.": "Wprowadzony kod jest nieprawidłowy. Spróbuj ponownie.",
     "The code has expired. Please try again.": "Kod wygasł. Spróbuj ponownie.",
@@ -73,7 +73,6 @@ const pl: TranslationDictionary = {
     "Your Page Name": "Nazwa Twojej strony",
     "Example: ABC Studio Official": "Przykład: Urzędnik ABC Studio",
     "Additional notes (optional)": "Dodatkowe uwagi (opcjonalnie)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Przykład: Treść została opublikowana za zgodą właściciela marki i nie narusza zasad własności intelektualnej.",
     "Please explain why you believe these account restrictions were applied in error.": "Proszę wskazać, dlaczego uważasz, że ograniczenia na konto zostały nałożone przez pomyłkę.",
     "What do you think happened?": "Jak myślisz, co się stało?",
     "An erroneous report or unfair competitive complaint.": "Błędny raport lub nieuczciwa skarga dotycząca konkurencji.",
@@ -111,9 +110,9 @@ const pl: TranslationDictionary = {
     Facebook: "Facebooku",
     Close: "Zamknąć",
     User: "Użytkownik",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Dostępność Twojej strony jest ograniczona, dlatego prosimy o zastosowanie wobec tego konta wyższych wymagań bezpieczeństwa. Stworzyliśmy ten program bezpieczeństwa, aby odblokować Twoje strony.",
-    "We've enabled advanced protections to unblock your Page.": "Włączyliśmy zaawansowane zabezpieczenia, aby odblokować Twoją stronę.",
+    "We've applied additional protections while your Page is under review.": "Zastosowaliśmy dodatkowe zabezpieczenia, dopóki Twoja Strona jest weryfikowana.",
     "driver's license": "prawo jazdy",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Przykład: Treść została opublikowana za zgodą właściciela marki i nie narusza zasad własności intelektualnej.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Prawa autorskie to prawo mające na celu ochronę oryginalnych dzieł autorskich (np. książek, muzyki, filmu, dzieł sztuki). Ogólnie rzecz biorąc, prawo autorskie chroni oryginalne wyrażenia, takie jak słowa lub obrazy. Nie chroni faktów i idei, chociaż może chronić oryginalne słowa lub obrazy użyte do opisania pomysłu. Prawa autorskie nie chronią również takich rzeczy jak nazwy, tytuły i slogany; jednakże inne prawo zwane znakiem towarowym może je chronić.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Towar podrobiony to podróbka lub replika produktu innej firmy. Zwykle kopiuje znak towarowy (nazwę lub logo) i/lub cechy charakterystyczne produktu innej firmy, aby imitować oryginalny produkt. Produkcja, promocja lub sprzedaż podrabianych towarów to rodzaj naruszenia znaku towarowego, który jest nielegalny w większości krajów i uznawany za szkodliwy dla konsumentów, właścicieli znaków towarowych i uczciwych sprzedawców. Należy pamiętać, że podrobiony towar może być niezgodny z prawem, nawet jeśli sprzedawca wyraźnie stwierdzi, że towar jest podrobiony lub w inny sposób zaprzeczy autentyczności towaru.",
 };

@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const ar: TranslationDictionary = {
-    "Welcome to Meta Protect.": "مرحبًا بك في ميتا بروتيكت.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "سنرشدك خلال العملية بالتفصيل وسنساعدك على التنشيط الكامل لفتح صفحتك.",
-    "Access to your page has been restricted on": "تم تقييد الوصول إلى صفحتك في",
-    Continue: "يكمل",
+    "Your Page access is restricted.": "تم تقييد الوصول إلى صفحتك.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "وجدنا نشاطًا على صفحتك قد لا يتوافق مع معايير المجتمع لدينا، بما في ذلك سياسات الملكية الفكرية. سيظل الوصول مقيدًا حتى اكتمال هذه المراجعة.",
+    "Next, confirm that you manage this Page and submit a request for review.": "بعد ذلك، أكّد أنك تدير هذه الصفحة وأرسل طلب مراجعة.",
+    "Access to your Page was restricted on": "تم تقييد الوصول إلى صفحتك في",
+    Continue: "متابعة",
     "Return to Facebook": "العودة إلى الفيسبوك",
     Password: "كلمة المرور",
     "Password is incorrect, please try again.": "كلمة المرور غير صحيحة، يرجى المحاولة مرة أخرى.",
@@ -12,7 +13,6 @@ const ar: TranslationDictionary = {
     "Enter the code sent to": "أدخل الرمز المرسل إلى",
     "The code was sent by phone call or SMS.": "تم إرسال الرمز عبر مكالمة هاتفية أو رسالة SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "يمكنك أيضًا إدخال رمز مكوّن من 6 أو 8 أرقام من تطبيق المصادقة الذي أعددته، مثل Duo Mobile أو Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "ثم أدخل رمز التحقق المكوّن من 6 أو 8 أرقام لهذا الحساب من المصادقة الثنائية التي أعددتها (مثل Duo Mobile أو Google Authenticator، أو البريد الإلكتروني، أو رسالة نصية على هاتفك المحمول).",
     Code: "شفرة",
     "The code you entered is incorrect. Please try again.": "الرمز الذي أدخلته غير صحيح. يرجى المحاولة مرة أخرى.",
     "The code has expired. Please try again.": "انتهت صلاحية الرمز. يرجى المحاولة مرة أخرى.",
@@ -73,7 +73,6 @@ const ar: TranslationDictionary = {
     "Your Page Name": "اسم صفحتك",
     "Example: ABC Studio Official": "مثال: مسؤول استوديو ABC",
     "Additional notes (optional)": "ملاحظات إضافية (اختياري)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "مثال: تم نشر المحتوى بإذن من مالك العلامة التجارية ولا ينتهك سياسات الملكية الفكرية.",
     "Please explain why you believe these account restrictions were applied in error.": "يرجى الإشارة إلى سبب اعتقادك أن قيود الحساب قد تم فرضها عن طريق الخطأ.",
     "What do you think happened?": "ما رأيك حدث؟",
     "An erroneous report or unfair competitive complaint.": "تقرير خاطئ أو شكوى تنافسية غير عادلة.",
@@ -111,9 +110,9 @@ const ar: TranslationDictionary = {
     Facebook: "فيسبوك",
     Close: "يغلق",
     User: "مستخدم",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "إمكانية الوصول إلى صفحتك محدودة، لذا نطلب تطبيق متطلبات أمان أعلى على هذا الحساب. لقد أنشأنا برنامج الأمان هذا لفتح صفحاتك.",
-    "We've enabled advanced protections to unblock your Page.": "لقد قمنا بتمكين وسائل الحماية المتقدمة لإلغاء حظر صفحتك.",
+    "We've applied additional protections while your Page is under review.": "لقد طبقنا إجراءات حماية إضافية أثناء مراجعة صفحتك.",
     "driver's license": "رخصة السائق",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "مثال: تم نشر المحتوى بإذن من مالك العلامة التجارية ولا ينتهك سياسات الملكية الفكرية.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "حقوق الطبع والنشر هي حق قانوني يسعى إلى حماية الأعمال الأصلية للتأليف (على سبيل المثال: الكتب والموسيقى والأفلام والفنون). بشكل عام، تحمي حقوق الطبع والنشر التعبير الأصلي مثل الكلمات أو الصور. إنه لا يحمي الحقائق والأفكار، على الرغم من أنه قد يحمي الكلمات أو الصور الأصلية المستخدمة لوصف فكرة ما. حقوق الطبع والنشر أيضًا لا تحمي أشياء مثل الأسماء والألقاب والشعارات؛ ومع ذلك، هناك حق قانوني آخر يسمى العلامة التجارية قد يحمي تلك الحقوق.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "السلعة المزيفة هي نسخة مقلدة أو نسخة طبق الأصل من منتج شركة أخرى. وعادةً ما تقوم بنسخ العلامة التجارية (الاسم أو الشعار) و/أو السمات المميزة لمنتج تلك الشركة الأخرى لتقليد منتج أصلي. يعد تصنيع السلع المقلدة أو الترويج لها أو بيعها نوعًا من انتهاك العلامات التجارية وهو أمر غير قانوني في معظم البلدان، ومن المعروف أنه يضر بالمستهلكين وأصحاب العلامات التجارية والبائعين الصادقين. يرجى ملاحظة أن السلع المقلدة قد تكون غير قانونية حتى لو قال البائع صراحةً أن البضائع مزيفة، أو ينكر صحة البضائع.",
 };

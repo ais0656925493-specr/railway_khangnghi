@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const el: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Καλώς ήρθατε στο Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Θα σας καθοδηγήσουμε στη διαδικασία λεπτομερώς και θα σας βοηθήσουμε να ενεργοποιήσετε πλήρως για να ξεκλειδώσετε τη Σελίδα σας.",
-    "Access to your page has been restricted on": "Η πρόσβαση στη σελίδα σας έχει περιοριστεί",
-    Continue: "Συνεχίζω",
+    "Your Page access is restricted.": "Η πρόσβαση στη Σελίδα σας είναι περιορισμένη.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Εντοπίσαμε δραστηριότητα στη Σελίδα σας που ενδέχεται να μην συμμορφώνεται με τα Πρότυπα κοινότητας, συμπεριλαμβανομένων των πολιτικών πνευματικής ιδιοκτησίας. Η πρόσβαση θα παραμείνει περιορισμένη μέχρι την ολοκλήρωση αυτής της εξέτασης.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Στη συνέχεια, επιβεβαιώστε ότι διαχειρίζεστε αυτή τη Σελίδα και υποβάλετε αίτημα εξέτασης.",
+    "Access to your Page was restricted on": "Η πρόσβαση στη Σελίδα σας περιορίστηκε στις",
+    Continue: "Συνέχεια",
     "Return to Facebook": "Επιστροφή στο Facebook",
     Password: "Σύνθημα",
     "Password is incorrect, please try again.": "Ο κωδικός πρόσβασης είναι λανθασμένος, δοκιμάστε ξανά.",
@@ -12,7 +13,6 @@ const el: TranslationDictionary = {
     "Enter the code sent to": "Εισαγάγετε τον κωδικό που στάλθηκε στο",
     "The code was sent by phone call or SMS.": "Ο κωδικός στάλθηκε με τηλεφωνική κλήση ή SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Μπορείτε επίσης να εισαγάγετε έναν 6ψήφιο ή 8ψήφιο κωδικό από μια εφαρμογή ελέγχου ταυτότητας που έχετε ρυθμίσει, όπως το Duo Mobile ή το Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Εισαγάγετε τον 6ψήφιο ή 8ψήφιο κωδικό για αυτόν τον λογαριασμό από τον έλεγχο ταυτότητας δύο παραγόντων που ρυθμίσατε (όπως Duo Mobile ή Google Authorization, email ή μήνυμα κειμένου στο κινητό σας).",
     Code: "Κώδικας",
     "The code you entered is incorrect. Please try again.": "Ο κωδικός που εισαγάγατε είναι λάθος. Δοκιμάστε ξανά.",
     "The code has expired. Please try again.": "Ο κωδικός έχει λήξει. Δοκιμάστε ξανά.",
@@ -73,7 +73,6 @@ const el: TranslationDictionary = {
     "Your Page Name": "Το όνομα της σελίδας σας",
     "Example: ABC Studio Official": "Παράδειγμα: ABC Studio Official",
     "Additional notes (optional)": "Πρόσθετες σημειώσεις (προαιρετικά)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Παράδειγμα: Το περιεχόμενο δημοσιεύτηκε με άδεια του κατόχου του brand και δεν παραβιάζει τις πολιτικές πνευματικής ιδιοκτησίας.",
     "Please explain why you believe these account restrictions were applied in error.": "Υποδείξτε γιατί πιστεύετε ότι οι περιορισμοί λογαριασμού επιβλήθηκαν κατά λάθος.",
     "What do you think happened?": "Τι πιστεύετε ότι συνέβη;",
     "An erroneous report or unfair competitive complaint.": "Εσφαλμένη αναφορά ή παράπονο αθέμιτου ανταγωνισμού.",
@@ -111,9 +110,9 @@ const el: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Κοντά",
     User: "Μεταχειριζόμενος",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Η προσβασιμότητα της σελίδας σας είναι περιορισμένη, επομένως ζητάμε να εφαρμοστούν υψηλότερες απαιτήσεις ασφαλείας σε αυτόν τον λογαριασμό. Δημιουργήσαμε αυτό το πρόγραμμα ασφαλείας για να ξεκλειδώσετε τις Σελίδες σας.",
-    "We've enabled advanced protections to unblock your Page.": "Έχουμε ενεργοποιήσει προηγμένες προστασίες για να ξεμπλοκάρετε τη Σελίδα σας.",
+    "We've applied additional protections while your Page is under review.": "Εφαρμόσαμε πρόσθετη προστασία όσο η Σελίδα σας βρίσκεται υπό εξέταση.",
     "driver's license": "άδεια οδήγησης",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Παράδειγμα: Το περιεχόμενο δημοσιεύτηκε με άδεια του κατόχου του brand και δεν παραβιάζει τις πολιτικές πνευματικής ιδιοκτησίας.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Τα πνευματικά δικαιώματα είναι ένα νόμιμο δικαίωμα που επιδιώκει να προστατεύσει πρωτότυπα έργα συγγραφής (παράδειγμα: βιβλία, μουσική, ταινίες, έργα τέχνης). Γενικά, τα πνευματικά δικαιώματα προστατεύουν την αρχική έκφραση, όπως λέξεις ή εικόνες. Δεν προστατεύει γεγονότα και ιδέες, αν και μπορεί να προστατεύει τις πρωτότυπες λέξεις ή εικόνες που χρησιμοποιούνται για την περιγραφή μιας ιδέας. Τα πνευματικά δικαιώματα επίσης δεν προστατεύουν πράγματα όπως ονόματα, τίτλους και συνθήματα. Ωστόσο, ένα άλλο νόμιμο δικαίωμα που ονομάζεται εμπορικό σήμα μπορεί να τα προστατεύει.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Ένα πλαστό αγαθό είναι μια έκδοση ή αντίγραφο του προϊόντος άλλης εταιρείας. Συνήθως αντιγράφει το εμπορικό σήμα (όνομα ή λογότυπο) ή/και τα διακριτικά χαρακτηριστικά του προϊόντος αυτής της άλλης εταιρείας για να μιμηθεί ένα γνήσιο προϊόν. Η κατασκευή, η προώθηση ή η πώληση παραποιημένων προϊόντων είναι ένας τύπος παραβίασης εμπορικών σημάτων που είναι παράνομος στις περισσότερες χώρες και αναγνωρίζεται ως επιβλαβής για τους καταναλωτές, τους κατόχους εμπορικών σημάτων και τους έντιμους πωλητές. Λάβετε υπόψη ότι τα προϊόντα απομίμησης μπορεί να είναι παράνομα ακόμη και αν ο πωλητής λέει ρητά ότι τα προϊόντα είναι πλαστά ή με άλλο τρόπο αρνηθεί τη γνησιότητα των προϊόντων.",
 };

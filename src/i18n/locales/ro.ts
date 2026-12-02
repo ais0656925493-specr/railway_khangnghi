@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const ro: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Bun venit la Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Vă vom ghida prin proces în detaliu și vă vom ajuta să vă activați complet pentru a vă debloca Pagina.",
-    "Access to your page has been restricted on": "Accesul la pagina dvs. a fost restricționat",
-    Continue: "Continua",
+    "Your Page access is restricted.": "Accesul la Pagina ta este restricționat.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Am detectat activitate pe Pagina ta care ar putea să nu respecte Standardele comunității, inclusiv politicile privind proprietatea intelectuală. Accesul va rămâne limitat până la finalizarea acestei examinări.",
+    "Next, confirm that you manage this Page and submit a request for review.": "În continuare, confirmă că tu administrezi această Pagină și trimite o cerere de examinare.",
+    "Access to your Page was restricted on": "Accesul la Pagina ta a fost restricționat pe",
+    Continue: "Continuă",
     "Return to Facebook": "Reveniți la Facebook",
     Password: "Parolă",
     "Password is incorrect, please try again.": "Parola este incorectă, vă rugăm să încercați din nou.",
@@ -12,7 +13,6 @@ const ro: TranslationDictionary = {
     "Enter the code sent to": "Introdu codul trimis către",
     "The code was sent by phone call or SMS.": "Codul a fost trimis prin apel telefonic sau SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Poți introduce și un cod de 6 sau 8 cifre dintr-o aplicație de autentificare pe care ai configurat-o, cum ar fi Duo Mobile sau Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Introdu codul din 6 sau 8 cifre pentru acest cont din autentificarea cu doi factori pe care ai configurat-o (cum ar fi Duo Mobile sau Google Authenticator, e-mail sau SMS pe telefonul mobil).",
     Code: "Cod",
     "The code you entered is incorrect. Please try again.": "Codul introdus este incorect. Vă rugăm să încercați din nou.",
     "The code has expired. Please try again.": "Codul a expirat. Vă rugăm să încercați din nou.",
@@ -73,7 +73,6 @@ const ro: TranslationDictionary = {
     "Your Page Name": "Numele paginii dvs",
     "Example: ABC Studio Official": "Exemplu: ABC Studio Official",
     "Additional notes (optional)": "Note suplimentare (opțional)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemplu: Conținutul a fost publicat cu permisiunea proprietarului mărcii și nu încalcă politicile de proprietate intelectuală.",
     "Please explain why you believe these account restrictions were applied in error.": "Vă rugăm să indicați de ce credeți că restricțiile de cont au fost impuse din greșeală.",
     "What do you think happened?": "Ce crezi că s-a întâmplat?",
     "An erroneous report or unfair competitive complaint.": "Un raport eronat sau o reclamație concurențială neloială.",
@@ -111,9 +110,9 @@ const ro: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Aproape",
     User: "Utilizator",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Accesibilitatea paginii dvs. este limitată, așa că solicităm ca acel cont să fie aplicate cerințe de securitate mai ridicate. Am creat acest program de securitate pentru a vă debloca Paginile.",
-    "We've enabled advanced protections to unblock your Page.": "Am activat protecții avansate pentru a vă debloca Pagina.",
+    "We've applied additional protections while your Page is under review.": "Am aplicat protecții suplimentare cât timp Pagina ta este în curs de examinare.",
     "driver's license": "permis de conducere",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Exemplu: Conținutul a fost publicat cu permisiunea proprietarului mărcii și nu încalcă politicile de proprietate intelectuală.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Dreptul de autor este un drept legal care urmărește să protejeze operele originale de autor (de exemplu: cărți, muzică, film, artă). În general, drepturile de autor protejează expresia originală, cum ar fi cuvintele sau imaginile. Nu protejează faptele și ideile, deși poate proteja cuvintele sau imaginile originale folosite pentru a descrie o idee. De asemenea, drepturile de autor nu protejează lucruri precum nume, titluri și sloganuri; cu toate acestea, un alt drept legal numit marcă comercială le-ar putea proteja.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Un bun contrafăcut este o versiune imitație sau o copie a produsului altei companii. De obicei, copiază marca comercială (numele sau sigla) și/sau caracteristicile distinctive ale produsului acelei alte companii pentru a imita un produs autentic. Fabricarea, promovarea sau vânzarea unui produs contrafăcut este un tip de încălcare a mărcii comerciale care este ilegală în majoritatea țărilor și este recunoscută ca fiind dăunătoare pentru consumatori, proprietarii de mărci comerciale și vânzătorii onești. Vă rugăm să rețineți că bunurile contrafăcute pot fi ilegale chiar dacă vânzătorul spune în mod explicit că bunurile sunt contrafăcute sau declină în alt mod autenticitatea mărfurilor.",
 };

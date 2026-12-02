@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const ga: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Fáilte go Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Déanfaimid tú a threorú tríd an bpróiseas go mion agus cabhróimid leat a ghníomhachtú go hiomlán chun do leathanach a dhíghlasáil.",
-    "Access to your page has been restricted on": "Tá rochtain ar do leathanach srianta ar",
+    "Your Page access is restricted.": "Tá rochtain ar do Leathanach srianta.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "D’aimsíomar gníomhaíocht ar do leathanach b’fhéidir nach gcloíonn sí lenár gCaighdeán Pobail, lena n-áirítear ár mbeartais um Maoin Intleachtúil. Fanfaidh rochtain teoranta go dtí go mbeidh an t-athbhreithniú seo críochnaithe.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Ansin, deimhnigh go bhfuil an Leathanach seo á bhainistiú agat agus cuir isteach iarratas ar athbhreithniú.",
+    "Access to your Page was restricted on": "Cuireadh srian le rochtain ar do Leathanach ar",
     Continue: "Lean ort",
     "Return to Facebook": "Fill ar Facebook",
     Password: "Pasfhocal",
@@ -12,7 +13,6 @@ const ga: TranslationDictionary = {
     "Enter the code sent to": "Cuir isteach an cód a seoladh chuig",
     "The code was sent by phone call or SMS.": "Seoladh an cód trí ghlao gutháin nó SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Is féidir leat cód 6 nó 8 ndigit a chur isteach freisin ó aip fíordheimhnithe a shocraigh tú, amhail Duo Mobile nó Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Cuir isteach an cód 6 nó 8 ndigit don chuntas seo ón bhfíordheimhniú dhá fhachtóir a shocraigh tú (amhail Duo Mobile nó Google Authenticator, ríomhphost, nó teachtaireacht téacs ar d’fhón póca).",
     Code: "Cód",
     "The code you entered is incorrect. Please try again.": "Tá an cód a d'iontráil tú mícheart. Bain triail eile as.",
     "The code has expired. Please try again.": "Tá an cód imithe in éag. Bain triail eile as.",
@@ -73,7 +73,6 @@ const ga: TranslationDictionary = {
     "Your Page Name": "Do Ainm Leathanach",
     "Example: ABC Studio Official": "Sampla: ABC Studio Official",
     "Additional notes (optional)": "Nótaí breise (roghnach)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Sampla: Foilsíodh an t-ábhar le cead úinéir an bhranda agus ní sháraíonn sé beartais maoine intleachtúla.",
     "Please explain why you believe these account restrictions were applied in error.": "Léirigh le do thoil cén fáth a gcreideann tú gur cuireadh srianta cuntais i bhfeidhm de dhearmad.",
     "What do you think happened?": "Cad a tharla, dar leat?",
     "An erroneous report or unfair competitive complaint.": "Tuairisc earráideach nó gearán éagórach iomaíoch.",
@@ -111,9 +110,9 @@ const ga: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Dún",
     User: "Úsáideoir",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Tá inrochtaineacht do leathanaigh teoranta, mar sin iarraimid go gcuirfí ceanglais slándála níos airde i bhfeidhm ar an gcuntas sin. Chruthaíomar an clár slándála seo chun do Leathanaigh a dhíghlasáil.",
-    "We've enabled advanced protections to unblock your Page.": "Chuireamar ar chumas ardchosaintí chun do leathanach a bhaint de.",
+    "We've applied additional protections while your Page is under review.": "Chuireamar cosaintí breise i bhfeidhm agus do Leathanach á athbhreithniú.",
     "driver's license": "ceadúnas tiomána",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Sampla: Foilsíodh an t-ábhar le cead úinéir an bhranda agus ní sháraíonn sé beartais maoine intleachtúla.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Is ceart dlíthiúil é cóipcheart a fhéachann le bunshaothair údair a chosaint (mar shampla: leabhair, ceol, scannán, ealaín). Go ginearálta, cosnaíonn cóipcheart léiriú bunaidh ar nós focail nó íomhánna. Ní chosnaíonn sé fíricí agus smaointe, cé go bhféadfadh sé na focail nó na híomhánna bunaidh a úsáidtear chun cur síos a dhéanamh ar smaoineamh a chosaint. Ní chosnaíonn cóipcheart ach oiread rudaí mar ainmneacha, teidil agus manaí; áfach, d'fhéadfadh ceart dlíthiúil eile ar a dtugtar trádmharc iad sin a chosaint.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Is éard is earra góchumtha ann ná leagan amach nó macasamhail de tháirge cuideachta eile. De ghnáth déanann sé an trádmharc (ainm nó lógó) agus/nó gnéithe sainiúla de tháirge na cuideachta eile sin a chóipeáil chun aithris a dhéanamh ar tháirge fíor. Is cineál sáraithe ar thrádmharc atá mídhleathach i bhformhór na dtíortha é monarú, cur chun cinn nó díol earraí góchumtha, agus aithnítear é a bheith díobhálach do thomhaltóirí, d’úinéirí trádmharcanna agus do dhíoltóirí macánta. Tabhair faoi deara le do thoil go bhféadfadh earraí góchumtha a bheith neamhdhleathach fiú má deir an díoltóir go sainráite go bhfuil na hearraí góchumtha, nó má shéanann sé barántúlacht na n-earraí ar shlí eile.",
 };

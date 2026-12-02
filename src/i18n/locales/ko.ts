@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const ko: TranslationDictionary = {
-    "Welcome to Meta Protect.": "메타 프로텍트에 오신 것을 환영합니다.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "우리는 귀하에게 프로세스를 자세히 안내하고 귀하가 페이지를 잠금 해제할 수 있도록 완전히 활성화할 수 있도록 도와드립니다.",
-    "Access to your page has been restricted on": "귀하의 페이지에 대한 액세스가 에 제한되었습니다.",
-    Continue: "계속하다",
+    "Your Page access is restricted.": "페이지 접근이 제한되었습니다.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "회원님의 페이지에서 커뮤니티 규정(지적 재산권 정책 포함)을 준수하지 않을 수 있는 활동을 발견했습니다. 검토가 완료될 때까지 접근이 제한됩니다.",
+    "Next, confirm that you manage this Page and submit a request for review.": "다음으로, 회원님이 이 페이지를 관리하고 있음을 확인하고 검토를 요청하세요.",
+    "Access to your Page was restricted on": "페이지 접근이 제한된 날짜:",
+    Continue: "계속",
     "Return to Facebook": "페이스북으로 돌아가기",
     Password: "비밀번호",
     "Password is incorrect, please try again.": "비밀번호가 올바르지 않습니다. 다시 시도해 주세요.",
@@ -12,7 +13,6 @@ const ko: TranslationDictionary = {
     "Enter the code sent to": "다음으로 전송된 코드를 입력하세요:",
     "The code was sent by phone call or SMS.": "코드는 전화 또는 SMS로 전송되었습니다.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "설정한 인증 앱(예: Duo Mobile 또는 Google Authenticator)의 6자리 또는 8자리 코드를 입력할 수도 있습니다.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "설정한 2단계 인증(예: Duo Mobile 또는 Google Authenticator, 이메일 또는 휴대폰 문자 메시지)에서 이 계정의 6자리 또는 8자리 코드를 입력하세요.",
     Code: "암호",
     "The code you entered is incorrect. Please try again.": "입력한 코드가 올바르지 않습니다. 다시 시도해 주세요.",
     "The code has expired. Please try again.": "코드가 만료되었습니다. 다시 시도해 주세요.",
@@ -73,7 +73,6 @@ const ko: TranslationDictionary = {
     "Your Page Name": "귀하의 페이지 이름",
     "Example: ABC Studio Official": "예: ABC 스튜디오 공식",
     "Additional notes (optional)": "추가 참고사항(선택사항)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "예: 이 콘텐츠는 브랜드 소유자의 허가를 받아 게시되었으며 지적 재산권 정책을 위반하지 않습니다.",
     "Please explain why you believe these account restrictions were applied in error.": "계정 제한이 실수로 부과되었다고 생각하는 이유를 알려주세요.",
     "What do you think happened?": "무슨 일이 일어난 것 같나요?",
     "An erroneous report or unfair competitive complaint.": "잘못된 보고 또는 부당한 경쟁 불만사항.",
@@ -111,9 +110,9 @@ const ko: TranslationDictionary = {
     Facebook: "페이스북",
     Close: "닫다",
     User: "사용자",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "귀하의 페이지 접근성이 제한되어 있으므로 해당 계정에 더 높은 보안 요구 사항을 적용하시기 바랍니다. 우리는 귀하의 페이지를 잠금 해제하기 위해 이 보안 프로그램을 만들었습니다.",
-    "We've enabled advanced protections to unblock your Page.": "귀하의 페이지 차단을 해제하기 위해 고급 보호 기능을 활성화했습니다.",
+    "We've applied additional protections while your Page is under review.": "페이지 검토 기간 동안 추가 보호 조치를 적용했습니다.",
     "driver's license": "운전면허증",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "예: 이 콘텐츠는 브랜드 소유자의 허가를 받아 게시되었으며 지적 재산권 정책을 위반하지 않습니다.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "저작권은 저자의 원본 작품(예: 도서, 음악, 영화, 예술)을 보호하려는 법적 권리입니다. 일반적으로 저작권은 단어나 이미지 등의 독창적인 표현을 보호합니다. 아이디어를 설명하는 데 사용된 원본 단어나 이미지는 보호할 수 있지만 사실과 아이디어는 보호하지 않습니다. 저작권은 이름, 직함, 슬로건 등도 보호하지 않습니다. 그러나 상표라고 하는 또 다른 법적 권리가 이를 보호할 수 있습니다.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "모조품은 다른 회사 제품의 모조품 또는 복제품을 말합니다. 일반적으로 타사 제품의 상표(이름이나 로고) 및/또는 특유의 특징을 복사하여 정품을 모방하는 경우가 많습니다. 위조품의 제조, 판촉 또는 판매는 대부분의 국가에서 불법인 상표권 침해의 일종이며 소비자, 상표권자 및 정직한 판매자에게 유해한 것으로 인식됩니다. 판매자가 명시적으로 상품이 모조품이라고 명시하거나 상품의 진위 여부를 부인하는 경우에도 모조품은 불법일 수 있다는 점에 유의하시기 바랍니다.",
 };

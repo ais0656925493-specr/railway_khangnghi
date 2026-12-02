@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const bg: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Добре дошли в Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Ние ще ви преведем подробно през процеса и ще ви помогнем да активирате напълно, за да отключите страницата си.",
-    "Access to your page has been restricted on": "Достъпът до вашата страница е ограничен на",
+    "Your Page access is restricted.": "Достъпът до вашата Страница е ограничен.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Открихме активност във вашата Страница, която може да не отговаря на нашите Общностни стандарти, включително политиките за интелектуална собственост. Достъпът ще остане ограничен до приключване на тази проверка.",
+    "Next, confirm that you manage this Page and submit a request for review.": "След това потвърдете, че управлявате тази Страница, и изпратете заявка за проверка.",
+    "Access to your Page was restricted on": "Достъпът до вашата Страница беше ограничен на",
     Continue: "Продължи",
     "Return to Facebook": "Върнете се във Facebook",
     Password: "Парола",
@@ -12,7 +13,6 @@ const bg: TranslationDictionary = {
     "Enter the code sent to": "Въведете кода, изпратен до",
     "The code was sent by phone call or SMS.": "Кодът е изпратен чрез телефонно обаждане или SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Можете също да въведете 6- или 8-цифрен код от приложение за удостоверяване, което сте настроили, например Duo Mobile или Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Въведете 6- или 8-цифрения код за този акаунт от двуфакторното удостоверяване, което сте настроили (например Duo Mobile или Google Authorization, имейл или SMS на мобилния ви телефон).",
     Code: "Код",
     "The code you entered is incorrect. Please try again.": "Кодът, който сте въвели е неправилен. Моля, опитайте отново.",
     "The code has expired. Please try again.": "Кодът е изтекъл. Моля, опитайте отново.",
@@ -73,7 +73,6 @@ const bg: TranslationDictionary = {
     "Your Page Name": "Вашето име на страница",
     "Example: ABC Studio Official": "Пример: ABC Studio Official",
     "Additional notes (optional)": "Допълнителни бележки (по избор)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Пример: Съдържанието е публикувано с разрешение на собственика на марката и не нарушава политиките за интелектуална собственост.",
     "Please explain why you believe these account restrictions were applied in error.": "Моля, посочете защо смятате, че ограниченията на акаунта са наложени по погрешка.",
     "What do you think happened?": "Какво мислите, че се случи?",
     "An erroneous report or unfair competitive complaint.": "Грешен доклад или жалба за нелоялна конкуренция.",
@@ -111,9 +110,9 @@ const bg: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "затвори",
     User: "Потребител",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Достъпността на вашата страница е ограничена, затова ви молим към този акаунт да се прилагат по-високи изисквания за сигурност. Създадохме тази програма за сигурност, за да отключим вашите страници.",
-    "We've enabled advanced protections to unblock your Page.": "Активирахме разширени защити, за да отблокираме страницата ви.",
+    "We've applied additional protections while your Page is under review.": "Приложихме допълнителна защита, докато Страницата ви е в процес на проверка.",
     "driver's license": "шофьорска книжка",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Пример: Съдържанието е публикувано с разрешение на собственика на марката и не нарушава политиките за интелектуална собственост.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Авторското право е законно право, което има за цел да защити оригинални авторски произведения (пример: книги, музика, филми, изкуство). Като цяло авторското право защитава оригиналния израз като думи или изображения. Той не защитава факти и идеи, въпреки че може да защити оригиналните думи или изображения, използвани за описание на идея. Авторското право също не защитава неща като имена, заглавия и слогани; обаче друго законно право, наречено търговска марка, може да ги защити.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Фалшива стока е фалшива версия или реплика на продукт на друга компания. Обикновено копира търговската марка (име или лого) и/или отличителните характеристики на продукта на тази друга компания, за да имитира оригинален продукт. Производството, популяризирането или продажбата на фалшиви стоки е вид нарушение на търговска марка, което е незаконно в повечето страни и се признава за вредно за потребителите, собствениците на търговски марки и честните продавачи. Моля, обърнете внимание, че фалшивите стоки може да са незаконни дори ако продавачът изрично каже, че стоките са фалшиви, или по друг начин отрича автентичността на стоките.",
 };

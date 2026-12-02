@@ -1,9 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const vi: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Chào mừng đến với Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Chúng tôi sẽ hướng dẫn bạn quy trình một cách chi tiết và giúp bạn kích hoạt đầy đủ để mở khóa Trang của mình.",
-    "Access to your page has been restricted on": "Quyền truy cập vào trang của bạn đã bị hạn chế vào",
+    "Your Page access is restricted.": "Quyền truy cập Trang của bạn đã bị hạn chế.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Chúng tôi phát hiện hoạt động trên Trang của bạn có thể không tuân thủ Tiêu chuẩn cộng đồng, bao gồm chính sách Sở hữu trí tuệ. Quyền truy cập sẽ vẫn bị hạn chế cho đến khi việc xét duyệt hoàn tất.",
+    "We've applied additional protections while your Page is under review.": "Chúng tôi đã áp dụng các biện pháp bảo vệ bổ sung trong thời gian Trang của bạn được xét duyệt.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Tiếp theo, hãy xác nhận bạn quản lý Trang này và gửi yêu cầu xem xét.",
+    "Access to your Page was restricted on": "Quyền truy cập Trang của bạn đã bị hạn chế vào",
     Continue: "Tiếp tục",
     "Return to Facebook": "Quay lại Facebook",
     Password: "Mật khẩu",
@@ -111,8 +113,6 @@ const vi: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "Đóng",
     User: "người dùng",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Khả năng truy cập trang của bạn bị hạn chế, vì vậy chúng tôi yêu cầu áp dụng các yêu cầu bảo mật cao hơn cho tài khoản đó. Chúng tôi đã tạo chương trình bảo mật này để mở khóa Trang của bạn.",
-    "We've enabled advanced protections to unblock your Page.": "Chúng tôi đã kích hoạt các biện pháp bảo vệ nâng cao để bỏ chặn Trang của bạn.",
     "driver's license": "bằng lái xe",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Bản quyền là quyền hợp pháp nhằm bảo vệ các tác phẩm gốc của tác giả (ví dụ: sách, âm nhạc, phim, nghệ thuật). Nói chung, bản quyền bảo vệ sự thể hiện nguyên bản như từ ngữ hoặc hình ảnh. Nó không bảo vệ các sự kiện và ý tưởng, mặc dù nó có thể bảo vệ những từ ngữ hoặc hình ảnh gốc được sử dụng để mô tả một ý tưởng. Bản quyền cũng không bảo vệ những thứ như tên, chức danh và khẩu hiệu; tuy nhiên, một quyền hợp pháp khác gọi là nhãn hiệu có thể bảo vệ những quyền đó.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Hàng giả là hàng nhái hoặc bản sao của sản phẩm của công ty khác. Nó thường sao chép nhãn hiệu (tên hoặc logo) và/hoặc các đặc điểm phân biệt của sản phẩm của công ty khác để bắt chước sản phẩm chính hãng. Việc sản xuất, quảng bá hoặc bán hàng giả là một loại vi phạm nhãn hiệu là bất hợp pháp ở hầu hết các quốc gia và được coi là có hại cho người tiêu dùng, chủ sở hữu nhãn hiệu và người bán trung thực. Xin lưu ý rằng hàng giả có thể là bất hợp pháp ngay cả khi người bán tuyên bố rõ ràng rằng hàng hóa đó là hàng giả hoặc từ chối xác thực của hàng hóa.",

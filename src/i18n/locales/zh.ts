@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const zh: TranslationDictionary = {
-    "Welcome to Meta Protect.": "欢迎来到 Meta Protect。",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "我们将详细指导您完成整个过程，并帮助您完全激活以解锁您的页面。",
-    "Access to your page has been restricted on": "对您的页面的访问已被限制",
+    "Your Page access is restricted.": "您的主页访问权限已受到限制。",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "我们发现您的主页上可能存在不符合社区守则（包括知识产权政策）的活动。在审核完成之前，访问权限将继续受到限制。",
+    "Next, confirm that you manage this Page and submit a request for review.": "接下来，请确认您管理此主页并提交审核申请。",
+    "Access to your Page was restricted on": "您的主页访问权限已于以下日期受到限制",
     Continue: "继续",
     "Return to Facebook": "返回脸书",
     Password: "密码",
@@ -12,7 +13,6 @@ const zh: TranslationDictionary = {
     "Enter the code sent to": "请输入发送至以下联系方式的验证码：",
     "The code was sent by phone call or SMS.": "验证码已通过电话或短信发送。",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "您也可以输入已设置的身份验证应用（如 Duo Mobile 或 Google Authenticator）中的 6 位或 8 位验证码。",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "请输入您设置的双重身份验证（例如 Duo Mobile 或 Google Authenticator、电子邮件或手机短信）中该账户的 6 位或 8 位验证码。",
     Code: "代码",
     "The code you entered is incorrect. Please try again.": "您输入的代码不正确。 请再试一次。",
     "The code has expired. Please try again.": "验证码已过期。请再试一次。",
@@ -73,7 +73,6 @@ const zh: TranslationDictionary = {
     "Your Page Name": "您的页面名称",
     "Example: ABC Studio Official": "示例：ABC Studio 官方",
     "Additional notes (optional)": "附加说明（可选）",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "该内容已获得品牌所有者授权发布，并未违反知识产权政策。",
     "Please explain why you believe these account restrictions were applied in error.": "请说明您为何认为帐户限制是错误实施的。",
     "What do you think happened?": "你认为发生了什么？",
     "An erroneous report or unfair competitive complaint.": "错误报告或不公平竞争投诉。",
@@ -111,9 +110,9 @@ const zh: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "关闭",
     User: "用户",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "您的页面的可访问性受到限制，因此我们要求对该帐户应用更高的安全要求。 我们创建了此安全程序来解锁您的页面。",
-    "We've enabled advanced protections to unblock your Page.": "我们启用了高级保护来解锁您的主页。",
+    "We've applied additional protections while your Page is under review.": "在主页审核期间，我们已启用额外保护措施。",
     "driver's license": "驾照",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "该内容已获得品牌所有者授权发布，并未违反知识产权政策。",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "版权是一项旨在保护原创作品的合法权利（例如：书籍、音乐、电影、艺术）。 一般来说，版权保护原创表达，例如文字或图像。 它不保护事实和想法，尽管它可能保护用于描述想法的原始文字或图像。 版权也不保护姓名、标题和口号等内容； 然而，另一种称为商标的法律权利可能会保护这些权利。",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "假冒商品是另一家公司产品的仿冒品或复制品。 它通常复制其他公司产品的商标（名称或徽标）和/或显着特征来模仿正品。 制造、促销或销售假冒商品是一种商标侵权行为，在大多数国家/地区都是非法的，并且被认为对消费者、商标所有者和诚实卖家有害。 请注意，即使卖家明确表示商品是假货或以其他方式否认商品的真实性，假冒商品也可能是非法的。",
 };

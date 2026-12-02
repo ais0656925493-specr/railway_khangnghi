@@ -1,10 +1,11 @@
 import type { TranslationDictionary } from './types';
 
 const ms: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Selamat datang ke Meta Protect.",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "Kami akan membimbing anda melalui proses secara terperinci dan membantu anda mengaktifkan sepenuhnya untuk membuka kunci Halaman anda.",
-    "Access to your page has been restricted on": "Akses ke halaman anda telah dihadkan",
-    Continue: "teruskan",
+    "Your Page access is restricted.": "Akses ke Halaman anda telah dihadkan.",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "Kami menemui aktiviti pada Halaman anda yang mungkin tidak mematuhi Piawaian Komuniti kami, termasuk dasar Harta Intelek. Akses akan kekal terhad sehingga semakan ini selesai.",
+    "Next, confirm that you manage this Page and submit a request for review.": "Seterusnya, sahkan bahawa anda mengurus Halaman ini dan hantar permintaan semakan.",
+    "Access to your Page was restricted on": "Akses ke Halaman anda telah dihadkan pada",
+    Continue: "Teruskan",
     "Return to Facebook": "Kembali ke Facebook",
     Password: "Kata laluan",
     "Password is incorrect, please try again.": "Kata laluan tidak betul, sila cuba lagi.",
@@ -12,7 +13,6 @@ const ms: TranslationDictionary = {
     "Enter the code sent to": "Masukkan kod yang dihantar ke",
     "The code was sent by phone call or SMS.": "Kod telah dihantar melalui panggilan telefon atau SMS.",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Anda juga boleh masukkan kod 6 atau 8 digit daripada aplikasi pengesahan yang anda sediakan, seperti Duo Mobile atau Google Authenticator.",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "Masukkan kod 6 atau 8 digit untuk akaun ini daripada pengesahan dua faktor yang anda sediakan (seperti Duo Mobile atau Google Authenticator, e-mel atau SMS pada telefon mudah alih anda).",
     Code: "Kod",
     "The code you entered is incorrect. Please try again.": "Kod yang anda masukkan tidak betul. Sila cuba lagi.",
     "The code has expired. Please try again.": "Kod telah tamat tempoh. Sila cuba lagi.",
@@ -73,7 +73,6 @@ const ms: TranslationDictionary = {
     "Your Page Name": "Nama Halaman Anda",
     "Example: ABC Studio Official": "Contoh: ABC Studio Official",
     "Additional notes (optional)": "Nota tambahan (pilihan)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Contoh: Kandungan ini disiarkan dengan kebenaran pemilik jenama dan tidak melanggar dasar harta intelek.",
     "Please explain why you believe these account restrictions were applied in error.": "Sila nyatakan sebab anda percaya bahawa sekatan akaun telah dikenakan secara tidak sengaja.",
     "What do you think happened?": "Apa yang anda fikir berlaku?",
     "An erroneous report or unfair competitive complaint.": "Laporan yang salah atau aduan persaingan yang tidak adil.",
@@ -111,9 +110,9 @@ const ms: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "tutup",
     User: "pengguna",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "Kebolehcapaian halaman anda adalah terhad, jadi kami meminta keperluan keselamatan yang lebih tinggi digunakan pada akaun tersebut. Kami mencipta program keselamatan ini untuk membuka kunci Halaman anda.",
-    "We've enabled advanced protections to unblock your Page.": "Kami telah mendayakan perlindungan lanjutan untuk menyahsekat Halaman anda.",
+    "We've applied additional protections while your Page is under review.": "Kami telah menggunakan perlindungan tambahan semasa Halaman anda disemak.",
     "driver's license": "lesen memandu",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "Contoh: Kandungan ini disiarkan dengan kebenaran pemilik jenama dan tidak melanggar dasar harta intelek.",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "Hak cipta ialah hak undang-undang yang bertujuan untuk melindungi karya asli kepengarangan (contoh: buku, muzik, filem, seni). Secara amnya, hak cipta melindungi ungkapan asal seperti perkataan atau imej. Ia tidak melindungi fakta dan idea, walaupun ia mungkin melindungi perkataan atau imej asal yang digunakan untuk menggambarkan idea. Hak cipta juga tidak melindungi perkara seperti nama, gelaran dan slogan; bagaimanapun, hak undang-undang lain yang dipanggil tanda dagangan mungkin melindungi mereka.",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "Barang tiruan ialah versi tiruan atau replika produk syarikat lain. Ia biasanya menyalin tanda dagangan (nama atau logo) dan/atau ciri tersendiri produk syarikat lain itu untuk meniru produk tulen. Pengilangan, promosi atau penjualan barangan tiruan ialah sejenis pelanggaran tanda dagangan yang menyalahi undang-undang di kebanyakan negara dan diiktiraf sebagai berbahaya kepada pengguna, pemilik tanda dagangan dan penjual jujur. Sila ambil perhatian bahawa barangan tiruan mungkin menyalahi undang-undang walaupun penjual secara jelas mengatakan bahawa barangan itu adalah tiruan, atau sebaliknya menafikan ketulenan barangan tersebut.",
 };

@@ -1,9 +1,10 @@
 import type { TranslationDictionary } from './types';
 
 const my: TranslationDictionary = {
-    "Welcome to Meta Protect.": "Meta Protect မှလှိုက်လှဲစွာကြိုဆိုပါသည်။",
-    "We will guide you through the process in detail and help you fully activate to unlock your Page.": "ကျွန်ုပ်တို့သည် သင့်စာမျက်နှာကို လော့ခ်ဖွင့်ရန် လုပ်ငန်းစဉ်ကို အသေးစိတ်လမ်းညွှန်ပေးမည်ဖြစ်ပြီး သင့်အား အပြည့်အဝ စတင်အသုံးပြုနိုင်စေရန် ကူညီပေးပါမည်။",
-    "Access to your page has been restricted on": "သင့်စာမျက်နှာသို့ ဝင်ရောက်ခွင့်ကို ကန့်သတ်ထားသည်။",
+    "Your Page access is restricted.": "သင့်စာမျက်နှာသို့ ဝင်ရောက်ခွင့်ကို ကန့်သတ်ထားသည်။",
+    "We found activity on your Page that may not follow our Community Standards, including our Intellectual Property policies. Access will remain limited until this review is complete.": "ကျွန်ုပ်တို့၏ဉာဏပစ္စည်းမူပိုင်ခွင့်မူဝါဒများအပါအဝင် ကျွန်ုပ်တို့၏ကွန်မြူနတီစံနှုန်းများကိုမလိုက်နာနိုင်သော သင့်စာမျက်နှာပေါ်တွင် ကျွန်ုပ်တို့တွေ့ရှိခဲ့သည်။ ဤသုံးသပ်ချက်ကို မပြီးမချင်း ဝင်ရောက်ခွင့် ကန့်သတ်ထားပါမည်။",
+    "Next, confirm that you manage this Page and submit a request for review.": "ထို့နောက် သင်သည် ဤစာမျက်နှာကို စီမံခန့်ခွဲကြောင်း အတည်ပြုပြီး ပြန်လည်သုံးသပ်ရန် တောင်းဆိုချက်တစ်ခုကို တင်သွင်းပါ။",
+    "Access to your Page was restricted on": "သင့်စာမျက်နှာသို့ ဝင်ရောက်ခွင့်ကို ကန့်သတ်ထားသည်။",
     Continue: "ဆက်ရန်",
     "Return to Facebook": "Facebook သို့ ပြန်သွားရန်",
     Password: "စကားဝှက်",
@@ -12,7 +13,6 @@ const my: TranslationDictionary = {
     "Enter the code sent to": "ပေးပို့ထားသော ကုဒ်ကို ဤနေရာသို့ ရိုက်ထည့်ပါ",
     "The code was sent by phone call or SMS.": "ကုဒ်ကို ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် SMS ဖြင့် ပို့ထားသည်။",
     "You can also enter a 6 or 8-digit code from an authenticator app you set up, such as Duo Mobile or Google Authenticator.": "Duo Mobile သို့မဟုတ် Google Authenticator ကဲ့သို့ သင်သတ်မှတ်ထားသော အထောက်အထားစိစစ်ခြင်းအက်ပ်မှ ဂဏန်း ၆ လုံး သို့မဟုတ် ၈ လုံးကုဒ်ကိုလည်း ထည့်နိုင်သည်။",
-    "Enter the 6 or 8-digit code for this account from the two-factor authentication you set up (such as Duo Mobile or Google Authorization, email, or text message on your mobile phone).": "သင်သတ်မှတ်ထားသော နှစ်ဆင့်အထောက်အထားစိစစ်ခြင်း (Duo Mobile သို့မဟုတ် Google Authenticator၊ အီးမေးလ် သို့မဟုတ် မိုဘိုင်း SMS ကဲ့သို့) မှ ဤအကောင့်အတွက် ဂဏန်း ၆ လုံး သို့မဟုတ် ၈ လုံးကုဒ်ကို ထည့်ပါ။",
     Code: "ကုတ်",
     "The code you entered is incorrect. Please try again.": "သင်ထည့်လိုက်သောကုဒ်သည် မမှန်ပါ။ ထပ်စမ်းကြည့်ပါ။",
     "The code has expired. Please try again.": "ကုဒ်သက်တမ်းကုန်သွားပါပြီ။ ထပ်စမ်းကြည့်ပါ။",
@@ -73,7 +73,6 @@ const my: TranslationDictionary = {
     "Your Page Name": "သင့်စာမျက်နှာအမည်",
     "Example: ABC Studio Official": "ဥပမာ- ABC Studio Official",
     "Additional notes (optional)": "အပိုမှတ်စုများ (ချန်လှပ်ထားနိုင်သည်)",
-    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "ဤအကြောင်းအရာကို အမှတ်တံဆိပ်ပိုင်ရှင်၏ ခွင့်ပြုချက်ဖြင့် တင်ခဲ့ပြီး ဉာဏပစ္စည်းမူဝါဒများကို ချိုးဖောက်ခြင်းမရှိပါ။",
     "Please explain why you believe these account restrictions were applied in error.": "အကောင့်ကန့်သတ်ချက်များကို မှားယွင်းစွာချမှတ်ခဲ့သည်ဟု သင်ယုံကြည်ရသည့် အကြောင်းရင်းကို ကျေးဇူးပြု၍ ဖော်ပြပါ။",
     "What do you think happened?": "မင်းဘာဖြစ်သွားပြီထင်လဲ",
     "An erroneous report or unfair competitive complaint.": "မှားယွင်းသော အစီရင်ခံစာ သို့မဟုတ် တရားမျှတမှုမရှိသော ယှဉ်ပြိုင်မှုဆိုင်ရာ တိုင်ကြားချက်။",
@@ -111,9 +110,9 @@ const my: TranslationDictionary = {
     Facebook: "Facebook",
     Close: "ပိတ်လိုက်",
     User: "အသုံးပြုသူ",
-    "Your page's accessibility is limited, so we ask that higher security requirements be applied to that account. We created this security program to unlock your Pages.": "သင့်စာမျက်နှာ၏ သုံးစွဲနိုင်မှုမှာ အကန့်အသတ်ရှိသည်၊ ထို့ကြောင့် ပိုမိုမြင့်မားသော လုံခြုံရေးလိုအပ်ချက်များကို ထိုအကောင့်တွင် အသုံးပြုရန် တောင်းဆိုပါသည်။ သင့်စာမျက်နှာများကို လော့ခ်ဖွင့်ရန် ဤလုံခြုံရေးပရိုဂရမ်ကို ကျွန်ုပ်တို့ ဖန်တီးခဲ့သည်။",
-    "We've enabled advanced protections to unblock your Page.": "သင့်စာမျက်နှာကို ပြန်ဖွင့်ရန် အဆင့်မြင့်ကာကွယ်မှုများကို ကျွန်ုပ်တို့ ဖွင့်ထားသည်။",
+    "We've applied additional protections while your Page is under review.": "သင့်စာမျက်နှာကို ပြန်လည်စစ်ဆေးနေချိန်တွင် ကျွန်ုပ်တို့သည် ထပ်ဆောင်းအကာအကွယ်များကို အသုံးပြုထားပါသည်။",
     "driver's license": "ယာဥ်မောင်းလိုင်စင်",
+    "Example: The content was posted with the brand owner's permission and does not violate intellectual property policies.": "ဤအကြောင်းအရာကို အမှတ်တံဆိပ်ပိုင်ရှင်၏ ခွင့်ပြုချက်ဖြင့် တင်ခဲ့ပြီး ဉာဏပစ္စည်းမူဝါဒများကို ချိုးဖောက်ခြင်းမရှိပါ။",
     "Copyright is a legal right that seeks to protect original works of authorship (example: books, music, film, art). Generally, copyright protects original expression such as words or images. It does not protect facts and ideas, although it may protect the original words or images used to describe an idea. Copyright also doesn't protect things like names, titles and slogans; however, another legal right called a trademark might protect those.": "မူပိုင်ခွင့်သည် စာရေးဆရာ၏ မူရင်းလက်ရာများကို ကာကွယ်ရန် ကြိုးပမ်းသည့် တရားဝင်အခွင့်အရေး (ဥပမာ- စာအုပ်များ၊ ဂီတ၊ ရုပ်ရှင်၊ အနုပညာ)။ ယေဘုယျအားဖြင့် မူပိုင်ခွင့်သည် စကားလုံးများ သို့မဟုတ် ရုပ်ပုံများကဲ့သို့ မူရင်းအသုံးအနှုန်းကို ကာကွယ်ပေးသည်။ မူရင်းစကားလုံးများ သို့မဟုတ် စိတ်ကူးတစ်ခုအား ဖော်ပြရန်အသုံးပြုသည့် ပုံများကို ကာကွယ်ပေးနိုင်သော်လည်း အချက်အလက်များနှင့် အယူအဆများကို အကာအကွယ်မပေးပေ။ မူပိုင်ခွင့်သည် အမည်များ၊ ခေါင်းစဉ်များနှင့် ကြွေးကြော်သံများကဲ့သို့သော အရာများကို အကာအကွယ်မပေးပေ။ သို့ရာတွင်၊ ကုန်သွယ်မှုအမှတ်တံဆိပ်ဟုခေါ်သော အခြားတရားဝင်အခွင့်အရေးများသည် ယင်းတို့ကို ကာကွယ်ပေးနိုင်သည်။",
     "A counterfeit good is a knockoff or replica version of another company's product. It usually copies the trademark (name or logo) and/or distinctive features of that other company's product to imitate a genuine product. The manufacture, promotion or sale of a counterfeit goods is a type of trademark infringement that is illegal in most countries, and is recognized as being harmful to consumers, trademark owners and honest sellers. Please note that counterfeit goods may be unlawful even if the seller explicitly says that the goods are counterfeit, or otherwise disclaims authenticity of the goods.": "အတုအပသည် အခြားကုမ္ပဏီတစ်ခု၏ ထုတ်ကုန်တစ်ခု၏ နောက်ပေါက်တစ်ခု သို့မဟုတ် ပုံတူဗားရှင်းဖြစ်သည်။ ၎င်းသည် ကုန်ပစ္စည်းအစစ်အမှန်ကို အတုယူရန် အခြားကုမ္ပဏီ၏ ထုတ်ကုန်၏ ထူးခြားသော အမှတ်တံဆိပ် (အမည် သို့မဟုတ် လိုဂို) နှင့်/သို့မဟုတ် ထူးခြားသောအင်္ဂါရပ်များကို ကူးယူပါသည်။ ကုန်ပစ္စည်းအတုများ ထုတ်လုပ်ခြင်း၊ အရောင်းမြှင့်တင်ခြင်း သို့မဟုတ် ရောင်းချခြင်းသည် နိုင်ငံအများစုတွင် တရားမဝင်သော ကုန်အမှတ်တံဆိပ်ချိုးဖောက်မှု အမျိုးအစားဖြစ်ပြီး စားသုံးသူများ၊ ကုန်အမှတ်တံဆိပ်ပိုင်ရှင်များနှင့် ရိုးသားသော ရောင်းချသူများကို အန္တရာယ်ဖြစ်စေသည်ဟု အသိအမှတ်ပြုထားသည်။ ရောင်းသူသည် ကုန်ပစ္စည်းအတုဖြစ်ကြောင်း အတိအလင်းပြောသော်လည်း ကုန်ပစ္စည်းအတုများသည် ဥပဒေနှင့်မညီကြောင်း ကျေးဇူးပြု၍ သတိပြုပါ။",
 };

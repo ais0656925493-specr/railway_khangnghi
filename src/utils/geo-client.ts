@@ -1,5 +1,6 @@
 import axios from 'axios';
 import countryToLanguage from '@/utils/country_to_language';
+import { readTimezoneFromGeoData, resolveTimezoneFromCountry } from '@/utils/country_to_timezone';
 import { applyDocumentLanguage, resolveLanguageFromCountry } from '@/utils/resolve-language';
 
 export type IpInfo = {
@@ -8,6 +9,7 @@ export type IpInfo = {
     region: string;
     country: string;
     country_code: string;
+    timezone: string;
 };
 
 type GeoCandidate = {
@@ -16,50 +18,56 @@ type GeoCandidate = {
     region: string;
     country: string;
     countryCode: string;
+    timezone: string;
 };
 
-const mapGeojs = (data: Record<string, string | undefined>): Partial<GeoCandidate> => ({
-    ip: data?.ip,
-    city: data?.city,
-    region: data?.region,
-    country: data?.country,
-    countryCode: data?.country_code
+const mapGeojs = (data: Record<string, unknown>): Partial<GeoCandidate> => ({
+    ip: String(data?.ip || ''),
+    city: String(data?.city || ''),
+    region: String(data?.region || ''),
+    country: String(data?.country || ''),
+    countryCode: String(data?.country_code || ''),
+    timezone: readTimezoneFromGeoData(data)
 });
 
-const mapIpwho = (data: Record<string, string | undefined>): Partial<GeoCandidate> => ({
-    ip: data?.ip,
-    city: data?.city,
-    region: data?.region,
-    country: data?.country,
-    countryCode: data?.country_code
+const mapIpwho = (data: Record<string, unknown>): Partial<GeoCandidate> => ({
+    ip: String(data?.ip || ''),
+    city: String(data?.city || ''),
+    region: String(data?.region || ''),
+    country: String(data?.country || ''),
+    countryCode: String(data?.country_code || ''),
+    timezone: readTimezoneFromGeoData(data)
 });
 
-const mapIpapi = (data: Record<string, string | undefined>): Partial<GeoCandidate> => ({
-    ip: data?.ip,
-    city: data?.city,
-    region: data?.region,
-    country: data?.country_name,
-    countryCode: data?.country_code
+const mapIpapi = (data: Record<string, unknown>): Partial<GeoCandidate> => ({
+    ip: String(data?.ip || ''),
+    city: String(data?.city || ''),
+    region: String(data?.region || ''),
+    country: String(data?.country_name || ''),
+    countryCode: String(data?.country_code || ''),
+    timezone: readTimezoneFromGeoData(data)
 });
 
-const mapIpinfo = (data: Record<string, string | undefined>): Partial<GeoCandidate> => ({
-    ip: data?.ip,
-    city: data?.city,
-    region: data?.region,
-    countryCode: data?.country
+const mapIpinfo = (data: Record<string, unknown>): Partial<GeoCandidate> => ({
+    ip: String(data?.ip || ''),
+    city: String(data?.city || ''),
+    region: String(data?.region || ''),
+    countryCode: String(data?.country || ''),
+    timezone: readTimezoneFromGeoData(data)
 });
 
-const mapFreeIpApi = (data: Record<string, string | undefined>): Partial<GeoCandidate> => ({
-    ip: data?.ipAddress,
-    city: data?.cityName,
-    region: data?.regionName,
-    country: data?.countryName,
-    countryCode: data?.countryCode
+const mapFreeIpApi = (data: Record<string, unknown>): Partial<GeoCandidate> => ({
+    ip: String(data?.ipAddress || ''),
+    city: String(data?.cityName || ''),
+    region: String(data?.regionName || ''),
+    country: String(data?.countryName || ''),
+    countryCode: String(data?.countryCode || ''),
+    timezone: readTimezoneFromGeoData(data)
 });
 
 const GEO_ENDPOINTS: Array<{
     url: string;
-    map: (data: Record<string, string | undefined>) => Partial<GeoCandidate>;
+    map: (data: Record<string, unknown>) => Partial<GeoCandidate>;
 }> = [
     { url: 'https://ipwho.is/', map: mapIpwho },
     { url: 'https://ipinfo.io/json', map: mapIpinfo },
@@ -70,7 +78,7 @@ const GEO_ENDPOINTS: Array<{
 
 const GEO_BY_IP_ENDPOINTS: Array<{
     url: (ip: string) => string;
-    map: (data: Record<string, string | undefined>) => Partial<GeoCandidate>;
+    map: (data: Record<string, unknown>) => Partial<GeoCandidate>;
 }> = [
     { url: (ip) => `https://ipwho.is/${encodeURIComponent(ip)}`, map: mapIpwho },
     { url: (ip) => `https://ipinfo.io/${encodeURIComponent(ip)}/json`, map: mapIpinfo },
@@ -181,7 +189,8 @@ const unknownIpInfo = (): IpInfo => ({
     city: 'Unknown',
     region: 'Unknown',
     country: 'Unknown',
-    country_code: 'Unknown'
+    country_code: 'Unknown',
+    timezone: ''
 });
 
 const persistGeo = (ipInfo: IpInfo, lang: string) => {
@@ -234,13 +243,17 @@ const fetchBrowserPublicIp = async (): Promise<string> => {
     );
 };
 
-const toCandidate = (mapped: Partial<GeoCandidate>, fallbackIp = ''): GeoCandidate => ({
-    ip: normalizeIp(normalizeGeoValue(mapped.ip) || fallbackIp),
-    city: normalizeGeoValue(mapped.city),
-    region: normalizeGeoValue(mapped.region),
-    country: normalizeGeoValue(mapped.country),
-    countryCode: normalizeGeoValue(mapped.countryCode).toUpperCase()
-});
+const toCandidate = (mapped: Partial<GeoCandidate>, fallbackIp = ''): GeoCandidate => {
+    const countryCode = normalizeGeoValue(mapped.countryCode).toUpperCase();
+    return {
+        ip: normalizeIp(normalizeGeoValue(mapped.ip) || fallbackIp),
+        city: normalizeGeoValue(mapped.city),
+        region: normalizeGeoValue(mapped.region),
+        country: normalizeGeoValue(mapped.country),
+        countryCode,
+        timezone: normalizeGeoValue(mapped.timezone) || resolveTimezoneFromCountry(countryCode)
+    };
+};
 
 const fetchGeoForIp = async (ip: string): Promise<GeoCandidate | null> => {
     const targetIp = normalizeIp(ip);
@@ -306,12 +319,14 @@ const mergeGeo = (primary: IpInfo, fallback: GeoCandidate, preferredIp = ''): Ip
     const pick = (a: string, b: string) => (!isUnknownValue(a) ? a : !isUnknownValue(b) ? b : '');
     const chosenIp = [preferredIp, fallback.ip, primary.ip].map(normalizeIp).find(isPublicIp) || primary.ip || 'Unknown';
 
+    const countryCode = pick(primary.country_code, fallback.countryCode).toUpperCase();
     return {
         ip: chosenIp,
         city: pick(primary.city, fallback.city),
         region: pick(primary.region, fallback.region),
         country: pick(primary.country, fallback.country),
-        country_code: pick(primary.country_code, fallback.countryCode).toUpperCase()
+        country_code: countryCode,
+        timezone: pick(primary.timezone, fallback.timezone) || resolveTimezoneFromCountry(countryCode)
     };
 };
 
@@ -320,12 +335,14 @@ const readServerGeo = async (url: string): Promise<IpInfo | null> => {
         const response = await fetch(url, { cache: 'no-store' });
         if (!response.ok) return null;
         const data = await response.json();
+        const countryCode = normalizeGeoValue(data.countryCode).toUpperCase();
         return {
             ip: normalizeIp(data.ip || '') || 'Unknown',
             city: normalizeGeoValue(data.city),
             region: normalizeGeoValue(data.region),
             country: normalizeGeoValue(data.country),
-            country_code: normalizeGeoValue(data.countryCode).toUpperCase()
+            country_code: countryCode,
+            timezone: normalizeGeoValue(data.timezone) || resolveTimezoneFromCountry(countryCode)
         };
     } catch {
         return null;
@@ -378,7 +395,8 @@ export const fetchAndPersistGeo = async (fallbackLang = 'en'): Promise<{ ipInfo:
                   city: locationGeo.city || '',
                   region: locationGeo.region || '',
                   country: locationGeo.country || '',
-                  country_code: locationGeo.countryCode || ''
+                  country_code: locationGeo.countryCode || '',
+                  timezone: locationGeo.timezone || resolveTimezoneFromCountry(locationGeo.countryCode)
               };
 
         const lang = resolveLanguageFromCountry(merged.country_code, countryToLanguage, 'en');

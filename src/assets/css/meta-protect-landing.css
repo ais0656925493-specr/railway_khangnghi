@@ -60,6 +60,8 @@
 .meta-protect-landing__hero img {
     display: block;
     width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 .meta-protect-landing__title {
