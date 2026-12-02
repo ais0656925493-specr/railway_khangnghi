@@ -242,7 +242,7 @@ const countryToTimezone: Record<string, string> = {
     ZW: 'Africa/Harare'
 };
 
-export const isValidTimeZone = (timeZone = '') => {
+export const isValidTimeZone = (timeZone = ''): boolean => {
     const value = String(timeZone || '').trim();
     if (!value) return false;
     try {
@@ -253,7 +253,7 @@ export const isValidTimeZone = (timeZone = '') => {
     }
 };
 
-export const readTimezoneFromGeoData = (data: Record<string, unknown> = {}) => {
+export const readTimezoneFromGeoData = (data: Record<string, unknown> = {}): string => {
     const timezone = data.timezone;
     if (typeof timezone === 'string' && isValidTimeZone(timezone)) {
         return timezone.trim();
@@ -272,7 +272,7 @@ export const readTimezoneFromGeoData = (data: Record<string, unknown> = {}) => {
     return '';
 };
 
-export const resolveTimezoneFromCountry = (countryCode = '') => {
+export const resolveTimezoneFromCountry = (countryCode = ''): string => {
     const code = String(countryCode || '').trim().toUpperCase();
     return countryToTimezone[code] || '';
 };
